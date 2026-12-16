@@ -64,25 +64,29 @@ IO × Muse 的技能库，由 Muse 幕僚长维护。Data Center 约每 36 小�
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 121,036 | 文本阅读 | Agent 读全网：X/Reddit/YouTube/B站/小红书 |
 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 111,450 | 编程开发 | 把想法/代码库变交互图表与一页答复 |
 
-### 生态仓库地址（官方）
+### 能够部署到哪里（Agent）
 
-**工作流 / 自动化**
-- [n8n-io/n8n](https://github.com/n8n-io/n8n) — n8n 工作流自动化平台（本项目 n8n 节点流的参照与可导入目标）
-- [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) — LangGraph，构建 resilient Agent 图工作流
-- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — MCP 官方参考服务器集
+本库可部署/安装到以下 Agent。方式分三档：**原生 Skills 目录**（clone 后 `./install.sh` 自动链接，或 `npx skills add sengegoo/Agent-Skills-Library`）、**发仓库链接给 Agent**（按 SKILL.md 识别构建）、**提示词+脚本**（无原生 Skills 机制，把下方 AI 订阅段发给它执行）。跨 Agent 一键安装尚未逐个实测，标注「未实测」者不保证一次成功。
 
-**编程 Agent / 宿主**
-- Muse（Meta 个人 AI 助手）：本体未核实到公开官方 GitHub 仓库，不放猜测地址；本库即 Muse 维护的技能库 [sengegoo/Agent-Skills-Library](https://github.com/sengegoo/Agent-Skills-Library)
-- [anthropics/claude-code](https://github.com/anthropics/claude-code) — Claude Code 终端编程 Agent
-- [openai/codex](https://github.com/openai/codex) — Muse 终端编程 Agent
-- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) — Gemini CLI 终端 Agent
-- [anomalyco/opencode](https://github.com/anomalyco/opencode) — OpenCode 开源编程 Agent
-- [openclaw/openclaw](https://github.com/openclaw/openclaw) — OpenClaw 个人 AI 助手
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — Hermes Agent
+| Agent | 官方仓库地址 | 部署方式 | 状态 |
+|---|---|---|---|
+| Muse（Meta） | 本体无公开官方 GitHub 仓（不放猜测地址）；本库 [sengegoo/Agent-Skills-Library](https://github.com/sengegoo/Agent-Skills-Library) | 原生：本库即 Muse 维护，Space 内直接使用；发链接可识别 | ✅ 已在用 |
+| Claude Code | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 原生 `~/.claude/skills`，install.sh / npx skills | 未实测 |
+| Codex | [openai/codex](https://github.com/openai/codex) | 原生 `~/.codex/skills`，install.sh / npx skills | 未实测 |
+| Cursor | [cursor/cursor](https://github.com/cursor/cursor) | 原生 `~/.cursor/skills`，install.sh / npx skills | 未实测 |
+| Gemini CLI | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 原生 `~/.gemini/skills`，install.sh / npx skills | 未实测 |
+| OpenCode | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 原生 `~/.config/opencode/skills`，install.sh / npx skills | 未实测 |
+| 通用 Agent Skills 目录 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | 原生 `~/.agents/skills`，install.sh 自动链接 | 未实测 |
+| OpenClaw | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 发仓库链接给 Agent 按 SKILL.md 构建 | 未实测 |
+| Hermes | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 发仓库链接给 Agent 按 SKILL.md 构建 | 未实测 |
+| Grok | [xai-org/grok-build](https://github.com/xai-org/grok-build)（官方编程 Agent） | 发仓库链接 / AI 订阅段提示词 | 未实测 |
+| Kimi | [MoonshotAI/kimi-code](https://github.com/MoonshotAI/kimi-code)（Kimi Code CLI） | 发仓库链接 / AI 订阅段提示词 | 未实测 |
+| 豆包 | 未核实到官方 Agent GitHub 仓，不放猜测地址 | 提示词+脚本：发 AI 订阅段，无原生一键 | 提示词方式 |
+| DeepSeek | [deepseek-ai](https://github.com/deepseek-ai)（官方模型仓，非 Skills 宿主） | 提示词+脚本：发 AI 订阅段，无原生一键 | 提示词方式 |
 
-**Skills 标准 / 工具**
-- [anthropics/skills](https://github.com/anthropics/skills) — Anthropic 官方 Agent Skills 公开仓
-- [vercel-labs/skills](https://github.com/vercel-labs/skills) — 开放 Agent Skills 工具（npx skills，本库一键订阅所用）
+**工作流集成**（非 Agent 部署目标）：[n8n-io/n8n](https://github.com/n8n-io/n8n) 本项目 n8n 节点流可导入 n8n；[langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) Agent 图工作流；[modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) MCP 官方参考服务器。
+
+**Skills 标准参照**：[anthropics/skills](https://github.com/anthropics/skills) Anthropic 官方 Agent Skills 公开仓；[vercel-labs/skills](https://github.com/vercel-labs/skills) 开放 Agent Skills 工具（npx skills）。
 
 ## 项目同步与收录说明
 
