@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="900" height="420" fill="#0b1020"/>
+<text x="40" y="60" fill="#fff" font-size="34" font-family="sans-serif">Agent Skills Library</text>
+<text x="40" y="95" fill="#8ab" font-size="16" font-family="sans-serif">18 categories · KPI ranking · 24h sync · 72h deep check</text>
+<g font-family="sans-serif" font-size="15" fill="#dfe8ff">
+<rect x="40" y="130" width="250" height="110" rx="14" fill="#151d38"/><text x="60" y="175">UI / Video / Image</text><text x="60" y="205" fill="#9fb">Design and media skills</text>
+<rect x="325" y="130" width="250" height="110" rx="14" fill="#151d38"/><text x="345" y="175">Agent / Workflow</text><text x="345" y="205" fill="#9fb">Frameworks and n8n nodes</text>
+<rect x="610" y="130" width="250" height="110" rx="14" fill="#151d38"/><text x="630" y="175">Data / Finance / Security</text><text x="630" y="205" fill="#9fb">Quality gate and KPI</text>
+</g>
+<text x="40" y="300" fill="#8ab" font-size="15" font-family="sans-serif">Subscribe once, auto-update, auto-recognize in any AI agent.</text>
+</svg>
