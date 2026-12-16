@@ -28,23 +28,23 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 
 IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能精选，按 20 大能力分类索引，定期更新，可部署到主流 AI Agent。
 
-## 使用规矩
+## 使用规则
 
-- 项目开发前，先从本库与内置技能中检索相关 skills，适配后应用；不盲目复制第三方代码。
-- 第三方技能先审查来源、许可证与实际行为；自修改、自动联网升级、替换记忆系统的代码不直接安装，采纳原理适配为自有技能，高风险件不直接安装。
-- 同步方式：索引 + 上游链接 + 更新状态，不整仓镜像第三方代码（许可证与安全）。
+- 开始项目前，先在本库和内置技能中查找相关 Skills，结合项目实际适配后再使用，不盲目照搬第三方代码。
+- 使用第三方技能前，先审查其来源、许可证和实际行为；会自我修改、自动更新或替换记忆系统的代码不直接安装，只借鉴其原理，改造成自有技能；高风险件不直接安装。
+- 本库只保存索引、上游链接和更新状态，不镜像第三方代码（兼顾许可证与安全）。
 
 ## 自有技能（skills/）
 
 | 技能 | 用途 |
 |---|---|
-| verify_space_repairs | 空间修复验收：按实际使用路径复现，验证与未验证分开报告 |
-| active_learning | 主动学习：卡住先查记忆/技能，再查 GitHub/官方文档，方法沉淀为技能 |
-| defect_audit_loop | 缺陷审计闭环：发现→冻结验收→修复→整体验证，犯错即记避坑库 |
+| verify_space_repairs | 修复 Space/交互应用后，按用户实际使用路径逐项验证，验证与未验证分开报告 |
+| active_learning | 主动学习闭环：卡住先查记忆与技能，再查 GitHub/官方文档，方法沉淀为可复用技能 |
+| defect_audit_loop | 缺陷审计闭环：发现→冻结验收标准→修复→整体验证，犯错即记入避坑记录 |
 
 ## IO 收藏的技能库（starred）与明星技能
 
-本节分两部分，口径不同、不要混淆：**IO 收藏**是 IO 本人 GitHub 加星标的核心技能（全量索引 105 个技能类 / 468 个收藏）；**明星技能**是按门禁（★≥1000、MIT/Apache-2.0、免费开源、安全审查）从全 GitHub 精选的每分类 Top20（共 248 条 / 20 分类），不代表 IO 本人已收藏。
+本节分两部分，两者来源不同，不要混淆：**IO 收藏**是 IO 本人 GitHub 加星标的核心技能（全量索引 105 个技能类 / 468 个收藏）；**明星技能**是按收录标准（★≥1000、MIT/Apache-2.0、免费开源、安全审查）从全 GitHub 精选的每分类 Top20（共 248 条 / 20 分类），不代表 IO 本人已收藏。
 
 ### IO 收藏核心技能
 
@@ -63,7 +63,7 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 
 ### 明星技能精选（Top20）
 
-按星标取全库 Top 12（去重），完整 248 条见 [data/top20.json](data/top20.json)，按 20 分类每类 Top20。
+按星标数取全库前 12（去重），完整 248 条见 [data/top20.json](data/top20.json)，按 20 个分类展示每类 Top20。
 
 | 明星技能 | ★ | 分类 | 说明 |
 |---|---:|---|---|
@@ -72,13 +72,13 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 323,909 | 文本阅读 | Agent harness 性能优化：技能/记忆/安全 |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 164,303 | UI/UX 前端 | 跨平台专业 UI/UX 设计智能技能 |
 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,880 | Agent 框架 | Agent 工程平台 |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 129,988 | 编程开发 | 给编程 Agent 品味：美术指导与浏览器检查 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 129,988 | 编程开发 | 提升编程 Agent 的审美品味：美术指导与浏览器检查 |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 127,093 | UI/UX 前端 | 编程 Agent 的设计词汇与审查打磨 |
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 127,081 | 编程开发 | 省 token 技能：更短回答、更小工具输出 |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 125,289 | 编程开发 | 生产级 AI 编程 Agent 工程技能 |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 122,275 | Agent 框架 | 管理工作中 Agent 的开源应用 |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 122,275 | Agent 框架 | 管理多个工作中的 Agent 的开源应用 |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 121,036 | 文本阅读 | Agent 读全网：X/Reddit/YouTube/B站/小红书 |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 111,450 | 编程开发 | 把想法/代码库变交互图表与一页答复 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 111,450 | 编程开发 | 把想法或代码库变成交互式图表和一页式答复 |
 
 ### 能够部署到哪里（Agent）
 
@@ -108,8 +108,8 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 
 ## 更新与记录说明
 
-- **定期更新**：收藏索引按 starred 顺序核对；明星技能按门禁（★≥1000、MIT/Apache-2.0、免费开源、安全审查）精选，20 分类每类 Top20（共 248 条，见 [data/top20.json](data/top20.json)），不足不凑数，更新不降级、不丢已配置技能。
-- **收录门槛**：新收录 ★≥500 或 forks≥50、24 个月内有更新，否则进观察区；长期未用标「吃灰」，使用量只记真实项目。
+- **定期更新**：收藏索引按 GitHub 加星顺序核对；明星技能按收录标准（★≥1000、MIT/Apache-2.0、免费开源、安全审查）精选，20 分类每类 Top20（共 248 条，见 [data/top20.json](data/top20.json)），不足不凑数，更新不降级、不丢已配置技能。
+- **收录门槛**：新收录 ★≥500 或 forks≥50、24 个月内有更新，否则进观察区；长期未用标「吃灰」，使用量只记录真实项目数据。
 - **主流分类**：UI/UX 前端、视频制作/分析、图像视觉、语音音频、语言翻译、文本阅读/编辑、文档办公、编程开发、浏览器自动化、数据分析、Agent 框架、记忆学习、工作流自动化、安全 QA、金融市场、社媒营销、健康医疗、Skills 工具，共 20 类。
 - **记录方式**：只做索引 + 上游链接，不镜像第三方代码；版权与许可证归原作者，安装前先审查来源与许可证。
 
@@ -117,13 +117,13 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 
 1. 顺序：按 GitHub starred 顺序索引。
 2. 分类：20 大能力分类，每技能 1 个主分类 + 至多 3 个次标签。
-3. KPI：按实际项目使用量排名，长期未用标「吃灰」警告；使用量只记真实项目，不编造。
+3. KPI：按实际项目使用量排名，长期未用标「吃灰」警告；使用量只记录真实项目数据，不编造。
 4. 质量门槛：新收录 stars≥500 或 forks≥50、24 个月内有更新，否则进观察区并注明原因。
 5. 更新：技能索引与明星技能定期更新，更新不降级、不丢用户已配置技能。
-6. 安全：只索引+上游链接，不镜像第三方代码；安装前先审查，禁止自修改/自动更新/替换记忆的代码，高风险件不直接安装。
-7. 应用：项目开始前先检索匹配技能并应用，记录真实使用量。
+6. 安全：只索引+上游链接，不镜像第三方代码；安装前先审查；会自我修改、自动更新或替换记忆系统的代码不直接安装，高风险件不直接安装。
+7. 应用：项目开始前先查找匹配的技能并应用，记录真实使用量。
 8. 语言：展示内容多语言（简/繁/英/法等），代码与注释英文。
-9. 底层技术：不用国内非公开底层技术，只用公开开源（含海外）。
+9. 底层技术：不使用国内非公开的底层技术，只用公开开源方案（含海外项目）。
 
 ## License
 
