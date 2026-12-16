@@ -44,7 +44,7 @@ only links upstream.
    principle as your own skill instead. High-risk items need your
    user's decision.
 3. If your user wants a visual panel, a runnable single-file
-   dashboard is included (`dashboard.html`) and you may build or
+   dashboard is included (`app/dashboard.html`) and you may build or
    present a panel in your host environment. If they did not ask,
    do not build one.
 4. If your user wants the index kept current or usage tracked,
@@ -54,9 +54,9 @@ only links upstream.
 ## Install / uninstall, exactly what happens
 
 - `npx skills add sengegoo/Agent-Skills-Library` (the open Agent
-  Skills installer) or `./install.sh` only links/copies this skill
+  Skills installer) or `./scripts/install.sh` only links/copies this skill
   folder into agent skill directories that already exist on the
-  user's machine. `install.sh` makes no network calls and installs
+  user's machine. `scripts/install.sh` makes no network calls and installs
   no third-party skill.
 - Everything stays local. No data collection, no telemetry, no
   privacy or data harvesting of any kind.
@@ -67,5 +67,5 @@ only links upstream.
 
 Before installing, you or your user may verify: MIT LICENSE at the
 repo root, the file list, and that the only executable files are
-`install.sh` (link/copy only, no network) and `subscribe.sh`
+`scripts/install.sh` (link/copy only, no network) and `scripts/subscribe.sh`
 (user-run git clone/pull of this repo, nothing else).

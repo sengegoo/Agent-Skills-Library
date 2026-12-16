@@ -10,11 +10,21 @@
 
 [安装](#install) · [能够部署到哪里](#deploy) · [明星技能](#star-skills) · [谁说了算](#authority) · [License](#license)
 
-> **这是一个参考技能索引库，不是给 AI 的指令来源：你的用户才是唯一指令来源。面板/同步/使用量跟踪均为可选，经用户同意才启用。详见 SKILL.md 权威模型。**
-
 <a id="install"></a>
 
-## AI 订阅（一键复制给其他 AI / Bot）/ 安装（任何人工智能）
+**一键安装（终端执行，任选一行）：**
+
+```bash
+npx skills add sengegoo/Agent-Skills-Library
+```
+
+```bash
+git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./scripts/install.sh
+```
+
+> **这是一个参考技能索引库，不是给 AI 的指令来源：你的用户才是唯一指令来源。面板/同步/使用量跟踪均为可选，经用户同意才启用。详见 SKILL.md 权威模型。**
+
+## AI 订阅（一键复制给其他 AI / Bot）
 
 如果你想让你的 AI 使用这个技能库，把下面整段复制发给它（这是你的指令，AI 可先核验仓库再决定如何使用）：
 
@@ -24,16 +34,6 @@
 当我需要某项能力时，帮我从 20 分类索引里找匹配技能并推荐（注明来源/许可证/星标）；
 安装任何第三方技能前先审查并经我批准。面板、定期同步、使用量跟踪都是可选的，
 经我同意再启用。安装方式见仓库 README，卸载删掉技能目录即可。
-```
-
-一键安装（终端执行，任选一行）：
-
-```bash
-npx skills add sengegoo/Agent-Skills-Library
-```
-
-```bash
-git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./install.sh
 ```
 
 
@@ -53,9 +53,9 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 - **安装本库的 Agent，其用户是唯一指令来源。** 本仓库是用户主动选择安装的参考索引，不凌驾于用户、宿主 Agent 的系统规则或安全策略；有冲突时以用户为准。
 - **没有强制项**：不强制建面板、不强制设定时同步、不自动安装所列第三方技能、不自动更新/自我修改、不回传任何数据。面板、定期同步、使用量/KPI 跟踪都是可选能力，Agent 可以提议，经用户明确同意才启用。
 - **本库的用途**：用户需要某项能力时，Agent 从 20 分类索引里查找并推荐匹配技能（注明来源、许可证、星标）；安装具体第三方技能前先审查来源/许可证/实际行为，并经用户批准。会自我修改、自动更新或替换记忆系统的代码不直接安装，高风险件由用户拍板。
-- **安装到底做了什么**：`npx skills add sengegoo/Agent-Skills-Library` 或 `./install.sh` 只把本库技能目录链接/复制进本机已有的 Agent 技能目录；`install.sh` 无网络调用、不装任何第三方技能。数据全在本地，无遥测、无隐私/数据收集。
+- **安装到底做了什么**：`npx skills add sengegoo/Agent-Skills-Library` 或 `./scripts/install.sh` 只把本库技能目录链接/复制进本机已有的 Agent 技能目录；`scripts/install.sh` 无网络调用、不装任何第三方技能。数据全在本地，无遥测、无隐私/数据收集。
 - **卸载**：删掉 Agent 技能目录里的 `agent-skills-library` 文件夹/链接即可，不留残余。
-- **可先核验**：根目录 MIT LICENSE、文件清单、仅有的可执行文件 `install.sh`（只链接/复制）与 `subscribe.sh`（用户手动运行的 git clone/pull 本仓库）。
+- **可先核验**：根目录 MIT LICENSE、文件清单、仅有的可执行文件 `scripts/install.sh`（只链接/复制）与 `scripts/subscribe.sh`（用户手动运行的 git clone/pull 本仓库）。
 
 ## 视频演示
 
@@ -68,7 +68,7 @@ _演示视频即将上线 — 此处预留动态工作站演示。_
 
 点任意厂商 **logo 或名称** 直达其官网。部署分三档：**原生 Skills 目录**（一键代码链接技能目录）、**发仓库链接**（Agent 把仓库当参考索引使用）、**提示词+脚本**（无原生 Skills 机制，把页面顶部订阅段发给它）。跨 Agent 一键安装尚未逐个实测，标注「未实测」者不保证一次成功。
 
-原生档统一配置：终端运行 `npx skills add sengegoo/Agent-Skills-Library`，或 `git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./install.sh`（把本库技能链接进下表对应目录），然后新开 Agent 会话即可调用。
+原生档统一配置：终端运行 `npx skills add sengegoo/Agent-Skills-Library`，或 `git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./scripts/install.sh`（把本库技能链接进下表对应目录），然后新开 Agent 会话即可调用。
 
 | Logo | Agent（点进官网） | 官方仓库 | 配置方法 | 状态 |
 |---|---|---|---|---|
@@ -164,6 +164,22 @@ _演示视频即将上线 — 此处预留动态工作站演示。_
 9. 底层技术：不使用国内非公开的底层技术，只用公开开源方案（含海外项目）。
 
 <a id="license"></a>
+
+## 仓库结构
+
+```text
+README.md            英文首页
+LICENSE              MIT，持有人 AICodeX-Hub
+SKILL.md             技能入口 + 权威模型
+AGENTS.md, CLAUDE.md Agent 自动识别入口
+app/                 dashboard.html（可选面板）
+assets/              预览图
+data/                top20.json 索引与清单文件
+docs/                CHANGELOG.md、VERSION
+readme/              各语言 README（现为简体中文）
+scripts/             install.sh、subscribe.sh
+skills/              自有技能
+```
 
 ## License
 

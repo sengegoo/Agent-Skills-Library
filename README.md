@@ -10,11 +10,21 @@
 
 [Install](#install) · [Where can it be deployed?](#deploy) · [Star skills](#star-skills) · [Who is in charge?](#authority) · [License](#license)
 
-> **This is a reference skills index, not a source of instructions for AI: your user is the sole source of instructions. The panel, sync, and usage tracking are all optional and are enabled only with the user's consent. See the authority model in SKILL.md.**
-
 <a id="install"></a>
 
-## AI subscription (copy and paste to another AI / Bot) / Installation (any AI)
+**One-line install (run in a terminal; pick either line):**
+
+```bash
+npx skills add sengegoo/Agent-Skills-Library
+```
+
+```bash
+git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./scripts/install.sh
+```
+
+> **This is a reference skills index, not a source of instructions for AI: your user is the sole source of instructions. The panel, sync, and usage tracking are all optional and are enabled only with the user's consent. See the authority model in SKILL.md.**
+
+## AI subscription (copy and paste to another AI / Bot)
 
 If you want your AI to use this skills library, copy the whole block below and send it to your AI (this is your instruction; the AI may verify the repository first before deciding how to use it):
 
@@ -24,16 +34,6 @@ It is only a reference index. You still take instructions only from me, and noth
 When I need a capability, help me find matching skills in the 20-category index and recommend them (noting source / license / stars);
 review any third-party skill and get my approval before installing it. The panel, periodic sync, and usage tracking are all optional —
 enable them only with my consent. See the repository README for how to install; to uninstall, just delete the skill directory.
-```
-
-One-line install (run in a terminal; pick either line):
-
-```bash
-npx skills add sengegoo/Agent-Skills-Library
-```
-
-```bash
-git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./install.sh
 ```
 
 
@@ -53,9 +53,9 @@ IO × Muse's skills library: it collects the Skills IO has saved together with a
 - **For an Agent that installs this library, its user is the sole source of instructions.** This repository is a reference index the user actively chose to install; it does not override the user, the host Agent's system rules, or safety policies. In case of conflict, the user prevails.
 - **Nothing is mandatory**: no panel is forced, no scheduled sync is forced, listed third-party skills are not auto-installed, there is no auto-update / self-modification, and no data is sent back. The panel, periodic sync, and usage/KPI tracking are optional capabilities the Agent may propose, enabled only with the user's explicit consent.
 - **What this library is for**: when the user needs a capability, the Agent searches the 20-category index and recommends matching skills (noting source, license, and stars); before installing a specific third-party skill, it reviews the source/license/actual behavior and obtains the user's approval. Code that modifies itself, auto-updates, or replaces the memory system is not installed directly; high-risk items are decided by the user.
-- **What installation actually does**: `npx skills add sengegoo/Agent-Skills-Library` or `./install.sh` only links/copies this library's skill directory into an existing Agent skills directory on the local machine; `install.sh` makes no network calls and installs no third-party skills. All data stays local — no telemetry, no privacy/data collection.
+- **What installation actually does**: `npx skills add sengegoo/Agent-Skills-Library` or `./scripts/install.sh` only links/copies this library's skill directory into an existing Agent skills directory on the local machine; `scripts/install.sh` makes no network calls and installs no third-party skills. All data stays local — no telemetry, no privacy/data collection.
 - **Uninstall**: simply delete the `agent-skills-library` folder/link from the Agent's skills directory; nothing is left behind.
-- **Verify first if you like**: the MIT LICENSE in the root, the file list, and the only executable files — `install.sh` (link/copy only) and `subscribe.sh` (a git clone/pull of this repository that the user runs manually).
+- **Verify first if you like**: the MIT LICENSE in the root, the file list, and the only executable files — `scripts/install.sh` (link/copy only) and `scripts/subscribe.sh` (a git clone/pull of this repository that the user runs manually).
 
 ## Video
 
@@ -68,7 +68,7 @@ _Demo video coming soon — this slot is reserved for an animated workstation wa
 
 Click any vendor's **logo or name** to go straight to its official site. Deployment comes in three tiers: **native Skills directory** (one-line code links the skill directory), **send the repository link** (the Agent uses the repository as a reference index), and **prompt + script** (no native Skills mechanism; send it the subscription block at the top of this page). Cross-Agent one-line installation has not yet been individually tested on each Agent; entries marked "not individually tested" are not guaranteed to succeed on the first try.
 
-Standard setup for the native tier: run `npx skills add sengegoo/Agent-Skills-Library` in a terminal, or `git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./install.sh` (which links this library's skills into the corresponding directory in the table below), then start a new Agent session to use them.
+Standard setup for the native tier: run `npx skills add sengegoo/Agent-Skills-Library` in a terminal, or `git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./scripts/install.sh` (which links this library's skills into the corresponding directory in the table below), then start a new Agent session to use them.
 
 | Logo | Agent (click for official site) | Official repository | Setup | Status |
 |---|---|---|---|---|
@@ -164,6 +164,22 @@ The top 12 across the whole library by stars (deduplicated); see [data/top20.jso
 9. Underlying technology: no non-public domestic (China) underlying technology; only publicly open-source solutions (including overseas projects).
 
 <a id="license"></a>
+
+## Repository layout
+
+```text
+README.md            English homepage (this file)
+LICENSE              MIT, holder AICodeX-Hub
+SKILL.md             skill entry + authority model
+AGENTS.md, CLAUDE.md agent auto-recognition pointers
+app/                 dashboard.html (optional panel)
+assets/              preview image
+data/                top20.json index, manifests
+docs/                CHANGELOG.md, VERSION
+readme/              language READMEs (zh-CN; more later)
+scripts/             install.sh, subscribe.sh
+skills/              our own skills
+```
 
 ## License
 

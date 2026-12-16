@@ -1,0 +1,6 @@
+.env
+*.env
+*secret*
+*token*
+__pycache__/
+release/

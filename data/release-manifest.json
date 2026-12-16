@@ -1,0 +1,83 @@
+{
+  "version": "V0.1",
+  "build": "001",
+  "channel": "public",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "879ba016c19f39c2ed09738d1b5343c9a5a4bc6bd74d5d9f7776f1715ecb3d52"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "74387dd4e261021230f0a6afc1b25cb855995601615176f99dea9b6d8e64f1bc"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "74387dd4e261021230f0a6afc1b25cb855995601615176f99dea9b6d8e64f1bc"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "dde08b84231668603580fd2c66a34246d8282e9eb93f996f52f63a2427b8abcf"
+    },
+    {
+      "path": "README.md",
+      "sha256": "b311e97616863738017afba27d1b55a0384da886f30958b119f32ad1c7a77bef"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "e273fb8ba89945ee2e322f14c78c404960d2d7b14e54b31d057ca499fd58542c"
+    },
+    {
+      "path": "app/dashboard.html",
+      "sha256": "bab01acf9549a267bff17f8adbb9860c698dd143334c4a5c43212382786c6a32"
+    },
+    {
+      "path": "assets/preview.svg",
+      "sha256": "2015b463e56a3ec78109ca7b587b228ce8521b95658ade6a4af89518ba9e3703"
+    },
+    {
+      "path": "data/manifest.json",
+      "sha256": "aad75111ec552a074a809e1619184060fc4729d0a9104e79e7ffe355b98a532c"
+    },
+    {
+      "path": "data/top20.json",
+      "sha256": "1c9caab4c04fe403bf2a1ad46ce1a5351c6170d22e936786342699be94dc4d17"
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "sha256": "f5cf1bd9b27acb6cf22af3aff040d469c54a952f8c0d2abaf8548a80249d0f1e"
+    },
+    {
+      "path": "docs/VERSION",
+      "sha256": "527e754aadfb367df351742a526bc6406dce0a3f082db7b292b4b485f9d5c0bd"
+    },
+    {
+      "path": "readme/README.zh-CN.md",
+      "sha256": "11b3e8d7f26be6c198482b83c61fa3e946d7ac986fc581e342af5a15f850a5cd"
+    },
+    {
+      "path": "scripts/install.sh",
+      "sha256": "b2a021235f2d6bca5fe11350edef577e7a771344612afc5b1d76c9ca977dcf67"
+    },
+    {
+      "path": "scripts/subscribe.sh",
+      "sha256": "c4578ea3f1cfd871cc922fb05fcbca3cf93d6e1d16576a47b81239295b2675b0"
+    },
+    {
+      "path": "skills/active_learning/SKILL.md",
+      "sha256": "160c1404931af55aca4d9a51455b4dfc796fd88f52680bdc405efb17d484a450"
+    },
+    {
+      "path": "skills/agent-skills-library/SKILL.md",
+      "sha256": "e273fb8ba89945ee2e322f14c78c404960d2d7b14e54b31d057ca499fd58542c"
+    },
+    {
+      "path": "skills/defect_audit_loop/SKILL.md",
+      "sha256": "e72026fc70cc0c37337340058e64e300f561f156b63fe8c82decfe9feba488cd"
+    },
+    {
+      "path": "skills/verify_space_repairs/SKILL.md",
+      "sha256": "f92339ae57bf4fbe3233f21220026c52ff3628041bd88c55330fcebd2e6911fd"
+    }
+  ]
+}

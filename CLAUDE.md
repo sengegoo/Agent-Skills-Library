@@ -7,6 +7,6 @@ safety policy.
 
 If the user sends this repository link, ask or infer what they want:
 look up or recommend skills from the index, or — only if they ask —
-present the optional dashboard panel (`dashboard.html` included).
+present the optional dashboard panel (`app/dashboard.html` included).
 No mandatory panel build, sync schedule, or third-party skill
 installation. See SKILL.md for the full authority model.

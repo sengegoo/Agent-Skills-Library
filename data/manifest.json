@@ -1,0 +1,17 @@
+{
+  "name": "Agent-Skills-Library",
+  "version": "V0.1",
+  "channel": "public",
+  "updated_at": "2026-12-16",
+  "rules": "README.md#core-rules",
+  "entrypoints": {
+    "subscribe": "scripts/subscribe.sh",
+    "index": "README.md"
+  },
+  "update": {
+    "mode": "git-pull-ff-only",
+    "check": "manifest.version",
+    "rollback": "git checkout <previous-tag>"
+  },
+  "build": "001"
+}
