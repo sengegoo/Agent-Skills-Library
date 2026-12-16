@@ -16,8 +16,12 @@
       "sha256": "f8442b95b36898daddfea0b0128b6ccee92875eb1328aa75fd5d65dcc9fac703"
     },
     {
+      "path": "LICENSE",
+      "sha256": "d9dffb3b6405467fb91b25a581266f6165076430e8acf4c8f9e053bd9cc75f48"
+    },
+    {
       "path": "README.md",
-      "sha256": "332f53ec610e51c4585dde9de671cf7ddb0181a3ab726706b5cf5775472727e3"
+      "sha256": "65710f8ee3f05fec7ebd09f65e89e49a4d499b0e4d29ae28d22e034d79522806"
     },
     {
       "path": "SKILL.md",

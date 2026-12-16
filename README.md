@@ -5,8 +5,24 @@
 
 <img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/preview.svg" width="390" alt="Preview">
 
+## AI 订阅（一键复制给其他 AI / Bot）/ 安装（任何人工智能）
+
+把下面整段复制发给任意 AI，它会自动识别并按规则执行：
+
+```text
+订阅我的技能库：https://github.com/sengegoo/Agent-Skills-Library
+请拉取仓库 README 的核心规则并严格执行：starred 顺序、20 分类、KPI 排名与吃灰警告、
+质量门槛、定期更新、只索引不镜像、安装前审查、项目前先匹配技能。
+```
+
+一键安装（终端执行，任选一行）：
+
 ```bash
 npx skills add sengegoo/Agent-Skills-Library
+```
+
+```bash
+git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./install.sh
 ```
 
 
@@ -66,41 +82,36 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 
 ### 能够部署到哪里（Agent）
 
-本库可部署/安装到以下 Agent。方式分三档：**原生 Skills 目录**（clone 后 `./install.sh` 自动链接，或 `npx skills add sengegoo/Agent-Skills-Library`）、**发仓库链接给 Agent**（按 SKILL.md 识别构建）、**提示词+脚本**（无原生 Skills 机制，把下方 AI 订阅段发给它执行）。跨 Agent 一键安装尚未逐个实测，标注「未实测」者不保证一次成功。
+点任意厂商 **logo 或名称** 直达其官网。部署分三档：**原生 Skills 目录**（一键代码自动链接）、**发仓库链接**（Agent 按 SKILL.md 识别构建）、**提示词+脚本**（无原生 Skills 机制，把页面顶部 AI 订阅段发给它执行）。跨 Agent 一键安装尚未逐个实测，标注「未实测」者不保证一次成功。
 
-| Agent | 官方仓库地址 | 部署方式 | 状态 |
-|---|---|---|---|
-| Muse（Meta） | 本体无公开官方 GitHub 仓（不放猜测地址）；本库 [sengegoo/Agent-Skills-Library](https://github.com/sengegoo/Agent-Skills-Library) | 原生：可直接使用；发链接可识别 | ✅ 已在用 |
-| Claude Code | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 原生 `~/.claude/skills`，install.sh / npx skills | 未实测 |
-| Codex | [openai/codex](https://github.com/openai/codex) | 原生 `~/.codex/skills`，install.sh / npx skills | 未实测 |
-| Cursor | [cursor/cursor](https://github.com/cursor/cursor) | 原生 `~/.cursor/skills`，install.sh / npx skills | 未实测 |
-| Gemini CLI | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 原生 `~/.gemini/skills`，install.sh / npx skills | 未实测 |
-| OpenCode | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 原生 `~/.config/opencode/skills`，install.sh / npx skills | 未实测 |
-| 通用 Agent Skills 目录 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | 原生 `~/.agents/skills`，install.sh 自动链接 | 未实测 |
-| OpenClaw | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 发仓库链接给 Agent 按 SKILL.md 构建 | 未实测 |
-| Hermes | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 发仓库链接给 Agent 按 SKILL.md 构建 | 未实测 |
-| Grok | [xai-org/grok-build](https://github.com/xai-org/grok-build)（官方编程 Agent） | 发仓库链接 / AI 订阅段提示词 | 未实测 |
-| Kimi | [MoonshotAI/kimi-code](https://github.com/MoonshotAI/kimi-code)（Kimi Code CLI） | 发仓库链接 / AI 订阅段提示词 | 未实测 |
-| 豆包 | 未核实到官方 Agent GitHub 仓，不放猜测地址 | 提示词+脚本：发 AI 订阅段，无原生一键 | 提示词方式 |
-| DeepSeek | [deepseek-ai](https://github.com/deepseek-ai)（官方模型仓，非 Skills 宿主） | 提示词+脚本：发 AI 订阅段，无原生一键 | 提示词方式 |
+原生档统一配置：终端运行 `npx skills add sengegoo/Agent-Skills-Library`，或 `git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./install.sh`（把本库技能链接进下表对应目录），然后新开 Agent 会话即可调用。
 
-**工作流集成**（非 Agent 部署目标）：[n8n-io/n8n](https://github.com/n8n-io/n8n) 本项目 n8n 节点流可导入 n8n；[langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) Agent 图工作流；[modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) MCP 官方参考服务器。
+| Logo | Agent（点进官网） | 官方仓库 | 配置方法 | 状态 |
+|---|---|---|---|---|
+| <a href="https://ai.meta.com/muse/"><img src="https://cdn.simpleicons.org/meta" height="28" alt="Meta Muse"></a> | [Muse（Meta）](https://ai.meta.com/muse/) | 本体无公开官方 GitHub 仓（不放猜测地址）；本库 [sengegoo/Agent-Skills-Library](https://github.com/sengegoo/Agent-Skills-Library) | 原生：可直接使用；把本仓库链接发给 Muse，它按 SKILL.md 识别构建 | ✅ 已在用 |
+| <a href="https://claude.com/product/claude-code"><img src="https://cdn.simpleicons.org/claude" height="28" alt="Claude Code"></a> | [Claude Code](https://claude.com/product/claude-code) | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 原生：运行上方一键代码，技能链接到 `~/.claude/skills`，新开会话调用 | 未实测 |
+| <a href="https://openai.com/codex/"><img src="https://openai.com/favicon.ico" height="28" alt="OpenAI Codex"></a> | [Codex（OpenAI）](https://openai.com/codex/) | [openai/codex](https://github.com/openai/codex) | 原生：运行上方一键代码，技能链接到 `~/.codex/skills`，新开会话调用 | 未实测 |
+| <a href="https://cursor.com/"><img src="https://cdn.simpleicons.org/cursor" height="28" alt="Cursor"></a> | [Cursor](https://cursor.com/) | [cursor/cursor](https://github.com/cursor/cursor) | 原生：运行上方一键代码，技能链接到 `~/.cursor/skills`，新开会话调用 | 未实测 |
+| <a href="https://geminicli.com/"><img src="https://cdn.simpleicons.org/googlegemini" height="28" alt="Gemini CLI"></a> | [Gemini CLI（Google）](https://geminicli.com/) | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 原生：运行上方一键代码，技能链接到 `~/.gemini/skills`，新开会话调用 | 未实测 |
+| <a href="https://opencode.ai/"><img src="https://cdn.simpleicons.org/opencode" height="28" alt="OpenCode"></a> | [OpenCode](https://opencode.ai/) | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 原生：运行上方一键代码，技能链接到 `~/.config/opencode/skills`，新开会话调用 | 未实测 |
+| <a href="https://agentskills.io/"><img src="https://cdn.simpleicons.org/agentskills" height="28" alt="Agent Skills"></a> | [通用 Agent Skills 目录](https://agentskills.io/) | [vercel-labs/skills](https://github.com/vercel-labs/skills) | 原生：运行上方一键代码，技能链接到 `~/.agents/skills`，支持该目录的 Agent 自动识别 | 未实测 |
+| <a href="https://openclaw.ai/"><img src="https://openclaw.ai/favicon.svg" height="28" alt="OpenClaw"></a> | [OpenClaw](https://openclaw.ai/) | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 发链接：把本仓库链接发给 OpenClaw，让它按仓库 SKILL.md 识别构建 | 未实测 |
+| <a href="https://hermesagent.com/"><img src="https://hermesagent.com/favicon.ico" height="28" alt="Hermes"></a> | [Hermes（Nous Research）](https://hermesagent.com/) | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 发链接：把本仓库链接发给 Hermes，让它按仓库 SKILL.md 识别构建 | 未实测 |
+| <a href="https://grok.com/"><img src="https://x.ai/favicon.ico" height="28" alt="Grok"></a> | [Grok（xAI）](https://grok.com/) | [xai-org/grok-build](https://github.com/xai-org/grok-build)（官方编程 Agent） | 发链接：把本仓库链接或页面顶部 AI 订阅段发给 Grok 执行 | 未实测 |
+| <a href="https://www.kimi.com/"><img src="https://cdn.simpleicons.org/kimi" height="28" alt="Kimi"></a> | [Kimi（月之暗面）](https://www.kimi.com/) | [MoonshotAI/kimi-code](https://github.com/MoonshotAI/kimi-code)（Kimi Code CLI） | 发链接：把本仓库链接或页面顶部 AI 订阅段发给 Kimi 执行 | 未实测 |
+| <a href="https://www.doubao.com/"><img src="https://cdn.simpleicons.org/bytedance" height="28" alt="豆包"></a> | [豆包（字节跳动）](https://www.doubao.com/) | 未核实到官方 Agent GitHub 仓，不放猜测地址 | 提示词+脚本：把页面顶部 AI 订阅段发给豆包执行，无原生一键 | 提示词方式 |
+| <a href="https://www.deepseek.com/"><img src="https://cdn.simpleicons.org/deepseek" height="28" alt="DeepSeek"></a> | [DeepSeek](https://www.deepseek.com/) | [deepseek-ai](https://github.com/deepseek-ai)（官方模型仓，非 Skills 宿主） | 提示词+脚本：把页面顶部 AI 订阅段发给 DeepSeek 执行，无原生一键 | 提示词方式 |
+
+**工作流集成**（非 Agent 部署目标）：<a href="https://n8n.io/"><img src="https://cdn.simpleicons.org/n8n" height="20" alt="n8n"></a> [n8n](https://n8n.io/)（[n8n-io/n8n](https://github.com/n8n-io/n8n)）节点流可导入；<a href="https://www.langchain.com/langgraph"><img src="https://cdn.simpleicons.org/langchain" height="20" alt="LangGraph"></a> [LangGraph](https://www.langchain.com/langgraph)（[langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)）Agent 图工作流；<a href="https://modelcontextprotocol.io/"><img src="https://cdn.simpleicons.org/modelcontextprotocol" height="20" alt="MCP"></a> [MCP](https://modelcontextprotocol.io/)（[modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)）官方参考服务器。
 
 **Skills 标准参照**：[anthropics/skills](https://github.com/anthropics/skills) Anthropic 官方 Agent Skills 公开仓；[vercel-labs/skills](https://github.com/vercel-labs/skills) 开放 Agent Skills 工具（npx skills）。
 
-## 更新与收录说明
+## 更新与记录说明
 
-**什么时候更新**
-- 明星技能定期从全 GitHub 按门禁精选更新（20 分类每类 Top20），数据文件 `data/top20.json` 随库更新。
-- 收藏索引按 starred 顺序维护，定期核对上游更新。
-
-**什么条件收录 Skills**
-- IO 收藏：IO 本人加星标的技能类仓库进索引（当前 105 个技能类 / 468 个收藏），按 starred 顺序，1 个主分类 + 至多 3 个次标签。
-- 质量门槛：新收录 ★≥500 或 forks≥50、24 个月内有更新，否则进观察区并注明原因；长期未用标「吃灰」，使用量只记真实项目。
-- 明星 Top20：★≥1000、MIT/Apache-2.0、免费开源、活跃维护、安全审查（启发式，安装前仍需人工复核）；20 分类每类 Top20，不足 20 不凑数；更新不降级、不丢用户已配置技能。
-
-**收录哪些主流 Skills**
-覆盖 20 大主流能力分类：UI/UX 前端、视频制作、视频分析、图像视觉、语音音频、语言翻译、文本阅读、文本编辑、文档办公、编程开发、浏览器自动化、数据分析、Agent 框架、记忆学习、工作流自动化（n8n）、安全 QA、金融市场、社媒营销、健康医疗、Skills 工具。只做索引 + 上游链接，不镜像第三方代码；版权与许可证归原作者，安装前先审查来源与许可证。
+- **定期更新**：收藏索引按 starred 顺序核对；明星技能按门禁（★≥1000、MIT/Apache-2.0、免费开源、安全审查）精选，20 分类每类 Top20（共 248 条，见 [data/top20.json](data/top20.json)），不足不凑数，更新不降级、不丢已配置技能。
+- **收录门槛**：新收录 ★≥500 或 forks≥50、24 个月内有更新，否则进观察区；长期未用标「吃灰」，使用量只记真实项目。
+- **主流分类**：UI/UX 前端、视频制作/分析、图像视觉、语音音频、语言翻译、文本阅读/编辑、文档办公、编程开发、浏览器自动化、数据分析、Agent 框架、记忆学习、工作流自动化、安全 QA、金融市场、社媒营销、健康医疗、Skills 工具，共 20 类。
+- **记录方式**：只做索引 + 上游链接，不镜像第三方代码；版权与许可证归原作者，安装前先审查来源与许可证。
 
 ## 核心规则（Core Rules）
 
@@ -114,19 +125,10 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 8. 语言：展示内容多语言（简/繁/英/法等），代码与注释英文。
 9. 底层技术：不用国内非公开底层技术，只用公开开源（含海外）。
 
-## AI 订阅（一键复制给其他 AI / Bot）
+## License
 
-把下面整段复制发给任意 AI，它会自动识别并按规则执行：
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-```text
-订阅我的技能库：https://github.com/sengegoo/Agent-Skills-Library
-请拉取仓库 README 的核心规则并严格执行：starred 顺序、20 分类、KPI 排名与吃灰警告、
-质量门槛、定期更新、只索引不镜像、安装前审查、项目前先匹配技能。
-```
+本仓库自有代码、文档与索引采用 [MIT License](LICENSE) 开源（Copyright (c) 2026 IO (sengegoo)）。
 
-## Install (any AI)
-
-```bash
-git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./install.sh
-# or: npx skills add sengegoo/Agent-Skills-Library
-```
+本库只做索引 + 上游链接：所列第三方 Skills 的版权与许可证归其原作者所有，各自遵循其上游仓库的许可证，本仓库不主张其所有权；使用/安装前请先审查来源与许可证。
