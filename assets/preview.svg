@@ -1,11 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
-<rect width="900" height="420" fill="#0b1020"/>
-<text x="40" y="60" fill="#fff" font-size="34" font-family="sans-serif">Agent Skills Library</text>
-<text x="40" y="95" fill="#8ab" font-size="16" font-family="sans-serif">18 categories · KPI ranking · 24h sync · 72h deep check</text>
-<g font-family="sans-serif" font-size="15" fill="#dfe8ff">
-<rect x="40" y="130" width="250" height="110" rx="14" fill="#151d38"/><text x="60" y="175">UI / Video / Image</text><text x="60" y="205" fill="#9fb">Design and media skills</text>
-<rect x="325" y="130" width="250" height="110" rx="14" fill="#151d38"/><text x="345" y="175">Agent / Workflow</text><text x="345" y="205" fill="#9fb">Frameworks and n8n nodes</text>
-<rect x="610" y="130" width="250" height="110" rx="14" fill="#151d38"/><text x="630" y="175">Data / Finance / Security</text><text x="630" y="205" fill="#9fb">Quality gate and KPI</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="700" viewBox="0 0 390 700">
+<rect width="390" height="700" fill="#070b16"/>
+<text x="20" y="42" fill="#fff" font-size="19" font-family="sans-serif">Agent Skills Library</text>
+<text x="20" y="66" fill="#7fd4ff" font-size="12" font-family="sans-serif">Matrix command center · KPI · 18 categories</text>
+<g font-family="sans-serif" font-size="13" fill="#e8f2ff">
+<rect x="20" y="90" width="165" height="86" rx="12" fill="#101a33"/><text x="34" y="122">UI/UX 设计</text><text x="34" y="148" fill="#8ab">16 skills</text>
+<rect x="205" y="90" width="165" height="86" rx="12" fill="#101a33"/><text x="219" y="122">视频制作</text><text x="219" y="148" fill="#8ab">17 skills</text>
+<rect x="20" y="192" width="165" height="86" rx="12" fill="#101a33"/><text x="34" y="224">Agent 框架</text><text x="34" y="250" fill="#8ab">11 skills</text>
+<rect x="205" y="192" width="165" height="86" rx="12" fill="#101a33"/><text x="219" y="224">文本阅读</text><text x="219" y="250" fill="#8ab">7 skills</text>
 </g>
-<text x="40" y="300" fill="#8ab" font-size="15" font-family="sans-serif">Subscribe once, auto-update, auto-recognize in any AI agent.</text>
+<circle cx="195" cy="390" r="58" fill="#13264d" stroke="#37b6ff" stroke-dasharray="5 5"/>
+<text x="150" y="386" fill="#fff" font-size="15" font-family="sans-serif">SKILLS</text>
+<text x="162" y="408" fill="#7fd4ff" font-size="12" font-family="sans-serif">105 indexed</text>
+<rect x="20" y="490" width="350" height="110" rx="14" fill="#101a33"/>
+<text x="34" y="524" fill="#fff" font-size="14" font-family="sans-serif">n8n pipeline: evaluate → retrieve → apply</text>
+<text x="34" y="552" fill="#8ab" font-size="12" font-family="sans-serif">24h sync · 72h deep check · dust warnings</text>
+<rect x="20" y="626" width="350" height="48" rx="24" fill="#16264a"/>
+<text x="52" y="656" fill="#fff" font-size="13" font-family="sans-serif">总览 · 分类 · KPI · 同步 · 设置</text>
 </svg>
