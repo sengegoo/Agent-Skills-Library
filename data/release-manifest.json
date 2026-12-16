@@ -4,8 +4,16 @@
   "channel": "public",
   "files": [
     {
+      "path": ".cursor/rules/agent-skills-library.mdc",
+      "sha256": "cc7be5527b00edf7a3f8730e60480457704210502f77086f2cf806ecd61e6ebe"
+    },
+    {
       "path": ".github/CONTRIBUTING.md",
       "sha256": "00710eb2ac92c169a683f651d6798ae89a36b2a4e5b1ffa7a2ba2fcce73c2bf1"
+    },
+    {
+      "path": ".github/muse-instructions.md",
+      "sha256": "2afbdf1a03f7d170a5a08c1e68b15debeb7de79644c52c0cff67b047b29020ce"
     },
     {
       "path": ".gitignore",
@@ -20,12 +28,16 @@
       "sha256": "74387dd4e261021230f0a6afc1b25cb855995601615176f99dea9b6d8e64f1bc"
     },
     {
+      "path": "GEMINI.md",
+      "sha256": "2afbdf1a03f7d170a5a08c1e68b15debeb7de79644c52c0cff67b047b29020ce"
+    },
+    {
       "path": "LICENSE",
       "sha256": "dde08b84231668603580fd2c66a34246d8282e9eb93f996f52f63a2427b8abcf"
     },
     {
       "path": "README.md",
-      "sha256": "725b027f4c63f8e9f3174b597f4f21606952cb737385b49ae67f98ad2628c339"
+      "sha256": "dff88de412f1e10a9402700d6331d7f3d412474f7d912f5f73d614ec0b97297d"
     },
     {
       "path": "SKILL.md",
@@ -41,11 +53,15 @@
     },
     {
       "path": "data/manifest.json",
-      "sha256": "aad75111ec552a074a809e1619184060fc4729d0a9104e79e7ffe355b98a532c"
+      "sha256": "a08bc08d02602abc7f0643070fd686466176d024fc9b5b5ea9283473256629b9"
     },
     {
       "path": "data/top20.json",
       "sha256": "1c9caab4c04fe403bf2a1ad46ce1a5351c6170d22e936786342699be94dc4d17"
+    },
+    {
+      "path": "docs/AGENT-MATRIX.md",
+      "sha256": "fea44dea2bcb93d7e294863a9ca3e691537f7c165b2534a8001f5d375b7c7bb6"
     },
     {
       "path": "docs/CHANGELOG.md",

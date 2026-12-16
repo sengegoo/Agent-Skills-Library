@@ -16,7 +16,7 @@
 
 **Follow & join:** [GitHub](https://github.com/sengegoo/Agent-Skills-Library) · [Issues](https://github.com/sengegoo/Agent-Skills-Library/issues) · X (coming soon) · Telegram (coming soon) · Discord (coming soon) · Reddit (coming soon) · 小红书 (coming soon)
 
-[Install](#install) · [Deploy](#deploy) · [Star skills](#star-skills) · [Privacy](#privacy) · [Who is in charge?](#authority) · [Contributing](.github/CONTRIBUTING.md) · [License](#license)
+[Install](#install) · [Deploy](#deploy) · [Agent matrix](docs/AGENT-MATRIX.md) · [Star skills](#star-skills) · [Privacy](#privacy) · [Who is in charge?](#authority) · [Contributing](.github/CONTRIBUTING.md) · [License](#license)
 
 </div>
 

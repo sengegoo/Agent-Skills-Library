@@ -1,17 +1,220 @@
 {
+  "$schema": "agent-skills-library/manifest/v1",
   "name": "Agent-Skills-Library",
   "version": "V0.1",
+  "build": "001",
   "channel": "public",
-  "updated_at": "2026-12-16",
-  "rules": "README.md#core-rules",
-  "entrypoints": {
-    "subscribe": "scripts/subscribe.sh",
-    "index": "README.md"
+  "license": "MIT",
+  "licenseHolder": "AICodeX-Hub",
+  "authority": {
+    "instructionSource": "user only",
+    "panel": "optional, on request",
+    "sync": "optional, with consent",
+    "thirdPartyInstall": "only after review and user approval",
+    "telemetry": false
   },
+  "entrypoints": {
+    "readme": "README.md",
+    "skill": "SKILL.md",
+    "agents": "AGENTS.md",
+    "claude": "CLAUDE.md",
+    "gemini": "GEMINI.md",
+    "cursor": ".cursor/rules/agent-skills-library.mdc",
+    "copilot": ".github/muse-instructions.md",
+    "dashboard": "app/dashboard.html",
+    "install": "scripts/install.sh",
+    "subscribe": "scripts/subscribe.sh",
+    "oneLineInstall": "npx skills add sengegoo/Agent-Skills-Library"
+  },
+  "data": {
+    "index": "data/top20.json",
+    "entries": 248,
+    "categories": 20,
+    "topPerCategory": 20,
+    "minStars": 1000,
+    "licenses": [
+      "MIT",
+      "Apache-2.0"
+    ],
+    "schema": {
+      "generatedAt": "ISO-8601",
+      "categories": "map<categoryId, Entry[]>",
+      "entry": [
+        "fullName",
+        "url",
+        "description",
+        "stars",
+        "forks",
+        "license",
+        "language",
+        "topics",
+        "pushedAt",
+        "primaryCategory",
+        "secondaryCategories",
+        "securityReview"
+      ]
+    }
+  },
+  "agents": [
+    {
+      "id": "muse",
+      "name": "Muse",
+      "discovery": "SKILL.md + AGENTS.md",
+      "install": "send repository link",
+      "panel": "space/panel on request",
+      "status": "in use"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "discovery": "CLAUDE.md + skills/agent-skills-library/SKILL.md",
+      "install": "npx skills add sengegoo/Agent-Skills-Library or ~/.claude/skills",
+      "panel": "dashboard.html",
+      "status": "not individually tested"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "discovery": "AGENTS.md + skills/agent-skills-library/SKILL.md",
+      "install": "npx skills add sengegoo/Agent-Skills-Library or ~/.codex/skills",
+      "panel": "dashboard.html",
+      "status": "not individually tested"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "discovery": ".cursor/rules/agent-skills-library.mdc + AGENTS.md",
+      "install": "npx skills add sengegoo/Agent-Skills-Library or ~/.muse/skills",
+      "panel": "dashboard.html",
+      "status": "not individually tested"
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "discovery": "GEMINI.md + skills/agent-skills-library/SKILL.md",
+      "install": "npx skills add sengegoo/Agent-Skills-Library or ~/.muse/skills",
+      "panel": "dashboard.html",
+      "status": "not individually tested"
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "discovery": "AGENTS.md + skills/agent-skills-library/SKILL.md",
+      "install": "npx skills add sengegoo/Agent-Skills-Library or ~/.config/opencode/skills",
+      "panel": "dashboard.html",
+      "status": "not individually tested"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "discovery": ".github/muse-instructions.md + AGENTS.md",
+      "install": "open repository in Copilot-enabled editor",
+      "panel": "dashboard.html",
+      "status": "not individually tested"
+    },
+    {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "discovery": "SKILL.md (send link)",
+      "install": "send repository link",
+      "panel": "host-dependent",
+      "status": "not individually tested"
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes",
+      "discovery": "SKILL.md (send link)",
+      "install": "send repository link",
+      "panel": "host-dependent",
+      "status": "not individually tested"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "discovery": "README.md + SKILL.md (send link)",
+      "install": "send repository link",
+      "panel": "host-dependent",
+      "status": "not individually tested"
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "discovery": "README.md + SKILL.md (send link)",
+      "install": "send repository link",
+      "panel": "host-dependent",
+      "status": "not individually tested"
+    },
+    {
+      "id": "doubao",
+      "name": "\u8c46\u5305 Doubao",
+      "discovery": "none native",
+      "install": "prompt + script (paste subscription block)",
+      "panel": "none native",
+      "status": "no native one-click"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "discovery": "none native",
+      "install": "prompt + script (paste subscription block)",
+      "panel": "none native",
+      "status": "no native one-click"
+    }
+  ],
+  "devices": [
+    {
+      "form": "phone",
+      "os": [
+        "iOS",
+        "Android",
+        "HarmonyOS",
+        "KaiOS"
+      ],
+      "support": "responsive dashboard + host app"
+    },
+    {
+      "form": "tablet",
+      "os": [
+        "iPadOS",
+        "Android",
+        "Windows (Surface)"
+      ],
+      "support": "responsive dashboard + host app"
+    },
+    {
+      "form": "computer",
+      "os": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "ChromeOS"
+      ],
+      "support": "full: install script, dashboard, agents"
+    },
+    {
+      "form": "watch",
+      "os": [
+        "watchOS",
+        "Wear OS",
+        "Tizen",
+        "Zepp OS"
+      ],
+      "support": "view-only via host phone; no native install"
+    },
+    {
+      "form": "tv-headset",
+      "os": [
+        "tvOS",
+        "Android TV",
+        "webOS",
+        "visionOS",
+        "Horizon OS"
+      ],
+      "support": "browser dashboard view; no native install"
+    }
+  ],
   "update": {
     "mode": "git-pull-ff-only",
-    "check": "manifest.version",
     "rollback": "git checkout <previous-tag>"
-  },
-  "build": "001"
+  }
 }
