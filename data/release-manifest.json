@@ -4,6 +4,10 @@
   "channel": "public",
   "files": [
     {
+      "path": ".github/CONTRIBUTING.md",
+      "sha256": "00710eb2ac92c169a683f651d6798ae89a36b2a4e5b1ffa7a2ba2fcce73c2bf1"
+    },
+    {
       "path": ".gitignore",
       "sha256": "879ba016c19f39c2ed09738d1b5343c9a5a4bc6bd74d5d9f7776f1715ecb3d52"
     },
@@ -21,7 +25,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "d932958bd19f78c466f2d0943ba29eed6006f8b269fa8152e2adb635b11e1e40"
+      "sha256": "87338d425116495c2a778e536cd4b8ed3fdb260b3416c51502b8586a0ed8d931"
     },
     {
       "path": "SKILL.md",

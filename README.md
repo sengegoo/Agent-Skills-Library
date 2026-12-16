@@ -12,11 +12,11 @@
 
 [Install](#install) · [Where can it be deployed?](#deploy) · [Star skills](#star-skills) · [Who is in charge?](#authority) · [License](#license)
 
-**Agent Skills Library** is a curated index of Skills for AI agents. It brings together IO's own saved core skills and a star-skill selection drawn from across GitHub — the Top 20 in each of 20 capability categories, 248 entries in all — so an agent that needs a capability can find the right skill in one place instead of searching blindly or copying code it has not reviewed.
+**Agent Skills Library** began with a simple intent, and that intent remains the core idea of the project: this project itself never takes anyone's privacy or data. It exists to make Skills portable — easy for an AI or Agent to call when a capability is needed, and easy for the people using them to manage and observe their Skills in use, including seeing at a glance which skill an Agent has dispatched. It is also meant to keep learning in use, so that what works in real projects can be kept, reviewed, and carried forward. **[Free, open source, no privacy invasion, non-profit. Let's build it together.](.github/CONTRIBUTING.md)**
 
-Every entry is index-only: a name, a short description, its stars, its license, and a link upstream to the original repository. Nothing here mirrors third-party code, and copyright and licenses stay with the original authors. Entries pass quality gates before they are listed (star/fork thresholds, recent maintenance, MIT/Apache-2.0, free and open source, and a security review), and the index is refreshed periodically without ever downgrading what a user has already configured.
+With that intent, the library brings together IO's own saved core skills and a star-skill selection drawn from across GitHub — the Top 20 in each of 20 capability categories, 248 entries in all — so an Agent that needs a capability can find a suitable skill in one place instead of searching blindly or copying code it has not reviewed. Every entry is index-only: a name, a short description, its stars, its license, and a link upstream to the original repository. Nothing here mirrors third-party code, and copyright and licenses stay with the original authors.
 
-The library is built to be deployed to mainstream AI Agents — Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Muse, and more — through a native Skills directory, by sending the repository link, or with a prompt plus script. Crucially, it works under a user-directed authority model: the installing agent's user is the sole source of instructions, the panel/sync/usage tracking are optional and consent-based, no listed third-party skill is ever auto-installed, and there is no telemetry. **Free and open source under the MIT license (holder: AICodeX-Hub).**
+Entries pass quality gates before they are listed (star/fork thresholds, recent maintenance, MIT/Apache-2.0, free and open source, and a security review), and a specific third-party skill is reviewed before it is installed; high-risk code is not installed directly. The library can be deployed to mainstream AI Agents — Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Muse, and more — through a native Skills directory, by sending the repository link, or with a prompt plus script. Throughout, the user remains the sole source of instructions: this repository is a reference, not a command, the panel, sync, and usage tracking are optional and consent-based, no listed third-party skill is auto-installed, and there is no telemetry. **Free and open source under the MIT license (holder: AICodeX-Hub).**
 
 > **Note**
 >
@@ -191,6 +191,7 @@ docs/                CHANGELOG.md, VERSION
 readme/              language READMEs (zh-CN; more later)
 scripts/             install.sh, subscribe.sh
 skills/              our own skills
+.github/             CONTRIBUTING.md
 ```
 
 ## License
