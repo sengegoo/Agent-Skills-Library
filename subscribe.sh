@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Agent Skills Library subscription updater
+# Usage: bash subscribe.sh [target-dir]
+set -euo pipefail
+REPO="https://github.com/sengegoo/muse-skills-library.git"
+DIR="${1:-$HOME/Agent-Skills-Library}"
+if [ -d "$DIR/.git" ]; then
+  git -C "$DIR" pull --ff-only
+else
+  git clone "$REPO" "$DIR"
+fi
+echo "Skills library updated at $DIR"
+echo "Read $DIR/README.md core rules and apply them."
