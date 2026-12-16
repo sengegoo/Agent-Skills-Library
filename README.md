@@ -129,6 +129,6 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-本仓库自有代码、文档与索引采用 [MIT License](LICENSE) 开源（Copyright (c) 2026 IO (sengegoo)）。
+本仓库自有代码、文档与索引采用 [MIT License](LICENSE) 开源（Copyright (c) 2026 AICodeX-Hub）。
 
 本库只做索引 + 上游链接：所列第三方 Skills 的版权与许可证归其原作者所有，各自遵循其上游仓库的许可证，本仓库不主张其所有权；使用/安装前请先审查来源与许可证。
