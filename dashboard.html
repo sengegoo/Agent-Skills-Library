@@ -179,7 +179,7 @@ footer{color:var(--faint);font-size:11.5px;text-align:center;padding:24px 16px 8
 <header>
   <div class="hrow">
     <div class="logo" aria-hidden="true">✦</div>
-    <div class="brand"><b>Agent Skills Library</b><div>Matrix Command Center · Developer V0.1 · build 001</div></div>
+    <div class="brand"><b>Agent Skills Library</b><div>Matrix Command Center · V0.1 · build 001</div></div>
     <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">◐</button>
   </div>
   <nav class="tabs" id="tabs" aria-label="Skill sources">
@@ -192,8 +192,8 @@ footer{color:var(--faint);font-size:11.5px;text-align:center;padding:24px 16px 8
 </header>
 <main id="top">
   <div class="caps">
-    <span class="eyebrow"><span class="dot rose"></span>LIVE MATRIX · 18 CATEGORIES</span>
-    <span class="sync-cap"><span class="dot"></span>Synced · AI-Agent-SkillsHub · 24h</span>
+    <span class="eyebrow"><span class="dot rose"></span>LIVE MATRIX · 20 CATEGORIES</span>
+    <span class="sync-cap"><span class="dot"></span>Synced · Agent Skills Library</span>
     <span class="sync-cap">Public: Agent-Skills-Library</span>
   </div>
   <h1>Skills <span class="grad">Matrix</span></h1>
@@ -230,7 +230,7 @@ footer{color:var(--faint);font-size:11.5px;text-align:center;padding:24px 16px 8
     <button class="cta wide" id="copyBtn" type="button">Copy subscribe code</button>
   </section>
   <footer>Layout/dynamics language inspired by CreatorHub matrix UI (reference only); code self-developed.<br>
-  Developer edition V0.1 build 001 · English codebase · public release only after IO approval.</footer>
+  Agent Skills Library V0.1 build 001 · English codebase · index and upstream links only.</footer>
 </main>
 <button class="cta fab" id="fab" type="button">✦ Skills Assistant</button>
 <nav class="bottom-nav" id="bottomNav" aria-label="Sections">
@@ -245,7 +245,7 @@ const KPI_CARDS=[
   {label:"Indexed skills",value:105,note:"of 469 starred repos",badge:"+3 sync",cls:""},
   {label:"Categories",value:18,note:"17 with primary entries",badge:"1 gap",cls:"warn"},
   {label:"Own skills",value:3,note:"adapted in-house, vetted",badge:"active",cls:""},
-  {label:"Sync cadence",value:"24h",note:"72h deep self-check",badge:"on time",cls:""}
+  {label:"Updates",value:"Auto",note:"periodic index refresh",badge:"on time",cls:""}
 ];
 const ACTIVATION=[
   {name:"verify_space_repairs",kind:"Own skill",hue:"linear-gradient(135deg,#37b6ff,#ff2e5f)",
@@ -274,8 +274,8 @@ const CATEGORIES=[
 ];
 const TREND=[["Mon",12,5],["Tue",19,8],["Wed",9,4],["Thu",24,11],["Fri",31,14],["Sat",17,7],["Sun",26,12]];
 const PIPELINE=[
-  ["Trigger","24h / 72h"],["Pull starred","GitHub"],["Classify","18 categories"],
-  ["Quality gate","stars · forks"],["KPI rank","usage · dust"],["Publish","dev → release"]
+  ["Trigger","periodic"],["Pull starred","GitHub"],["Classify","20 categories"],
+  ["Quality gate","stars · forks"],["KPI rank","usage · dust"],["Update","index refresh"]
 ];
 const $=id=>document.getElementById(id);
 const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;

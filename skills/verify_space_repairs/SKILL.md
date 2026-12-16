@@ -14,7 +14,7 @@
 
 ## Reproduce the exact path
 
-- Open the current build with `artifact.inspect` and exercise the reported path itself, starting from the same section and state the user was in.
+- Open the current build and exercise the reported path itself, starting from the same section and state the user was in.
 
 - Test refresh from inside a non-default section, not only from the landing view. Confirm the section, subtopic, filters, sort and scroll position survive and the data updates in place.
 
@@ -54,11 +54,9 @@
 
 - Keep the check open until the user test comes back. A confirmed path closes it and a failed path reopens it with the new evidence attached.
 
-## Available connectors
+## Finding related skills
 
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+- Search the skills library and the web for maintained skills, APIs or MCP servers that fit the repair, and review any third-party skill before installing it.
 
 ## Alternatives for better results
 

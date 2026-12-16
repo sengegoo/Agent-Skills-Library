@@ -9,7 +9,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "ca71ffe151e3d121eb02b2bbca810246ad0a5001c52c88499df7f09228b6b156"
+      "sha256": "4af5951d03b4bdb17e3509b36e89dbde1fbddb985ba8865f98cadcdb608031a0"
     },
     {
       "path": "CLAUDE.md",
@@ -21,23 +21,23 @@
     },
     {
       "path": "SKILL.md",
-      "sha256": "17547793b3800fbcb1e30c807b6c2f9a12d23babb480726919cd2b1d051fb385"
+      "sha256": "11182902bacaee105a48ba3fe9564c758490f0ef9efa15597557257d3e3debea"
     },
     {
       "path": "VERSION",
-      "sha256": "1f1f9f5e9aa13737ab1cc7c356617c298649aa45f9b826c5c2d96bb5c293f74b"
+      "sha256": "527e754aadfb367df351742a526bc6406dce0a3f082db7b292b4b485f9d5c0bd"
     },
     {
       "path": "assets/preview.svg",
-      "sha256": "b3090b005a5ba01054a4ed1f30f99f1d6f7e058d16702634c0aae20eeed00381"
+      "sha256": "2015b463e56a3ec78109ca7b587b228ce8521b95658ade6a4af89518ba9e3703"
     },
     {
       "path": "dashboard.html",
-      "sha256": "2c0c7c0b197fb451b56e3eb6b228bb97293bd9c0fcaa55aad04f93a8ca242411"
+      "sha256": "bab01acf9549a267bff17f8adbb9860c698dd143334c4a5c43212382786c6a32"
     },
     {
       "path": "data/top20.json",
-      "sha256": "c4d5ebd16dd1c8df183aa414562cc481fadb4680075ba02acf4aead9e36bbf80"
+      "sha256": "1c9caab4c04fe403bf2a1ad46ce1a5351c6170d22e936786342699be94dc4d17"
     },
     {
       "path": "install.sh",
@@ -49,19 +49,19 @@
     },
     {
       "path": "skills/active_learning/SKILL.md",
-      "sha256": "58fafbacd5d5be704e32c0096771dd47ff735ee938e7f6819f7d70e552305615"
+      "sha256": "160c1404931af55aca4d9a51455b4dfc796fd88f52680bdc405efb17d484a450"
     },
     {
       "path": "skills/agent-skills-library/SKILL.md",
-      "sha256": "17547793b3800fbcb1e30c807b6c2f9a12d23babb480726919cd2b1d051fb385"
+      "sha256": "11182902bacaee105a48ba3fe9564c758490f0ef9efa15597557257d3e3debea"
     },
     {
       "path": "skills/defect_audit_loop/SKILL.md",
-      "sha256": "e8c013911287081877cf22672fd43677c21812f8f8b2d728f8a40391e49cf309"
+      "sha256": "e72026fc70cc0c37337340058e64e300f561f156b63fe8c82decfe9feba488cd"
     },
     {
       "path": "skills/verify_space_repairs/SKILL.md",
-      "sha256": "92a9f3ae87eae64f4afd157bda5c5fb7741626b3423f078b49ed8eef96df6700"
+      "sha256": "f92339ae57bf4fbe3233f21220026c52ff3628041bd88c55330fcebd2e6911fd"
     },
     {
       "path": "subscribe.sh",
