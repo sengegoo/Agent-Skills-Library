@@ -1,0 +1,13 @@
+name: "verify_space_repairs"
+title: "Verify Space Repairs on the User Path"
+description: "Repair a Space or interactive app and prove each fix on the exact path the user reported before claiming it is done."
+category: "Creation"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  rationale: "In one evening of iterative repairs to a live data hub, fixes were announced as fully landed or ready to deliver and the user then found them still broken on his own path. Refresh jumped sections, a forbidden second timezone remained after a primary and secondary compromise, a video refresh gave no visible reaction, and embedded video still handed off to an external app after jump buttons were removed. Sandbox probes and audit passes had not exercised the reported tap, device behaviour or absolute wording. The behaviour was then re-reported after routine checks claimed an overall pass from data freshness alone, and content scope had been read as interface chrome rather than body text and subtitles. This skill turns each report into acceptance checks, requires evidence per check, and keeps unverified paths provisional."
+  measurement:
+    proxy_metric_id: "objective_success_rate"
+    success_criterion: "Repair and health-check reports separate verified checks from paths not verified on the user device and scope any pass headline to what was exercised, and the user does not re-report the same repaired behaviour as still broken in the following window."
+    window_days: 14
