@@ -8,6 +8,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE) ![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat) ![Categories](https://img.shields.io/badge/categories-20-blue) ![Star skills](https://img.shields.io/badge/star%20skills-248-green)
 
+**关注并加入：** [GitHub](https://github.com/sengegoo/Agent-Skills-Library) · [Issues](https://github.com/sengegoo/Agent-Skills-Library/issues) · X（即将开通）· Telegram（即将开通）· Discord（即将开通）· Reddit（即将开通）
+
 [安装](#install) · [能够部署到哪里](#deploy) · [明星技能](#star-skills) · [谁说了算](#authority) · [License](#license)
 
 <a id="install"></a>
@@ -38,6 +40,16 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 
 
 IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能精选，按 20 大能力分类索引，定期更新，可部署到主流 AI Agent。
+
+**Agent Skills Library** 是一个为 AI Agent 精选的 Skills 索引库。它把 IO 自己收藏的核心技能，与从全 GitHub 精选的明星技能汇集在一起——20 大能力分类、每类 Top20，共 248 条——让需要某项能力的 Agent 能在一个地方找到合适的技能，而不是盲目搜索、或照搬未经审查的代码。
+
+每条收录都只是索引：名称、简短说明、星标数、许可证，以及指向上游原仓库的链接。本库不镜像任何第三方代码，版权与许可证始终归原作者。收录前要过质量门槛（星标/forks 阈值、近期仍在维护、MIT/Apache-2.0、免费开源、安全审查），索引定期更新，且更新不降级、不丢用户已配置的技能。
+
+这个库可以部署到主流 AI Agent——Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Muse 等——通过原生 Skills 目录、发送仓库链接，或提示词加脚本。同时它遵循用户主导的权威模型：安装它的 Agent 只听其用户的指令，面板/同步/使用量跟踪均为可选且需用户同意，所列第三方技能绝不自动安装，也没有任何遥测。**免费开源，MIT 许可证（持有人：AICodeX-Hub）。**
+
+> **说明**
+>
+> 这个库会随生态一起持续生长。如果你知道值得收录的高质量技能、发现某条收录需要更新，或希望新增分类覆盖，欢迎提交 [issue](https://github.com/sengegoo/Agent-Skills-Library/issues) 或 pull request——每一份贡献都会按同样的质量与安全门槛审查后再收录。
 
 ## 亮点
 

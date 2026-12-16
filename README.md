@@ -8,6 +8,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat) ![Categories](https://img.shields.io/badge/categories-20-blue) ![Star skills](https://img.shields.io/badge/star%20skills-248-green)
 
+**Follow & join:** [GitHub](https://github.com/sengegoo/Agent-Skills-Library) · [Issues](https://github.com/sengegoo/Agent-Skills-Library/issues) · X (coming soon) · Telegram (coming soon) · Discord (coming soon) · Reddit (coming soon)
+
 [Install](#install) · [Where can it be deployed?](#deploy) · [Star skills](#star-skills) · [Who is in charge?](#authority) · [License](#license)
 
 <a id="install"></a>
@@ -37,7 +39,15 @@ enable them only with my consent. See the repository README for how to install; 
 ```
 
 
-IO × Muse's skills library: it collects the Skills IO has saved together with a curated selection of star skills from across GitHub, indexed by 20 capability categories, updated periodically, and deployable to mainstream AI Agents.
+**Agent Skills Library** is a curated index of Skills for AI agents. It brings together IO's own saved core skills and a star-skill selection drawn from across GitHub — the Top 20 in each of 20 capability categories, 248 entries in all — so an agent that needs a capability can find the right skill in one place instead of searching blindly or copying code it has not reviewed.
+
+Every entry is index-only: a name, a short description, its stars, its license, and a link upstream to the original repository. Nothing here mirrors third-party code, and copyright and licenses stay with the original authors. Entries pass quality gates before they are listed (star/fork thresholds, recent maintenance, MIT/Apache-2.0, free and open source, and a security review), and the index is refreshed periodically without ever downgrading what a user has already configured.
+
+The library is built to be deployed to mainstream AI Agents — Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Muse, and more — through a native Skills directory, by sending the repository link, or with a prompt plus script. Crucially, it works under a user-directed authority model: the installing agent's user is the sole source of instructions, the panel/sync/usage tracking are optional and consent-based, no listed third-party skill is ever auto-installed, and there is no telemetry. **Free and open source under the MIT license (holder: AICodeX-Hub).**
+
+> **Note**
+>
+> This library keeps growing with the ecosystem. If you know a high-quality skill that belongs here, spot an entry that should be updated, or want a new category covered, you are welcome to open an [issue](https://github.com/sengegoo/Agent-Skills-Library/issues) or send a pull request — every contribution is reviewed against the same quality and safety gates before it is listed.
 
 ## Highlights
 
