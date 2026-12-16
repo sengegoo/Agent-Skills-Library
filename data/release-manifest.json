@@ -21,7 +21,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "51c73dd2a0a8a825cca749331f3d018a00765f40844b9b764adf0e2fea2850f3"
+      "sha256": "d932958bd19f78c466f2d0943ba29eed6006f8b269fa8152e2adb635b11e1e40"
     },
     {
       "path": "SKILL.md",
@@ -53,7 +53,7 @@
     },
     {
       "path": "readme/README.zh-CN.md",
-      "sha256": "3b2f0b6156eac8d46cb9460417365f61164f81596f80dd4ac75db0464157eb95"
+      "sha256": "a6123319efd28d0c8096cb1377a6b797d9afeefe5c014ef2b933fd3763c7fef7"
     },
     {
       "path": "scripts/install.sh",
