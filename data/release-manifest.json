@@ -37,7 +37,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "dff88de412f1e10a9402700d6331d7f3d412474f7d912f5f73d614ec0b97297d"
+      "sha256": "4b49a15d813a51f9788da4a032819e350bc70229972da6d7d16158475ca250a6"
     },
     {
       "path": "SKILL.md",
@@ -61,7 +61,7 @@
     },
     {
       "path": "docs/AGENT-MATRIX.md",
-      "sha256": "fea44dea2bcb93d7e294863a9ca3e691537f7c165b2534a8001f5d375b7c7bb6"
+      "sha256": "7f71b0cc6b9e0a8dbb1f21784256a224a9d60a9b26235d3d78b663a94cc8faa8"
     },
     {
       "path": "docs/CHANGELOG.md",
@@ -72,8 +72,36 @@
       "sha256": "527e754aadfb367df351742a526bc6406dce0a3f082db7b292b4b485f9d5c0bd"
     },
     {
+      "path": "docs/devices/android.md",
+      "sha256": "0d4d0b68af0559917d2a4ce080d1a26d93f2731b32ae6c29d06609fe453bcb24"
+    },
+    {
+      "path": "docs/devices/computer.md",
+      "sha256": "c34e131636eff50971d22a21851da192826f6d03cd181abdf76c0e769d91f6ba"
+    },
+    {
+      "path": "docs/devices/gopro-camera.md",
+      "sha256": "5d9ae04d703a36ffc9c1614581c0ce1dbe53ad0a192a016c74e708061a0e0430"
+    },
+    {
+      "path": "docs/devices/iphone-ios.md",
+      "sha256": "0809cecbe08d1da1da0823e5ea9dbf714bc918f6e242462d42a387ad0e23f6d5"
+    },
+    {
+      "path": "docs/devices/tablet.md",
+      "sha256": "9d736dbdeef2fcb5aeb9522795b388b270501ef72024672edf4531cc57a66981"
+    },
+    {
+      "path": "docs/devices/tv-headset-ar.md",
+      "sha256": "9f3792e55c49b778b0ee1cea10424ca61b4ccc1bcec11d9d4eaf87a707e3b69c"
+    },
+    {
+      "path": "docs/devices/watch.md",
+      "sha256": "9a918637ea5a8aa46f0f24f9d26d8a76f33f81cb3a4d3d7feced4bb66c51c67f"
+    },
+    {
       "path": "readme/README.zh-CN.md",
-      "sha256": "14c38ed145a54e1c35885cbec9f8bda8759735f63a12a3880252897baaf1852c"
+      "sha256": "11b20c2e222044fdc8a2ffa9e89a74b7f41c271436e5289fd38b5a09b9b34a0a"
     },
     {
       "path": "scripts/install.sh",

@@ -121,6 +121,20 @@ Standard setup for the native tier: run `npx skills add sengegoo/Agent-Skills-Li
 
 **Skills standard references**: [anthropics/skills](https://github.com/anthropics/skills), Anthropic's official public Agent Skills repository; [vercel-labs/skills](https://github.com/vercel-labs/skills), open Agent Skills tooling (npx skills).
 
+<a id="devices"></a>
+
+### Supported devices (click for demo & status)
+
+| Device | Status | Demo |
+|---|---|---|
+| [📱 iPhone / iOS](docs/devices/iphone-ios.md) | ✅ Optimized & tested | [Demo](docs/devices/iphone-ios.md#demo) |
+| [📱 Android](docs/devices/android.md) | 🟡 Responsive, not yet device-tested | [Demo](docs/devices/android.md#demo) |
+| [💻 Tablet](docs/devices/tablet.md) | 🟡 Responsive, not yet device-tested | [Demo](docs/devices/tablet.md#demo) |
+| [🖥️ Computer](docs/devices/computer.md) | ✅ Full support | [Demo](docs/devices/computer.md#demo) |
+| [⌚ Watch](docs/devices/watch.md) | ⚪ View-only via phone | [Demo](docs/devices/watch.md#demo) |
+| [🥽 TV / Headset / AR](docs/devices/tv-headset-ar.md) | ⚪ Browser view, coming | [Demo](docs/devices/tv-headset-ar.md#demo) |
+| [🎥 GoPro / action camera](docs/devices/gopro-camera.md) | ⚪ Showcase planned | [Demo](docs/devices/gopro-camera.md#demo) |
+
 ## IO's saved skills library (starred) and star skills
 
 This section has two parts with different sources — do not confuse them: **IO's saved skills** are the core skills IO personally starred on GitHub (full index: 105 skill-type entries / 468 saved repositories); **star skills** are the Top 20 per category (248 entries / 20 categories in total) curated from across GitHub against the inclusion criteria (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), and do not imply IO personally saved them.
@@ -206,7 +220,7 @@ AGENTS.md, CLAUDE.md agent auto-recognition pointers
 app/                 dashboard.html (optional panel)
 assets/              preview image
 data/                top20.json index, manifests
-docs/                CHANGELOG.md, VERSION
+docs/                CHANGELOG.md, VERSION, AGENT-MATRIX.md, devices/
 readme/              language READMEs (zh-CN; more later)
 scripts/             install.sh, subscribe.sh
 skills/              our own skills

@@ -27,10 +27,12 @@ third-party installs happen only when the user asks.
 
 | Form | Operating systems | Support |
 |---|---|---|
-| phone | iOS, Android, HarmonyOS, KaiOS | responsive dashboard + host app |
-| tablet | iPadOS, Android, Windows (Surface) | responsive dashboard + host app |
-| computer | Windows, macOS, Linux, ChromeOS | full: install script, dashboard, agents |
-| watch | watchOS, Wear OS, Tizen, Zepp OS | view-only via host phone; no native install |
-| tv-headset | tvOS, Android TV, webOS, visionOS, Horizon OS | browser dashboard view; no native install |
+| [iPhone / iOS](devices/iphone-ios.md) | iOS | optimized & tested |
+| [Android](devices/android.md) | Android, HarmonyOS, KaiOS | responsive, not yet device-tested |
+| [tablet](devices/tablet.md) | iPadOS, Android, Windows (Surface) | responsive, not yet device-tested |
+| [computer](devices/computer.md) | Windows, macOS, Linux, ChromeOS | full: install script, dashboard, agents |
+| [watch](devices/watch.md) | watchOS, Wear OS, Tizen, Zepp OS | view-only via host phone; no native install |
+| [tv-headset-ar](devices/tv-headset-ar.md) | tvOS, Android TV, webOS, visionOS, Horizon OS | browser dashboard view; no native install |
+| [gopro-camera](devices/gopro-camera.md) | action cameras | showcase planned; no native install |
 
 Machine-readable version: `data/manifest.json`.

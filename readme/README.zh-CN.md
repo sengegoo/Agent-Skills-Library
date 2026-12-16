@@ -123,6 +123,20 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 
 **Skills 标准参照**：[anthropics/skills](https://github.com/anthropics/skills) Anthropic 官方 Agent Skills 公开仓；[vercel-labs/skills](https://github.com/vercel-labs/skills) 开放 Agent Skills 工具（npx skills）。
 
+<a id="devices"></a>
+
+### 支持的设备（点击看演示与状态）
+
+| 设备 | 状态 | 演示 |
+|---|---|---|
+| [📱 iPhone / iOS](../docs/devices/iphone-ios.md) | ✅ 已优化并真机测试 | [演示](../docs/devices/iphone-ios.md#demo) |
+| [📱 Android 安卓](../docs/devices/android.md) | 🟡 响应式就绪，未真机测试 | [演示](../docs/devices/android.md#demo) |
+| [💻 平板](../docs/devices/tablet.md) | 🟡 响应式就绪，未真机测试 | [演示](../docs/devices/tablet.md#demo) |
+| [🖥️ 电脑](../docs/devices/computer.md) | ✅ 完整支持 | [演示](../docs/devices/computer.md#demo) |
+| [⌚ 手表](../docs/devices/watch.md) | ⚪ 经手机查看 | [演示](../docs/devices/watch.md#demo) |
+| [🥽 TV / 头显 / AR](../docs/devices/tv-headset-ar.md) | ⚪ 浏览器查看，规划中 | [演示](../docs/devices/tv-headset-ar.md#demo) |
+| [🎥 GoPro / 运动相机](../docs/devices/gopro-camera.md) | ⚪ 展示规划中 | [演示](../docs/devices/gopro-camera.md#demo) |
+
 ## IO 收藏的技能库（starred）与明星技能
 
 本节分两部分，两者来源不同，不要混淆：**IO 收藏**是 IO 本人 GitHub 加星标的核心技能（全量索引 105 个技能类 / 468 个收藏）；**明星技能**是按收录标准（★≥1000、MIT/Apache-2.0、免费开源、安全审查）从全 GitHub 精选的每分类 Top20（共 248 条 / 20 分类），不代表 IO 本人已收藏。
