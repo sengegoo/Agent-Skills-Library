@@ -4,7 +4,7 @@
 
 **A reference index of IO's saved skills plus star skills from across GitHub — 20 categories, Top 20 per category, deployable to mainstream AI Agents, with the user in charge.**
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[English](README.md) | [简体中文](readme/README.zh-CN.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat) ![Categories](https://img.shields.io/badge/categories-20-blue) ![Star skills](https://img.shields.io/badge/star%20skills-248-green)
 
