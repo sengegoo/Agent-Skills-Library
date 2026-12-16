@@ -10,4 +10,4 @@ else
   git clone "$REPO" "$DIR"
 fi
 echo "Skills library updated at $DIR"
-echo "Read $DIR/README.md core rules and apply them."
+echo "Reference index only: see $DIR/SKILL.md for the authority model (user directs use)."

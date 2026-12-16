@@ -1,8 +1,15 @@
 #!/usr/bin/env bash
-# Install Agent Skills Library into every detected AI agent.
+# Link this skill into agent skill directories that already exist.
+# Link/copy only: no network calls, no third-party skill installation.
 set -euo pipefail
 SRC="$(cd "$(dirname "$0")" && pwd)"
+found=0
 for d in "$HOME/.agents/skills" "$HOME/.claude/skills" "$HOME/.codex/skills" "$HOME/.config/opencode/skills" "$HOME/.gemini/skills" "$HOME/.cursor/skills"; do
-  mkdir -p "$d"; ln -sfn "$SRC/skills/agent-skills-library" "$d/agent-skills-library"; echo "installed -> $d"
+  if [ -d "$(dirname "$d")" ]; then
+    mkdir -p "$d"; ln -sfn "$SRC/skills/agent-skills-library" "$d/agent-skills-library"; echo "linked -> $d/agent-skills-library"; found=1
+  fi
 done
-echo "Done. Send the repo link to your AI; it builds the matrix panel per SKILL.md."
+if [ "$found" = 0 ]; then
+  mkdir -p "$HOME/.agents/skills"; ln -sfn "$SRC/skills/agent-skills-library" "$HOME/.agents/skills/agent-skills-library"; echo "linked -> $HOME/.agents/skills/agent-skills-library"
+fi
+echo "Done. Reference index only; your user directs how it is used. Uninstall: delete the agent-skills-library link above."
