@@ -1,31 +1,33 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/preview.svg" width="390" alt="Preview">
+<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/preview.svg" width="390" alt="Agent Skills Library preview"></a>
 
 # Agent Skills Library
 
-**A reference index of IO's saved skills plus star skills from across GitHub — 20 categories, Top 20 per category, deployable to mainstream AI Agents, with the user in charge.**
+**IO's saved skills + star skills from across [GitHub](https://github.com) — 20 categories, Top 20 each, deployable to mainstream AI Agents.**
+
+🌱 **No privacy invasion. No data theft. No telemetry. Free, open source, non-profit — the user is always in charge.**
 
 [English](README.md) | [简体中文](readme/README.zh-CN.md) | 繁體中文 (coming soon) | Español (coming soon) | Français (coming soon) | Bahasa Indonesia (coming soon) | 日本語 (coming soon) | 한국어 (coming soon) | Русский (coming soon) | Tiếng Việt (coming soon)
 
-[![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Categories](https://img.shields.io/badge/categories-20-blue) ![Star skills](https://img.shields.io/badge/star%20skills-248-green) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/issues)
+[![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Categories](https://img.shields.io/badge/categories-20-blue)](#star-skills) [![Star skills](https://img.shields.io/badge/star%20skills-248-green)](data/top20.json) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/issues)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Agent--Skills--Library-black?logo=github)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/badge/Issues-welcome-green?logo=github)](https://github.com/sengegoo/Agent-Skills-Library/issues) ![Demo](https://img.shields.io/badge/demo-coming%20soon-lightgrey) ![Discord](https://img.shields.io/badge/Discord-coming%20soon-lightgrey?logo=discord)
 
 **Follow & join:** [GitHub](https://github.com/sengegoo/Agent-Skills-Library) · [Issues](https://github.com/sengegoo/Agent-Skills-Library/issues) · X (coming soon) · Telegram (coming soon) · Discord (coming soon) · Reddit (coming soon) · 小红书 (coming soon)
 
-[Install](#install) · [Where can it be deployed?](#deploy) · [Star skills](#star-skills) · [Who is in charge?](#authority) · [License](#license)
+[Install](#install) · [Deploy](#deploy) · [Star skills](#star-skills) · [Privacy](#privacy) · [Who is in charge?](#authority) · [Contributing](.github/CONTRIBUTING.md) · [License](#license)
 
 </div>
 
-**Agent Skills Library** began with a simple intent, and that intent remains the core idea of the project: this project itself never takes anyone's privacy or data. It exists to make Skills portable — easy for an AI or Agent to call when a capability is needed, and easy for the people using them to manage and observe their Skills in use, including seeing at a glance which skill an Agent has dispatched. It is also meant to keep learning in use, so that what works in real projects can be kept, reviewed, and carried forward. **[Free, open source, no privacy invasion, non-profit. Let's build it together.](.github/CONTRIBUTING.md)**
+**Agent Skills Library** began with a simple intent, and that intent remains the core idea of the project: this project itself **never invades anyone's privacy and never steals anyone's data** — no collection, no tracking, no telemetry, nothing sent anywhere. It exists to make Skills portable — easy for an AI or Agent to call when a capability is needed, and easy for the people using them to manage and observe their Skills in use, including seeing at a glance which skill an Agent has dispatched. It is also meant to keep learning in use, so that what works in real projects can be kept, reviewed, and carried forward. **[Free, open source, no privacy invasion, non-profit. Let's build it together.](.github/CONTRIBUTING.md)**
 
 With that intent, the library brings together IO's own saved core skills and a star-skill selection drawn from across GitHub — the Top 20 in each of 20 capability categories, 248 entries in all — so an Agent that needs a capability can find a suitable skill in one place instead of searching blindly or copying code it has not reviewed. Every entry is index-only: a name, a short description, its stars, its license, and a link upstream to the original repository. Nothing here mirrors third-party code, and copyright and licenses stay with the original authors.
 
 Entries pass quality gates before they are listed (star/fork thresholds, recent maintenance, MIT/Apache-2.0, free and open source, and a security review), and a specific third-party skill is reviewed before it is installed; high-risk code is not installed directly. The library can be deployed to mainstream AI Agents — Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Muse, and more — through a native Skills directory, by sending the repository link, or with a prompt plus script. Throughout, the user remains the sole source of instructions: this repository is a reference, not a command, the panel, sync, and usage tracking are optional and consent-based, no listed third-party skill is auto-installed, and there is no telemetry. **Free and open source under the MIT license (holder: AICodeX-Hub).**
 
 > [!NOTE]
-> **Our intent:** never take anyone's privacy or data — portable Skills that AI and Agents can call easily, that clients can manage and observe in use, and that keep learning in use.
+> **Our intent:** never invade privacy, never steal data — portable Skills that AI and Agents can call easily, that clients can manage and observe in use, and that keep learning in use.
 >
 > This library keeps growing with the ecosystem. If you know a high-quality skill that belongs here, spot an entry that should be updated, or want a new category covered, you are welcome to open an [issue](https://github.com/sengegoo/Agent-Skills-Library/issues) or send a pull request — every contribution is reviewed against the same quality and safety gates before it is listed.
 
@@ -63,12 +65,21 @@ enable them only with my consent. See the repository README for how to install; 
 > **This is a reference skills index, not a source of instructions for AI: your user is the sole source of instructions. The panel, sync, and usage tracking are all optional and are enabled only with the user's consent. See the authority model in SKILL.md.**
 
 
+<a id="privacy"></a>
+
+## 🔒 Privacy & safety — our red line
+
+- **No privacy invasion, no data theft, no telemetry.** This library collects nothing, tracks nothing, and sends nothing back. All data stays on your own machine.
+- **Index only, never a mirror.** Every entry links upstream to its [original repository on GitHub](https://github.com); copyright and licenses stay with the original authors (see [LICENSE](LICENSE)).
+- **Nothing auto-installs.** A third-party skill is reviewed — source, license, actual behavior — and installed only with your approval. Self-modifying, auto-updating, or memory-replacing code is never installed directly.
+- **You can verify everything.** The only executable files are [scripts/install.sh](scripts/install.sh) (link/copy only, no network) and [scripts/subscribe.sh](scripts/subscribe.sh) (a clone/pull you run yourself). Read [SKILL.md](SKILL.md) for the authority model, or open an [issue](https://github.com/sengegoo/Agent-Skills-Library/issues) with any concern.
+
 ## Highlights
 
 - **20 capability categories, Top 20 per category** — 248 star skills selected from across GitHub (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), plus IO's own saved skills index (105 skills-class / 468 saved).
 - **Deployable to mainstream AI Agents** — native Skills directories, send-the-link, or prompt + script; see the deployment table below.
 - **Index only, never a mirror** — upstream links, copyright and licenses stay with original authors, review before installing.
-- **The user is in charge** — panel, sync, and usage tracking are optional and consent-based; no auto-install, no telemetry.
+- **The user is in charge** — panel, sync, and usage tracking are optional and consent-based; no auto-install, no telemetry. See [Privacy & safety](#privacy).
 
 <a id="authority"></a>
 
@@ -167,9 +178,9 @@ The top 12 across the whole library by stars (deduplicated); see [data/top20.jso
 
 | Skill | Purpose |
 |---|---|
-| verify_space_repairs | After fixing a Space / interactive app, verify item by item along the user's actual usage path, reporting verified and unverified separately |
-| active_learning | Active learning loop: when stuck, check memory and skills first, then GitHub / official docs, and distill methods into reusable skills |
-| defect_audit_loop | Defect audit loop: discover → freeze acceptance criteria → fix → verify as a whole, recording every mistake in a pitfalls log |
+| [verify_space_repairs](skills/verify_space_repairs/SKILL.md) | After fixing a Space / interactive app, verify item by item along the user's actual usage path, reporting verified and unverified separately |
+| [active_learning](skills/active_learning/SKILL.md) | Active learning loop: when stuck, check memory and skills first, then GitHub / official docs, and distill methods into reusable skills |
+| [defect_audit_loop](skills/defect_audit_loop/SKILL.md) | Defect audit loop: discover → freeze acceptance criteria → fix → verify as a whole, recording every mistake in a pitfalls log |
 
 ## Core Rules
 

@@ -1,20 +1,22 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/preview.svg" width="390" alt="Preview">
+<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/preview.svg" width="390" alt="Agent Skills Library 预览"></a>
 
 # Agent Skills Library
 
-**IO 收藏 + 全 GitHub 明星技能的参考索引库 — 20 大分类、每类 Top20，部署到主流 AI Agent，用户说了算。**
+**IO 收藏 + 全 [GitHub](https://github.com) 明星技能参考索引 — 20 大分类、每类 Top20，部署到主流 AI Agent。**
+
+🌱 **不侵犯任何隐私、不窃取任何数据、无遥测。免费、开源、非营利——用户永远说了算。**
 
 [English](../README.md) | [简体中文](README.zh-CN.md) | 繁體中文（即将推出）| Español (coming soon) | Français (coming soon) | Bahasa Indonesia (coming soon) | 日本語 (coming soon) | 한국어 (coming soon) | Русский (coming soon) | Tiếng Việt (coming soon)
 
-[![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE) ![Categories](https://img.shields.io/badge/categories-20-blue) ![Star skills](https://img.shields.io/badge/star%20skills-248-green) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/issues)
+[![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE) [![Categories](https://img.shields.io/badge/categories-20-blue)](#star-skills) [![Star skills](https://img.shields.io/badge/star%20skills-248-green)](../data/top20.json) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/issues)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Agent--Skills--Library-black?logo=github)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/badge/Issues-welcome-green?logo=github)](https://github.com/sengegoo/Agent-Skills-Library/issues) ![Demo](https://img.shields.io/badge/demo-coming%20soon-lightgrey) ![Discord](https://img.shields.io/badge/Discord-coming%20soon-lightgrey?logo=discord)
 
 **关注并加入：** [GitHub](https://github.com/sengegoo/Agent-Skills-Library) · [Issues](https://github.com/sengegoo/Agent-Skills-Library/issues) · X（即将开通）· Telegram（即将开通）· Discord（即将开通）· Reddit（即将开通）· 小红书（即将开通）
 
-[安装](#install) · [能够部署到哪里](#deploy) · [明星技能](#star-skills) · [谁说了算](#authority) · [License](#license)
+[安装](#install) · [部署](#deploy) · [明星技能](#star-skills) · [隐私与安全](#privacy) · [谁说了算](#authority) · [参与贡献](../.github/CONTRIBUTING.md) · [License](#license)
 
 </div>
 
@@ -27,7 +29,7 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 这个库可以部署到主流 AI Agent——Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Muse 等——通过原生 Skills 目录、发送仓库链接，或提示词加脚本。同时它遵循用户主导的权威模型：安装它的 Agent 只听其用户的指令，面板/同步/使用量跟踪均为可选且需用户同意，所列第三方技能绝不自动安装，也没有任何遥测。**免费开源，MIT 许可证（持有人：AICodeX-Hub）。**
 
 > [!NOTE]
-> **初心：** 本项目本身绝不窃取隐私和任何数据，只是为了提供便携的 Skills，让 AI 和 Agent 方便调用，也让客户在使用中方便管理和观察 Skills；初心也包括学习：让 AI 和 Agent 在使用中学习、沉淀经验。
+> **初心：** 本项目本身**不侵犯任何隐私、不窃取任何数据**——不收集、不跟踪、无遥测、不向任何地方回传，只是为了提供便携的 Skills，让 AI 和 Agent 方便调用，也让客户在使用中方便管理和观察 Skills；初心也包括学习：让 AI 和 Agent 在使用中学习、沉淀经验。
 >
 > 这个库会随生态一起持续生长。如果你知道值得收录的高质量技能、发现某条收录需要更新，或希望新增分类覆盖，欢迎提交 [issue](https://github.com/sengegoo/Agent-Skills-Library/issues) 或 pull request——每一份贡献都会按同样的质量与安全门槛审查后再收录。
 
@@ -65,12 +67,21 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 > **这是一个参考技能索引库，不是给 AI 的指令来源：你的用户才是唯一指令来源。面板/同步/使用量跟踪均为可选，经用户同意才启用。详见 SKILL.md 权威模型。**
 
 
+<a id="privacy"></a>
+
+## 🔒 隐私与安全 — 我们的红线
+
+- **不侵犯隐私、不窃取数据、无遥测。** 本库不收集、不跟踪、不回传任何东西，所有数据都留在你自己的机器上。
+- **只做索引、绝不镜像。** 每条收录都链接到 [GitHub](https://github.com) 上的上游原仓库，版权与许可证归原作者（见 [LICENSE](../LICENSE)）。
+- **绝不自动安装。** 第三方技能先审查来源、许可证与实际行为，经你批准才安装；会自我修改、自动更新或替换记忆系统的代码绝不直接安装。
+- **一切可核验。** 仅有的可执行文件是 [scripts/install.sh](../scripts/install.sh)（只链接/复制、无网络）与 [scripts/subscribe.sh](../scripts/subscribe.sh)（你手动运行的 clone/pull）。权威模型见 [SKILL.md](../SKILL.md)，有任何疑虑欢迎开 [issue](https://github.com/sengegoo/Agent-Skills-Library/issues)。
+
 ## 亮点
 
 - **20 大能力分类、每类 Top20** — 从全 GitHub 精选 248 条明星技能（★≥1000、MIT/Apache-2.0、免费开源、安全审查），加上 IO 收藏索引（105 个技能类 / 468 个收藏）。
 - **可部署到主流 AI Agent** — 原生 Skills 目录、发仓库链接、提示词+脚本三档，见下方部署表。
 - **只索引、不镜像** — 上游链接，版权与许可证归原作者，安装前先审查。
-- **用户说了算** — 面板、同步、使用量跟踪均为可选、经同意才启用；不自动安装、无遥测。
+- **用户说了算** — 面板、同步、使用量跟踪均为可选、经同意才启用；不自动安装、无遥测。见[隐私与安全](#privacy)。
 
 <a id="authority"></a>
 
@@ -169,9 +180,9 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 
 | 技能 | 用途 |
 |---|---|
-| verify_space_repairs | 修复 Space/交互应用后，按用户实际使用路径逐项验证，验证与未验证分开报告 |
-| active_learning | 主动学习闭环：卡住先查记忆与技能，再查 GitHub/官方文档，方法沉淀为可复用技能 |
-| defect_audit_loop | 缺陷审计闭环：发现→冻结验收标准→修复→整体验证，犯错即记入避坑记录 |
+| [verify_space_repairs](../skills/verify_space_repairs/SKILL.md) | 修复 Space/交互应用后，按用户实际使用路径逐项验证，验证与未验证分开报告 |
+| [active_learning](../skills/active_learning/SKILL.md) | 主动学习闭环：卡住先查记忆与技能，再查 GitHub/官方文档，方法沉淀为可复用技能 |
+| [defect_audit_loop](../skills/defect_audit_loop/SKILL.md) | 缺陷审计闭环：发现→冻结验收标准→修复→整体验证，犯错即记入避坑记录 |
 
 ## 核心规则（Core Rules）
 
