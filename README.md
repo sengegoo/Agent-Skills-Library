@@ -10,7 +10,7 @@ npx skills add sengegoo/Agent-Skills-Library
 ```
 
 
-IO × Muse 的技能库，由 Muse 幕僚长维护。每 72 小时自检同步一次：核对 IO 的 GitHub 收藏（starred）技能库与上游更新，更新本索引，关键节点向 IO 汇报。
+IO × Muse 的技能库，由 Muse 幕僚长维护。Data Center 约每 36 小时拉取全 GitHub 明星技能（每分类 Top20），Muse 每 36 小时检查并同步下游（开发版先行 → 公开版生成发布）；项目整改仍按 IO 的手动 QA 开关执行，关键节点双端汇报。
 
 ## 使用规矩
 
@@ -26,33 +26,87 @@ IO × Muse 的技能库，由 Muse 幕僚长维护。每 72 小时自检同步�
 | active_learning | 主动学习：卡住先查记忆/技能，再查 GitHub/官方文档，方法沉淀为技能 |
 | defect_audit_loop | 缺陷审计闭环：发现→冻结验收→修复→整体验证，犯错即记避坑库 |
 
-## IO 收藏的技能库（starred，2026-12-16 同步）
+## IO 收藏的技能库（starred）与明星技能
 
-| 仓库 | 说明 | 链接 |
-|---|---|---|
-| 0xkaka/home-egress-skill | 住宅出口 IP 验证、OpenVPN 配置审计 | https://github.com/0xkaka/home-egress-skill |
-| masonmosen/muse-video-prompt-skill | Muse 内置视频生成提示词工作流 | https://github.com/masonmosen/muse-video-prompt-skill |
-| Panniantong/Agent-Reach | Agent 读取 Twitter/Reddit/YouTube/GitHub/Bilibili/小红书 | https://github.com/Panniantong/Agent-Reach |
-| Jonnyhlkw/muse-xkit | 免登录 X 工具包：读帖、搜索、趋势热榜 | https://github.com/Jonnyhlkw/muse-xkit |
-| google-labs-code/stitch-skills | Stitch MCP 的 Agent Skills 库 | https://github.com/google-labs-code/stitch-skills |
-| google/agents-cli | Google Cloud 上创建/评估/部署 AI Agent 的 CLI 与技能 | https://github.com/google/agents-cli |
-| google/adk-recipes | ADK Agent 配方与参考模式 | https://github.com/google/adk-recipes |
-| google/adk-python | Google ADK Python 工具包 | https://github.com/google/adk-python |
+本节分两部分，口径不同、不要混淆：**IO 收藏**是 IO 本人 GitHub 加星标的核心技能（全量索引 105 个技能类 / 468 个收藏，见 Space 与数据文件）；**明星技能**是 Data Center 按门禁（★≥1000、MIT/Apache-2.0、免费开源、安全审查）从全 GitHub 拉取的每分类 Top20（共 248 条 / 20 分类，2026-12-16 同步），不代表 IO 本人已收藏。
+
+### IO 收藏核心技能
+
+| 仓库 | 说明 |
+|---|---|
+| [0xkaka/home-egress-skill](https://github.com/0xkaka/home-egress-skill) | 住宅出口 IP 验证、OpenVPN 配置审计 |
+| [masonmosen/muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | Muse 内置视频生成提示词工作流 |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Agent 读取 Twitter/Reddit/YouTube/GitHub/Bilibili/小红书 |
+| [Jonnyhlkw/muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) | 免登录 X 工具包：读帖、搜索、趋势热榜 |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Stitch MCP 的 Agent Skills 库 |
+| [google/agents-cli](https://github.com/google/agents-cli) | Google Cloud 上创建/评估/部署 AI Agent 的 CLI 与技能 |
+| [google/adk-recipes](https://github.com/google/adk-recipes) | ADK Agent 配方与参考模式 |
+| [google/adk-python](https://github.com/google/adk-python) | Google ADK Python 工具包 |
 
 收藏中的非技能工具（ipadn、netwatch、rtp2httpd、tarobird）不纳入技能索引。
 
-## 同步记录
+### 明星技能（Data Center Top20 精选）
 
-- 2026-12-16：建库，首次同步收藏技能 8 个，自有技能 3 个。GitHub 仓库创建被 App 权限拒绝（403），待 IO 授权后推送。
-- 2026-12-16：72 小时自检（手动触发）——收藏列表与索引一致，无新增/移除；8 个上游仓库最新提交均已核对（最近为 google/adk-python 2026-12-16 常规修复），索引无需变更；自有技能 3 个与 custom-skills 一致，无变化。sengegoo/Agent-Skills-Library 只读验证仍返回 404（仓库未建/未授权），待 IO 授权后推送，未重试创建。
+按星标取全库 Top 12（去重），完整 248 条见 [data/top20.json](data/top20.json)，Space 内按 20 分类展示每类 Top20。
+
+| 明星技能 | ★ | 分类 | 说明 |
+|---|---:|---|---|
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 348,829 | 编程开发 | 真实工程师的 Agent Skills 集 |
+| [obra/superpowers](https://github.com/obra/superpowers) | 339,174 | 编程开发 | Agent 技能框架与软件开发方法论 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 323,909 | 文本阅读 | Agent harness 性能优化：技能/记忆/安全 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 164,303 | UI/UX 前端 | 跨平台专业 UI/UX 设计智能技能 |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,880 | Agent 框架 | Agent 工程平台 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 129,988 | 编程开发 | 给编程 Agent 品味：美术指导与浏览器检查 |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 127,093 | UI/UX 前端 | 编程 Agent 的设计词汇与审查打磨 |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 127,081 | 编程开发 | 省 token 技能：更短回答、更小工具输出 |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 125,289 | 编程开发 | 生产级 AI 编程 Agent 工程技能 |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 122,275 | Agent 框架 | 管理工作中 Agent 的开源应用 |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 121,036 | 文本阅读 | Agent 读全网：X/Reddit/YouTube/B站/小红书 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 111,450 | 编程开发 | 把想法/代码库变交互图表与一页答复 |
+
+### 生态仓库地址（官方）
+
+**工作流 / 自动化**
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) — n8n 工作流自动化平台（本项目 n8n 节点流的参照与可导入目标）
+- [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) — LangGraph，构建 resilient Agent 图工作流
+- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — MCP 官方参考服务器集
+
+**编程 Agent / 宿主**
+- Muse（Meta 个人 AI 助手）：本体未核实到公开官方 GitHub 仓库，不放猜测地址；本库即 Muse 维护的技能库 [sengegoo/Agent-Skills-Library](https://github.com/sengegoo/Agent-Skills-Library)
+- [anthropics/claude-code](https://github.com/anthropics/claude-code) — Claude Code 终端编程 Agent
+- [openai/codex](https://github.com/openai/codex) — Muse 终端编程 Agent
+- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) — Gemini CLI 终端 Agent
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) — OpenCode 开源编程 Agent
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) — OpenClaw 个人 AI 助手
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — Hermes Agent
+
+**Skills 标准 / 工具**
+- [anthropics/skills](https://github.com/anthropics/skills) — Anthropic 官方 Agent Skills 公开仓
+- [vercel-labs/skills](https://github.com/vercel-labs/skills) — 开放 Agent Skills 工具（npx skills，本库一键订阅所用）
+
+## 项目同步与收录说明
+
+**什么时候同步**
+- Data Center（私有仓）GitHub Actions 约每 36 小时（24–48 小时内）从全 GitHub 拉取一次明星技能，只写入数据中心仓。
+- Muse 每 36 小时检查一次：有变化才单调合并，开发版先行 → 生成发布 → 公开版，并双端汇报；无变化不打扰。
+- Space 打开时运行时读取公开仓 `data/top20.json`（6 小时自动检查，分类页可点「同步 Top20」手动刷），公开仓一更新即跟上。
+- IO 收藏索引按 starred 顺序维护；项目整改/自更新按 IO 手动 QA 开关：按 QA 循环才全量整改，不按则正常运行、不主动整改。
+
+**什么条件收录 Skills**
+- IO 收藏：IO 本人加星标的技能类仓库进索引（当前 105 个技能类 / 468 个收藏），按 starred 顺序，1 个主分类 + 至多 3 个次标签。
+- 质量门槛：新收录 ★≥500 或 forks≥50、24 个月内有更新，否则进观察区并注明原因；长期未用标「吃灰」，使用量只记真实项目。
+- 明星 Top20：★≥1000、MIT/Apache-2.0、免费开源、活跃维护、安全审查（启发式，安装前仍需人工复核）；20 分类每类 Top20，不足 20 不凑数；单调合并不降级、不丢用户已配置技能。
+
+**收录哪些主流 Skills**
+覆盖 20 大主流能力分类：UI/UX 前端、视频制作、视频分析、图像视觉、语音音频、语言翻译、文本阅读、文本编辑、文档办公、编程开发、浏览器自动化、数据分析、Agent 框架、记忆学习、工作流自动化（n8n）、安全 QA、金融市场、社媒营销、健康医疗、Skills 工具。只做索引 + 上游链接，不镜像第三方代码；版权与许可证归原作者，安装前先审查来源与许可证。
 
 ## 核心规则（Core Rules）
 
 1. 顺序：按 GitHub starred 顺序索引。
-2. 分类：18 大能力分类，每技能 1 个主分类 + 至多 3 个次标签。
+2. 分类：20 大能力分类，每技能 1 个主分类 + 至多 3 个次标签。
 3. KPI：按实际项目使用量排名，长期未用标「吃灰」警告；使用量只记真实项目，不编造。
 4. 质量门槛：新收录 stars≥500 或 forks≥50、24 个月内有更新，否则进观察区并注明原因。
-5. 同步：24 小时仓库同步/自动归类，72 小时深度自检；新收藏自动路由进对应分类。
+5. 同步：Data Center 约 36 小时拉取 Top20，Muse 每 36 小时检查并同步下游（开发版先行、公开版生成发布）；项目整改按 IO 手动 QA 开关。
 6. 安全：只索引+上游链接，不镜像第三方代码；安装前先审查，禁止自修改/自动更新/替换记忆的代码，高风险件报 IO 拍板。
 7. 应用：项目开始前先检索匹配技能并应用，记录真实使用量。
 8. 语言：展示内容多语言（简/繁/英/法等），代码与注释英文。
@@ -64,8 +118,8 @@ IO × Muse 的技能库，由 Muse 幕僚长维护。每 72 小时自检同步�
 
 ```text
 订阅我的技能库：https://github.com/sengegoo/Agent-Skills-Library
-请拉取仓库 README 的核心规则并严格执行：starred 顺序、18 分类、KPI 排名与吃灰警告、
-质量门槛、24h 同步/72h 自检、只索引不镜像、安装前审查、项目前先匹配技能。
+请拉取仓库 README 的核心规则并严格执行：starred 顺序、20 分类、KPI 排名与吃灰警告、
+质量门槛、36h Top20 同步、手动 QA 开关、只索引不镜像、安装前审查、项目前先匹配技能。
 ```
 
 ## Install (any AI)
