@@ -21,7 +21,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "6aa187afe151f5b75691a87aed9ebd93c978f8744849585bed75820d33027621"
+      "sha256": "7824277960900644787e0906aa2d5469d74f96a5dcacc7b0932b69a91e635316"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "b4b297158bd03a66a4b3ce0e1c58f6cff048f2b54f6806a3674d7beb18cd7ef9"
     },
     {
       "path": "SKILL.md",
