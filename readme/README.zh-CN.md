@@ -1,16 +1,22 @@
-# Agent Skills Library
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/preview.svg" width="390" alt="Preview">
 
+# Agent Skills Library
+
 **IO 收藏 + 全 GitHub 明星技能的参考索引库 — 20 大分类、每类 Top20，部署到主流 AI Agent，用户说了算。**
 
-[English](../README.md) | [简体中文](README.zh-CN.md)
+[English](../README.md) | [简体中文](README.zh-CN.md) | 繁體中文（即将推出）| Español (coming soon) | Français (coming soon) | Bahasa Indonesia (coming soon) | 日本語 (coming soon) | 한국어 (coming soon) | Русский (coming soon) | Tiếng Việt (coming soon)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE) ![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat) ![Categories](https://img.shields.io/badge/categories-20-blue) ![Star skills](https://img.shields.io/badge/star%20skills-248-green)
+[![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE) ![Categories](https://img.shields.io/badge/categories-20-blue) ![Star skills](https://img.shields.io/badge/star%20skills-248-green) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/issues)
 
-**关注并加入：** [GitHub](https://github.com/sengegoo/Agent-Skills-Library) · [Issues](https://github.com/sengegoo/Agent-Skills-Library/issues) · X（即将开通）· Telegram（即将开通）· Discord（即将开通）· Reddit（即将开通）
+[![GitHub](https://img.shields.io/badge/GitHub-Agent--Skills--Library-black?logo=github)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/badge/Issues-welcome-green?logo=github)](https://github.com/sengegoo/Agent-Skills-Library/issues) ![Demo](https://img.shields.io/badge/demo-coming%20soon-lightgrey) ![Discord](https://img.shields.io/badge/Discord-coming%20soon-lightgrey?logo=discord)
+
+**关注并加入：** [GitHub](https://github.com/sengegoo/Agent-Skills-Library) · [Issues](https://github.com/sengegoo/Agent-Skills-Library/issues) · X（即将开通）· Telegram（即将开通）· Discord（即将开通）· Reddit（即将开通）· 小红书（即将开通）
 
 [安装](#install) · [能够部署到哪里](#deploy) · [明星技能](#star-skills) · [谁说了算](#authority) · [License](#license)
+
+</div>
 
 IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能精选，按 20 大能力分类索引，定期更新，可部署到主流 AI Agent。
 
@@ -20,11 +26,17 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 
 这个库可以部署到主流 AI Agent——Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Muse 等——通过原生 Skills 目录、发送仓库链接，或提示词加脚本。同时它遵循用户主导的权威模型：安装它的 Agent 只听其用户的指令，面板/同步/使用量跟踪均为可选且需用户同意，所列第三方技能绝不自动安装，也没有任何遥测。**免费开源，MIT 许可证（持有人：AICodeX-Hub）。**
 
-> **说明**
+> [!NOTE]
+> **初心：** 本项目本身绝不窃取隐私和任何数据，只是为了提供便携的 Skills，让 AI 和 Agent 方便调用，也让客户在使用中方便管理和观察 Skills；初心也包括学习：让 AI 和 Agent 在使用中学习、沉淀经验。
 >
 > 这个库会随生态一起持续生长。如果你知道值得收录的高质量技能、发现某条收录需要更新，或希望新增分类覆盖，欢迎提交 [issue](https://github.com/sengegoo/Agent-Skills-Library/issues) 或 pull request——每一份贡献都会按同样的质量与安全门槛审查后再收录。
 
 ---
+
+## 视频演示
+
+<!-- 预留位：动态/动画工作站演示视频将放在这里。 -->
+_演示视频即将上线 — 此处预留动态工作站演示。_
 
 <a id="install"></a>
 
@@ -71,10 +83,6 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 - **卸载**：删掉 Agent 技能目录里的 `agent-skills-library` 文件夹/链接即可，不留残余。
 - **可先核验**：根目录 MIT LICENSE、文件清单、仅有的可执行文件 `scripts/install.sh`（只链接/复制）与 `scripts/subscribe.sh`（用户手动运行的 git clone/pull 本仓库）。
 
-## 视频演示
-
-<!-- 预留位：动态/动画工作站演示视频将放在这里。 -->
-_演示视频即将上线 — 此处预留动态工作站演示。_
 
 <a id="deploy"></a>
 

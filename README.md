@@ -1,16 +1,22 @@
-# Agent Skills Library
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/preview.svg" width="390" alt="Preview">
 
+# Agent Skills Library
+
 **A reference index of IO's saved skills plus star skills from across GitHub — 20 categories, Top 20 per category, deployable to mainstream AI Agents, with the user in charge.**
 
-[English](README.md) | [简体中文](readme/README.zh-CN.md)
+[English](README.md) | [简体中文](readme/README.zh-CN.md) | 繁體中文 (coming soon) | Español (coming soon) | Français (coming soon) | Bahasa Indonesia (coming soon) | 日本語 (coming soon) | 한국어 (coming soon) | Русский (coming soon) | Tiếng Việt (coming soon)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat) ![Categories](https://img.shields.io/badge/categories-20-blue) ![Star skills](https://img.shields.io/badge/star%20skills-248-green)
+[![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Categories](https://img.shields.io/badge/categories-20-blue) ![Star skills](https://img.shields.io/badge/star%20skills-248-green) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/issues)
 
-**Follow & join:** [GitHub](https://github.com/sengegoo/Agent-Skills-Library) · [Issues](https://github.com/sengegoo/Agent-Skills-Library/issues) · X (coming soon) · Telegram (coming soon) · Discord (coming soon) · Reddit (coming soon)
+[![GitHub](https://img.shields.io/badge/GitHub-Agent--Skills--Library-black?logo=github)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/badge/Issues-welcome-green?logo=github)](https://github.com/sengegoo/Agent-Skills-Library/issues) ![Demo](https://img.shields.io/badge/demo-coming%20soon-lightgrey) ![Discord](https://img.shields.io/badge/Discord-coming%20soon-lightgrey?logo=discord)
+
+**Follow & join:** [GitHub](https://github.com/sengegoo/Agent-Skills-Library) · [Issues](https://github.com/sengegoo/Agent-Skills-Library/issues) · X (coming soon) · Telegram (coming soon) · Discord (coming soon) · Reddit (coming soon) · 小红书 (coming soon)
 
 [Install](#install) · [Where can it be deployed?](#deploy) · [Star skills](#star-skills) · [Who is in charge?](#authority) · [License](#license)
+
+</div>
 
 **Agent Skills Library** began with a simple intent, and that intent remains the core idea of the project: this project itself never takes anyone's privacy or data. It exists to make Skills portable — easy for an AI or Agent to call when a capability is needed, and easy for the people using them to manage and observe their Skills in use, including seeing at a glance which skill an Agent has dispatched. It is also meant to keep learning in use, so that what works in real projects can be kept, reviewed, and carried forward. **[Free, open source, no privacy invasion, non-profit. Let's build it together.](.github/CONTRIBUTING.md)**
 
@@ -18,11 +24,17 @@ With that intent, the library brings together IO's own saved core skills and a s
 
 Entries pass quality gates before they are listed (star/fork thresholds, recent maintenance, MIT/Apache-2.0, free and open source, and a security review), and a specific third-party skill is reviewed before it is installed; high-risk code is not installed directly. The library can be deployed to mainstream AI Agents — Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Muse, and more — through a native Skills directory, by sending the repository link, or with a prompt plus script. Throughout, the user remains the sole source of instructions: this repository is a reference, not a command, the panel, sync, and usage tracking are optional and consent-based, no listed third-party skill is auto-installed, and there is no telemetry. **Free and open source under the MIT license (holder: AICodeX-Hub).**
 
-> **Note**
+> [!NOTE]
+> **Our intent:** never take anyone's privacy or data — portable Skills that AI and Agents can call easily, that clients can manage and observe in use, and that keep learning in use.
 >
 > This library keeps growing with the ecosystem. If you know a high-quality skill that belongs here, spot an entry that should be updated, or want a new category covered, you are welcome to open an [issue](https://github.com/sengegoo/Agent-Skills-Library/issues) or send a pull request — every contribution is reviewed against the same quality and safety gates before it is listed.
 
 ---
+
+## Video
+
+<!-- Reserved slot: dynamic/animated workstation demo video will be placed here. -->
+_Demo video coming soon — this slot is reserved for an animated workstation walkthrough._
 
 <a id="install"></a>
 
@@ -69,10 +81,6 @@ enable them only with my consent. See the repository README for how to install; 
 - **Uninstall**: simply delete the `agent-skills-library` folder/link from the Agent's skills directory; nothing is left behind.
 - **Verify first if you like**: the MIT LICENSE in the root, the file list, and the only executable files — `scripts/install.sh` (link/copy only) and `scripts/subscribe.sh` (a git clone/pull of this repository that the user runs manually).
 
-## Video
-
-<!-- Reserved slot: dynamic/animated workstation demo video will be placed here. -->
-_Demo video coming soon — this slot is reserved for an animated workstation walkthrough._
 
 <a id="deploy"></a>
 
