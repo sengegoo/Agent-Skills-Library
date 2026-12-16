@@ -10,25 +10,25 @@ npx skills add sengegoo/Agent-Skills-Library
 ```
 
 
-IO × Muse 的技能库，由 Muse 幕僚长维护。Data Center 约每 36 小时拉取全 GitHub 明星技能（每分类 Top20），Muse 每 36 小时检查并同步下游（开发版先行 → 公开版生成发布）；项目整改仍按 IO 的手动 QA 开关执行，关键节点双端汇报。
+IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能精选，按 20 大能力分类索引，定期更新，可部署到主流 AI Agent。
 
 ## 使用规矩
 
 - 项目开发前，先从本库与内置技能中检索相关 skills，适配后应用；不盲目复制第三方代码。
-- 第三方技能先审查来源、许可证与实际行为；自修改、自动联网升级、替换记忆系统的代码不直接安装，采纳原理适配为自有技能，高风险件报 IO 拍板。
+- 第三方技能先审查来源、许可证与实际行为；自修改、自动联网升级、替换记忆系统的代码不直接安装，采纳原理适配为自有技能，高风险件不直接安装。
 - 同步方式：索引 + 上游链接 + 更新状态，不整仓镜像第三方代码（许可证与安全）。
 
 ## 自有技能（skills/）
 
 | 技能 | 用途 |
 |---|---|
-| verify_space_repairs | 空间修复验收：按 IO 实际路径复现，验证与未验证分开报告 |
+| verify_space_repairs | 空间修复验收：按实际使用路径复现，验证与未验证分开报告 |
 | active_learning | 主动学习：卡住先查记忆/技能，再查 GitHub/官方文档，方法沉淀为技能 |
 | defect_audit_loop | 缺陷审计闭环：发现→冻结验收→修复→整体验证，犯错即记避坑库 |
 
 ## IO 收藏的技能库（starred）与明星技能
 
-本节分两部分，口径不同、不要混淆：**IO 收藏**是 IO 本人 GitHub 加星标的核心技能（全量索引 105 个技能类 / 468 个收藏，见 Space 与数据文件）；**明星技能**是 Data Center 按门禁（★≥1000、MIT/Apache-2.0、免费开源、安全审查）从全 GitHub 拉取的每分类 Top20（共 248 条 / 20 分类，2026-12-16 同步），不代表 IO 本人已收藏。
+本节分两部分，口径不同、不要混淆：**IO 收藏**是 IO 本人 GitHub 加星标的核心技能（全量索引 105 个技能类 / 468 个收藏）；**明星技能**是按门禁（★≥1000、MIT/Apache-2.0、免费开源、安全审查）从全 GitHub 精选的每分类 Top20（共 248 条 / 20 分类），不代表 IO 本人已收藏。
 
 ### IO 收藏核心技能
 
@@ -45,9 +45,9 @@ IO × Muse 的技能库，由 Muse 幕僚长维护。Data Center 约每 36 小�
 
 收藏中的非技能工具（ipadn、netwatch、rtp2httpd、tarobird）不纳入技能索引。
 
-### 明星技能（Data Center Top20 精选）
+### 明星技能精选（Top20）
 
-按星标取全库 Top 12（去重），完整 248 条见 [data/top20.json](data/top20.json)，Space 内按 20 分类展示每类 Top20。
+按星标取全库 Top 12（去重），完整 248 条见 [data/top20.json](data/top20.json)，按 20 分类每类 Top20。
 
 | 明星技能 | ★ | 分类 | 说明 |
 |---|---:|---|---|
@@ -70,7 +70,7 @@ IO × Muse 的技能库，由 Muse 幕僚长维护。Data Center 约每 36 小�
 
 | Agent | 官方仓库地址 | 部署方式 | 状态 |
 |---|---|---|---|
-| Muse（Meta） | 本体无公开官方 GitHub 仓（不放猜测地址）；本库 [sengegoo/Agent-Skills-Library](https://github.com/sengegoo/Agent-Skills-Library) | 原生：本库即 Muse 维护，Space 内直接使用；发链接可识别 | ✅ 已在用 |
+| Muse（Meta） | 本体无公开官方 GitHub 仓（不放猜测地址）；本库 [sengegoo/Agent-Skills-Library](https://github.com/sengegoo/Agent-Skills-Library) | 原生：可直接使用；发链接可识别 | ✅ 已在用 |
 | Claude Code | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 原生 `~/.claude/skills`，install.sh / npx skills | 未实测 |
 | Codex | [openai/codex](https://github.com/openai/codex) | 原生 `~/.codex/skills`，install.sh / npx skills | 未实测 |
 | Cursor | [cursor/cursor](https://github.com/cursor/cursor) | 原生 `~/.cursor/skills`，install.sh / npx skills | 未实测 |
@@ -88,18 +88,16 @@ IO × Muse 的技能库，由 Muse 幕僚长维护。Data Center 约每 36 小�
 
 **Skills 标准参照**：[anthropics/skills](https://github.com/anthropics/skills) Anthropic 官方 Agent Skills 公开仓；[vercel-labs/skills](https://github.com/vercel-labs/skills) 开放 Agent Skills 工具（npx skills）。
 
-## 项目同步与收录说明
+## 更新与收录说明
 
-**什么时候同步**
-- Data Center（私有仓）GitHub Actions 约每 36 小时（24–48 小时内）从全 GitHub 拉取一次明星技能，只写入数据中心仓。
-- Muse 每 36 小时检查一次：有变化才单调合并，开发版先行 → 生成发布 → 公开版，并双端汇报；无变化不打扰。
-- Space 打开时运行时读取公开仓 `data/top20.json`（6 小时自动检查，分类页可点「同步 Top20」手动刷），公开仓一更新即跟上。
-- IO 收藏索引按 starred 顺序维护；项目整改/自更新按 IO 手动 QA 开关：按 QA 循环才全量整改，不按则正常运行、不主动整改。
+**什么时候更新**
+- 明星技能定期从全 GitHub 按门禁精选更新（20 分类每类 Top20），数据文件 `data/top20.json` 随库更新。
+- 收藏索引按 starred 顺序维护，定期核对上游更新。
 
 **什么条件收录 Skills**
 - IO 收藏：IO 本人加星标的技能类仓库进索引（当前 105 个技能类 / 468 个收藏），按 starred 顺序，1 个主分类 + 至多 3 个次标签。
 - 质量门槛：新收录 ★≥500 或 forks≥50、24 个月内有更新，否则进观察区并注明原因；长期未用标「吃灰」，使用量只记真实项目。
-- 明星 Top20：★≥1000、MIT/Apache-2.0、免费开源、活跃维护、安全审查（启发式，安装前仍需人工复核）；20 分类每类 Top20，不足 20 不凑数；单调合并不降级、不丢用户已配置技能。
+- 明星 Top20：★≥1000、MIT/Apache-2.0、免费开源、活跃维护、安全审查（启发式，安装前仍需人工复核）；20 分类每类 Top20，不足 20 不凑数；更新不降级、不丢用户已配置技能。
 
 **收录哪些主流 Skills**
 覆盖 20 大主流能力分类：UI/UX 前端、视频制作、视频分析、图像视觉、语音音频、语言翻译、文本阅读、文本编辑、文档办公、编程开发、浏览器自动化、数据分析、Agent 框架、记忆学习、工作流自动化（n8n）、安全 QA、金融市场、社媒营销、健康医疗、Skills 工具。只做索引 + 上游链接，不镜像第三方代码；版权与许可证归原作者，安装前先审查来源与许可证。
@@ -110,8 +108,8 @@ IO × Muse 的技能库，由 Muse 幕僚长维护。Data Center 约每 36 小�
 2. 分类：20 大能力分类，每技能 1 个主分类 + 至多 3 个次标签。
 3. KPI：按实际项目使用量排名，长期未用标「吃灰」警告；使用量只记真实项目，不编造。
 4. 质量门槛：新收录 stars≥500 或 forks≥50、24 个月内有更新，否则进观察区并注明原因。
-5. 同步：Data Center 约 36 小时拉取 Top20，Muse 每 36 小时检查并同步下游（开发版先行、公开版生成发布）；项目整改按 IO 手动 QA 开关。
-6. 安全：只索引+上游链接，不镜像第三方代码；安装前先审查，禁止自修改/自动更新/替换记忆的代码，高风险件报 IO 拍板。
+5. 更新：技能索引与明星技能定期更新，更新不降级、不丢用户已配置技能。
+6. 安全：只索引+上游链接，不镜像第三方代码；安装前先审查，禁止自修改/自动更新/替换记忆的代码，高风险件不直接安装。
 7. 应用：项目开始前先检索匹配技能并应用，记录真实使用量。
 8. 语言：展示内容多语言（简/繁/英/法等），代码与注释英文。
 9. 底层技术：不用国内非公开底层技术，只用公开开源（含海外）。
@@ -123,7 +121,7 @@ IO × Muse 的技能库，由 Muse 幕僚长维护。Data Center 约每 36 小�
 ```text
 订阅我的技能库：https://github.com/sengegoo/Agent-Skills-Library
 请拉取仓库 README 的核心规则并严格执行：starred 顺序、20 分类、KPI 排名与吃灰警告、
-质量门槛、36h Top20 同步、手动 QA 开关、只索引不镜像、安装前审查、项目前先匹配技能。
+质量门槛、定期更新、只索引不镜像、安装前审查、项目前先匹配技能。
 ```
 
 ## Install (any AI)
