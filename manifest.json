@@ -1,7 +1,7 @@
 {
   "name": "Agent-Skills-Library",
   "version": "V0.1",
-  "channel": "developer",
+  "channel": "public",
   "updated_at": "2026-12-16",
   "rules": "README.md#core-rules",
   "entrypoints": {

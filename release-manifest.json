@@ -33,11 +33,11 @@
     },
     {
       "path": "dashboard.html",
-      "sha256": "4d9af92c34b7aeb98351c27b86b16e438885c06a24a6d935f50adacf8149e82f"
+      "sha256": "2c0c7c0b197fb451b56e3eb6b228bb97293bd9c0fcaa55aad04f93a8ca242411"
     },
     {
       "path": "data/top20.json",
-      "sha256": "9298f61d0bcfd5c84c14056c81ed56ea3ba09a1f5493238d662900bb324a4103"
+      "sha256": "c4d5ebd16dd1c8df183aa414562cc481fadb4680075ba02acf4aead9e36bbf80"
     },
     {
       "path": "install.sh",
@@ -45,7 +45,7 @@
     },
     {
       "path": "manifest.json",
-      "sha256": "e3801d5aafc54a751e24408a585f6d15ec0cdbd5549d304f5c7f1105a3edb4dc"
+      "sha256": "49e1f0f59b125ca4a7896754296d41124330f5299f3102e22a97f65fa00fdf83"
     },
     {
       "path": "skills/active_learning/SKILL.md",
