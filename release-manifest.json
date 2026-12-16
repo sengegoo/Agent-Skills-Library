@@ -1,0 +1,71 @@
+{
+  "version": "V0.1",
+  "build": "001",
+  "channel": "public",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "f8442b95b36898daddfea0b0128b6ccee92875eb1328aa75fd5d65dcc9fac703"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "ca71ffe151e3d121eb02b2bbca810246ad0a5001c52c88499df7f09228b6b156"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "f8442b95b36898daddfea0b0128b6ccee92875eb1328aa75fd5d65dcc9fac703"
+    },
+    {
+      "path": "README.md",
+      "sha256": "c921284220de1b23fdf696d22a3bb142147b7f270b6bbdcd540bdb1ccf1bbfc3"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "17547793b3800fbcb1e30c807b6c2f9a12d23babb480726919cd2b1d051fb385"
+    },
+    {
+      "path": "VERSION",
+      "sha256": "1f1f9f5e9aa13737ab1cc7c356617c298649aa45f9b826c5c2d96bb5c293f74b"
+    },
+    {
+      "path": "assets/preview.svg",
+      "sha256": "b3090b005a5ba01054a4ed1f30f99f1d6f7e058d16702634c0aae20eeed00381"
+    },
+    {
+      "path": "dashboard.html",
+      "sha256": "4d9af92c34b7aeb98351c27b86b16e438885c06a24a6d935f50adacf8149e82f"
+    },
+    {
+      "path": "data/top20.json",
+      "sha256": "9298f61d0bcfd5c84c14056c81ed56ea3ba09a1f5493238d662900bb324a4103"
+    },
+    {
+      "path": "install.sh",
+      "sha256": "a0cf29f071d01eda010ca77cb5a3331ef20243c3789e7eef88f9f8e6449a26a2"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "e3801d5aafc54a751e24408a585f6d15ec0cdbd5549d304f5c7f1105a3edb4dc"
+    },
+    {
+      "path": "skills/active_learning/SKILL.md",
+      "sha256": "58fafbacd5d5be704e32c0096771dd47ff735ee938e7f6819f7d70e552305615"
+    },
+    {
+      "path": "skills/agent-skills-library/SKILL.md",
+      "sha256": "17547793b3800fbcb1e30c807b6c2f9a12d23babb480726919cd2b1d051fb385"
+    },
+    {
+      "path": "skills/defect_audit_loop/SKILL.md",
+      "sha256": "e8c013911287081877cf22672fd43677c21812f8f8b2d728f8a40391e49cf309"
+    },
+    {
+      "path": "skills/verify_space_repairs/SKILL.md",
+      "sha256": "92a9f3ae87eae64f4afd157bda5c5fb7741626b3423f078b49ed8eef96df6700"
+    },
+    {
+      "path": "subscribe.sh",
+      "sha256": "70f14162299b603c9234af092cd98096fa30a09ef9bf7ca8825a2663618790c2"
+    }
+  ]
+}
