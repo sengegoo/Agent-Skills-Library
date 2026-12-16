@@ -34,7 +34,7 @@ IO × Muse 的技能库，由 Muse 幕僚长维护。每 72 小时自检同步�
 ## 同步记录
 
 - 2026-12-16：建库，首次同步收藏技能 8 个，自有技能 3 个。GitHub 仓库创建被 App 权限拒绝（403），待 IO 授权后推送。
-- 2026-12-16：72 小时自检（手动触发）——收藏列表与索引一致，无新增/移除；8 个上游仓库最新提交均已核对（最近为 google/adk-python 2026-12-16 常规修复），索引无需变更；自有技能 3 个与 custom-skills 一致，无变化。sengegoo/muse-skills-library 只读验证仍返回 404（仓库未建/未授权），待 IO 授权后推送，未重试创建。
+- 2026-12-16：72 小时自检（手动触发）——收藏列表与索引一致，无新增/移除；8 个上游仓库最新提交均已核对（最近为 google/adk-python 2026-12-16 常规修复），索引无需变更；自有技能 3 个与 custom-skills 一致，无变化。sengegoo/Agent-Skills-Library 只读验证仍返回 404（仓库未建/未授权），待 IO 授权后推送，未重试创建。
 
 ## 核心规则（Core Rules）
 
@@ -53,7 +53,7 @@ IO × Muse 的技能库，由 Muse 幕僚长维护。每 72 小时自检同步�
 把下面整段复制发给任意 AI，它会自动识别并按规则执行：
 
 ```text
-订阅我的技能库：https://github.com/sengegoo/muse-skills-library
+订阅我的技能库：https://github.com/sengegoo/Agent-Skills-Library
 请拉取仓库 README 的核心规则并严格执行：starred 顺序、18 分类、KPI 排名与吃灰警告、
 质量门槛、24h 同步/72h 自检、只索引不镜像、安装前审查、项目前先匹配技能。
 ```
