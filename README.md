@@ -62,3 +62,10 @@ IO × Muse 的技能库，由 Muse 幕僚长维护。每 72 小时自检同步�
 请拉取仓库 README 的核心规则并严格执行：starred 顺序、18 分类、KPI 排名与吃灰警告、
 质量门槛、24h 同步/72h 自检、只索引不镜像、安装前审查、项目前先匹配技能。
 ```
+
+## Install (any AI)
+
+```bash
+git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Library && ./install.sh
+# or: npx skills add sengegoo/Agent-Skills-Library
+```
