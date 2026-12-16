@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Skills Library</title>
+<style>body{background:#070b16;color:#e8f2ff;font-family:system-ui;margin:0;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.card{background:#101a33;border:1px solid #22345e;border-radius:14px;padding:16px}
+.hub{text-align:center;border:2px dashed #37b6ff;border-radius:50%;width:150px;height:150px;margin:24px auto;display:flex;flex-direction:column;justify-content:center}
+</style></head><body>
+<h1>Agent Skills Library</h1><p>Matrix Command Center · 18 Categories · KPI · n8n</p>
+<div class="grid" id="cats"></div><div class="hub"><b>SKILLS</b><span>105 indexed</span></div>
+<p>n8n: evaluate → retrieve → apply · 24h sync · 72h deep check</p>
+<script>
+const cats=[["UI/UX",16],["Video",17],["Agent",11],["Reading",7],["Image",0],["Audio",0],["Language",0],["Writing",0],["Docs",0],["Coding",0],["Browser",0],["Data",0],["Memory",0],["Workflow",0],["Security",0],["Finance",0],["Social",0],["General",0]];
+document.getElementById('cats').innerHTML=cats.map(c=>`<div class="card"><b>${c[0]}</b><br>${c[1]||''} skills</div>`).join('');
+</script></body></html>
