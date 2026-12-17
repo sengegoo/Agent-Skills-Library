@@ -37,9 +37,12 @@ Entries pass quality gates before they are listed (star/fork thresholds, recent 
 
 <div align="center">
 
-<a href="docs/devices/iphone-ios.md#demo"><img src="media/promo-v3-poster.svg" width="270" alt="Agent Skills Library promo video poster — tap for the iPhone demo"></a>
+<video controls width="360" poster="media/promo-v3-poster.svg" src="https://github.com/sengegoo/Agent-Skills-Library/raw/main/media/promo-v3-web.mp4">
+  <source src="https://github.com/sengegoo/Agent-Skills-Library/raw/main/media/promo-v3-web.mp4" type="video/mp4">
+  <a href="media/promo-v3-web.mp4"><img src="media/promo-v3-poster.svg" width="270" alt="Agent Skills Library promo video poster — tap to watch the iPhone demo"></a>
+</video>
 
-**▶ [Watch the iPhone demo](media/)** — 50-second tour: 20 categories, star Skills, KPI + IQ, self-learning loop, host AI search.
+**▶ [Watch the iPhone demo](media/promo-v3-web.mp4)** — 50-second tour: 20 categories, star Skills, KPI + IQ, self-learning loop, host AI search. · [iPhone demo notes](docs/devices/iphone-ios.md#demo)
 
 </div>
 

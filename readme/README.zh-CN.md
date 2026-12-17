@@ -39,9 +39,12 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 
 <div align="center">
 
-<a href="../docs/devices/iphone-ios.md#demo"><img src="../media/promo-v3-poster.svg" width="270" alt="Agent Skills Library 宣传视频海报 — 点击看 iPhone 演示"></a>
+<video controls width="360" poster="../media/promo-v3-poster.svg" src="https://github.com/sengegoo/Agent-Skills-Library/raw/main/media/promo-v3-web.mp4">
+  <source src="https://github.com/sengegoo/Agent-Skills-Library/raw/main/media/promo-v3-web.mp4" type="video/mp4">
+  <a href="../media/promo-v3-web.mp4"><img src="../media/promo-v3-poster.svg" width="270" alt="Agent Skills Library 宣传视频海报 — 点击观看 iPhone 演示"></a>
+</video>
 
-**▶ [观看 iPhone 演示](../media/)** — 50 秒导览：20 大分类、明星 Skills、KPI + IQ、自学闭环、宿主 AI 检索。
+**▶ [观看 iPhone 演示](../media/promo-v3-web.mp4)** — 50 秒导览：20 大分类、明星 Skills、KPI + IQ、自学闭环、宿主 AI 检索。· [iPhone 演示说明](../docs/devices/iphone-ios.md#demo)
 
 </div>
 
