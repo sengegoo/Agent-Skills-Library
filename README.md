@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/poster-core.svg" width="49%" alt="Agent Skills Library core features"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
+<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/media/poster-core.svg" width="49%" alt="Agent Skills Library core features"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/media/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
 
 # Agent Skills Library
 
@@ -37,9 +37,9 @@ Entries pass quality gates before they are listed (star/fork thresholds, recent 
 
 <div align="center">
 
-<a href="docs/devices/iphone-ios.md#demo"><img src="assets/promo-v3-poster.svg" width="270" alt="Agent Skills Library promo video poster — tap for the iPhone demo"></a>
+<a href="docs/devices/iphone-ios.md#demo"><img src="media/promo-v3-poster.svg" width="270" alt="Agent Skills Library promo video poster — tap for the iPhone demo"></a>
 
-**▶ [Watch the iPhone demo](docs/devices/iphone-ios.md#demo)** — 50-second tour: 20 categories, star Skills, KPI + IQ, self-learning loop, host AI search.
+**▶ [Watch the iPhone demo](media/)** — 50-second tour: 20 categories, star Skills, KPI + IQ, self-learning loop, host AI search.
 
 </div>
 

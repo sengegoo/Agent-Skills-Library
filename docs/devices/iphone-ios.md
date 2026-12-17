@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="../../assets/promo-v3-poster.svg" width="270" alt="Agent Skills Library promo video poster">
+<img src="../../media/promo-v3-poster.svg" width="270" alt="Agent Skills Library promo video poster">
 
 </div>
 

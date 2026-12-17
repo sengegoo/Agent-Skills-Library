@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/poster-core.svg" width="49%" alt="Agent Skills Library 核心功能"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
+<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/media/poster-core.svg" width="49%" alt="Agent Skills Library 核心功能"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/media/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
 
 # Agent Skills Library
 
@@ -39,9 +39,9 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 
 <div align="center">
 
-<a href="../docs/devices/iphone-ios.md#demo"><img src="../assets/promo-v3-poster.svg" width="270" alt="Agent Skills Library 宣传视频海报 — 点击看 iPhone 演示"></a>
+<a href="../docs/devices/iphone-ios.md#demo"><img src="../media/promo-v3-poster.svg" width="270" alt="Agent Skills Library 宣传视频海报 — 点击看 iPhone 演示"></a>
 
-**▶ [观看 iPhone 演示](../docs/devices/iphone-ios.md#demo)** — 50 秒导览：20 大分类、明星 Skills、KPI + IQ、自学闭环、宿主 AI 检索。
+**▶ [观看 iPhone 演示](../media/)** — 50 秒导览：20 大分类、明星 Skills、KPI + IQ、自学闭环、宿主 AI 检索。
 
 </div>
 

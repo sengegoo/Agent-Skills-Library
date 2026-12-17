@@ -37,7 +37,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "3b7f9e130ce6dcc5df51b709945bb25c7f4c0a521b82dc5974aba75170bbb555"
+      "sha256": "e1e41f2ce822d797c4a6a871f2902c52ce8ddc1306ddf24521a0066572b3169b"
     },
     {
       "path": "SKILL.md",
@@ -48,20 +48,8 @@
       "sha256": "bab01acf9549a267bff17f8adbb9860c698dd143334c4a5c43212382786c6a32"
     },
     {
-      "path": "assets/poster-core.svg",
-      "sha256": "62361b3508cc91986789ce052d24b561871be71681e76e643e0ba9da6de45246"
-    },
-    {
-      "path": "assets/poster-declaration.svg",
-      "sha256": "b0018020db7663c9fd4d716d551c60154d1fe90d35fb1e9d4f644a059a357cc9"
-    },
-    {
       "path": "assets/preview.svg",
       "sha256": "2015b463e56a3ec78109ca7b587b228ce8521b95658ade6a4af89518ba9e3703"
-    },
-    {
-      "path": "assets/promo-v3-poster.svg",
-      "sha256": "47b128ba05ae637343b317df9bb386f6fc8b5744c3488bdf711ce51672d7af72"
     },
     {
       "path": "data/manifest.json",
@@ -97,7 +85,7 @@
     },
     {
       "path": "docs/devices/iphone-ios.md",
-      "sha256": "fccb04e8d28ba0b01a536e439e1cbbaec298ddcba66899ef9f6a7655af506596"
+      "sha256": "2473ed0b386dfc72d54e729f1b381eecd5482d327132dd7a48cbf00819064f6f"
     },
     {
       "path": "docs/devices/tablet.md",
@@ -112,8 +100,24 @@
       "sha256": "9a918637ea5a8aa46f0f24f9d26d8a76f33f81cb3a4d3d7feced4bb66c51c67f"
     },
     {
+      "path": "media/README.md",
+      "sha256": "33419676974bbda606c0a2e65334e02243a52240ae090e3ee6a55a75202827c0"
+    },
+    {
+      "path": "media/poster-core.svg",
+      "sha256": "62361b3508cc91986789ce052d24b561871be71681e76e643e0ba9da6de45246"
+    },
+    {
+      "path": "media/poster-declaration.svg",
+      "sha256": "b0018020db7663c9fd4d716d551c60154d1fe90d35fb1e9d4f644a059a357cc9"
+    },
+    {
+      "path": "media/promo-v3-poster.svg",
+      "sha256": "47b128ba05ae637343b317df9bb386f6fc8b5744c3488bdf711ce51672d7af72"
+    },
+    {
       "path": "readme/README.zh-CN.md",
-      "sha256": "eb000256ab613a156cbeaabd0daa9b4ff57934299d245a9692da62112ccd488c"
+      "sha256": "78dfbc27f84e012e26ef2258ad42653861d99852a5494ffd1e527859f4760426"
     },
     {
       "path": "scripts/install.sh",
