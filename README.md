@@ -36,19 +36,18 @@ Entries pass quality gates before they are listed (star/fork thresholds, recent 
 ## Video
 
 <div align="center">
-<table width="100%"><tr>
-<td align="center" valign="top"><img src="media/poster-side-core.svg" height="560" alt="Skills Hub core features"></td>
-<td
-align="center"
-valign="top">
+
+<table width="100%" cellspacing="0" cellpadding="0"><tr>
+<td width="29%" align="center" valign="top"><img src="media/poster-side-core.svg" width="100%" alt="Skills Hub core features"></td>
+<td width="42%" align="center" valign="top">
 
 https://github.com/user-attachments/assets/ec87d74b-3bda-47b0-8279-c8f3f8fd9937
-  
-  </td>
-<td align="center" valign="top"><img src="media/poster-side-declaration.svg" height="560" alt="Free, open source, no privacy invasion, non-profit"></td>
+
+</td>
+<td width="29%" align="center" valign="top"><img src="media/poster-side-declaration.svg" width="100%" alt="Free, open source, no privacy invasion, non-profit"></td>
 </tr></table>
 
-**▶ [Watch the iPhone demo](https://github.com/sengegoo/Agent-Skills-Library/blob/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4)** · [Direct MP4](https://github.com/sengegoo/Agent-Skills-Library/raw/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4) — animated preview above — tap for the full 50-second tour with sound: 20 categories, star Skills, KPI + IQ, self-learning loop, host AI search. · [iPhone demo notes](docs/devices/iphone-ios.md#demo)
+**▶ [Watch the iPhone demo](https://github.com/sengegoo/Agent-Skills-Library/blob/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4)** · [Direct MP4](https://github.com/sengegoo/Agent-Skills-Library/raw/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4) — plays inline above, the full 50-second tour with sound: 20 categories, star Skills, KPI + IQ, self-learning loop, host AI search. · [iPhone demo notes](docs/devices/iphone-ios.md#demo)
 
 </div>
 

@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1200" viewBox="0 0 600 1200" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1420" viewBox="0 0 600 1420" role="img">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07090d"/><stop offset=".55" stop-color="#10131b"/><stop offset="1" stop-color="#1b0f22"/></linearGradient>
 <linearGradient id="rose" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2e5f"/><stop offset="1" stop-color="#a78bfa"/><animate attributeName="x1" values="0;.6;0" dur="6s" repeatCount="indefinite"/></linearGradient>
 <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".5"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
 <radialGradient id="glowR"><stop offset="0" stop-color="#ff2e5f" stop-opacity=".45"/><stop offset="1" stop-color="#ff2e5f" stop-opacity="0"/></radialGradient>
 <radialGradient id="glowC"><stop offset="0" stop-color="#22d3ee" stop-opacity=".4"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
-<clipPath id="clip"><rect width="600" height="1200"/></clipPath>
+<clipPath id="clip"><rect width="600" height="1420"/></clipPath>
 <style>
 text{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;fill:#e8ecf4}
 .t{font-size:40px;font-weight:800;letter-spacing:1px}.s{font-size:17px;fill:#8b93a7;letter-spacing:3px}
@@ -16,7 +16,7 @@ text{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;fill:#
 @keyframes grow{0%{transform:scaleX(.15)}55%,100%{transform:scaleX(1)}} .bar{transform-origin:left center;animation:grow 4.5s ease-in-out infinite}
 @keyframes blink{0%,100%{opacity:.35}50%{opacity:1}} .blink{animation:blink 1.8s ease-in-out infinite}
 </style></defs>
-<rect width="600" height="1200" fill="url(#bg)"/>
+<rect width="600" height="1420" fill="url(#bg)"/>
 <g clip-path="url(#clip)">
 <circle cx="540" cy="90" r="190" fill="url(#glowR)"><animate attributeName="r" values="150;220;150" dur="4.5s" repeatCount="indefinite"/></circle>
 <circle cx="40" cy="1120" r="180" fill="url(#glowC)"><animate attributeName="r" values="140;210;140" dur="5.5s" repeatCount="indefinite"/></circle>
@@ -50,5 +50,9 @@ text{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;fill:#
 <circle r="6" fill="#3dd68c"><animateMotion dur="3s" repeatCount="indefinite" path="M84 1052 H516"/></circle>
 <text x="48" y="1096" font-size="23" font-weight="800" fill="#ff5a76">Let's build it together.</text>
 <text x="48" y="1130" class="sm">MIT · AICodeX-Hub · Thanks to every Skill author</text>
-<rect x="3" y="3" width="594" height="1194" fill="none" stroke="url(#rose)" stroke-width="3" opacity=".7"><animate attributeName="opacity" values=".35;.9;.35" dur="4s" repeatCount="indefinite"/></rect>
-</g></svg>
+<rect x="3" y="3" width="594" height="1414" fill="none" stroke="url(#rose)" stroke-width="3" opacity=".7"><animate attributeName="opacity" values=".35;.9;.35" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="36" y="1160" width="528" height="196" rx="18" class="card"/>
+<circle cx="72" cy="1200" r="6" fill="#3dd68c" class="blink"/><text x="92" y="1209" class="h">Thank You</text>
+<text x="64" y="1244" class="b">Thanks to every Skill author</text>
+<text x="64" y="1276" class="b">Copyright stays with the authors</text>
+<text x="64" y="1308" class="sm">MIT License · AICodeX-Hub</text></g></svg>
