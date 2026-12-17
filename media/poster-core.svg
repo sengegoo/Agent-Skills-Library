@@ -19,10 +19,10 @@
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.6s" repeatCount="indefinite"/>
 <rect x="951" y="24" width="223" height="42" rx="21" fill="#0b0e14" fill-opacity=".78" stroke="#ff2e5f" stroke-width="1.6"/>
 <circle cx="975" cy="45" r="5" fill="#ff2e5f"><animate attributeName="r" values="3.5;6.5;3.5" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;1;.6" dur="1.6s" repeatCount="indefinite"/></circle>
-<text x="991" y="52" font-size="20" font-weight="700" fill="#e8ecf4">★ 248 Star Skills</text></g>
+<text x="991" y="52" font-size="20" font-weight="700" fill="#e8ecf4">248 Star Skills</text></g>
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 10;0 0" dur="4.2s" repeatCount="indefinite"/>
 <rect x="26" y="609" width="130" height="42" rx="21" fill="#0b0e14" fill-opacity=".78" stroke="#22d3ee" stroke-width="1.6"/>
 <circle cx="50" cy="630" r="5" fill="#22d3ee"><animate attributeName="r" values="3.5;6.5;3.5" dur="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;1;.6" dur="1.9s" repeatCount="indefinite"/></circle>
 <text x="66" y="637" font-size="20" font-weight="700" fill="#e8ecf4">KPI + IQ</text></g>
 <rect x="3" y="3" width="1194" height="669" fill="none" stroke="url(#animBorder)" stroke-width="3" opacity=".75"><animate attributeName="opacity" values=".35;.9;.35" dur="4s" repeatCount="indefinite"/></rect>
-</g><!--/anim-overlay--></svg>
+</g><!--/anim-overlay--><!--ticker--><g font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><rect x="0" y="641" width="1200" height="34" fill="#07090d" fill-opacity=".82"/><rect x="0" y="641" width="1200" height="2" fill="#ff2e5f" opacity=".8"><animate attributeName="opacity" values=".3;.95;.3" dur="3s" repeatCount="indefinite"/></rect><text y="665" font-size="19" font-weight="700" fill="#e8ecf4"><animate attributeName="x" values="0;-900" dur="18s" repeatCount="indefinite"/><tspan>20 Categories  ·  248 Star Skills  ·  KPI + IQ  ·  SQL Data Layer  ·  n8n Self-Learning Loop  ·  Host AI Search  ·  Skills Used  ·  20 Categories  ·  248 Star Skills  ·  KPI + IQ  ·  SQL Data Layer  ·  n8n Self-Learning Loop  ·  Host AI Search  ·  Skills Used  ·  20 Categories  ·  248 Star Skills  ·  KPI + IQ  ·  SQL Data Layer  ·  n8n Self-Learning Loop  ·  Host AI Search  ·  Skills Used  ·  </tspan></text></g><!--/ticker--></svg>
