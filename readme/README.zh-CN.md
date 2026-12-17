@@ -40,9 +40,9 @@ IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能�
 <div align="center">
 
 <table width="100%"><tr>
-<td width="24%" align="center" valign="middle"><img src="../media/poster-side-core.svg" width="100%" alt="Skills Hub core features"></td>
-<td width="52%" align="center" valign="middle"><a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4"><img src="../media/promo-teaser.svg" width="100%" alt="Agent Skills Library 宣传视频海报 — 点击观看 iPhone 演示"></a></td>
-<td width="24%" align="center" valign="middle"><img src="../media/poster-side-declaration.svg" width="100%" alt="Free, open source, no privacy invasion, non-profit"></td>
+<td align="center" valign="top"><img src="../media/poster-side-core.svg" height="560" alt="Skills Hub core features"></td>
+<td align="center" valign="top"><a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4"><img src="../media/promo-teaser.svg" height="560" alt="Agent Skills Library 宣传视频海报 — 点击观看 iPhone 演示"></a></td>
+<td align="center" valign="top"><img src="../media/poster-side-declaration.svg" height="560" alt="Free, open source, no privacy invasion, non-profit"></td>
 </tr></table>
 
 **▶ [观看 iPhone 演示](https://github.com/sengegoo/Agent-Skills-Library/blob/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4)** · [MP4 直链](https://github.com/sengegoo/Agent-Skills-Library/raw/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4) — 上方为动画预览，点击观看带声音的完整 50 秒导览：20 大分类、明星 Skills、KPI + IQ、自学闭环、宿主 AI 检索。· [iPhone 演示说明](../docs/devices/iphone-ios.md#demo)

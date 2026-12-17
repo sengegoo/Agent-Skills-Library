@@ -38,9 +38,9 @@ Entries pass quality gates before they are listed (star/fork thresholds, recent 
 <div align="center">
 
 <table width="100%"><tr>
-<td width="24%" align="center" valign="middle"><img src="media/poster-side-core.svg" width="100%" alt="Skills Hub core features"></td>
-<td width="52%" align="center" valign="middle"><a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4"><img src="media/promo-teaser.svg" width="100%" alt="Agent Skills Library promo video poster — tap to watch the iPhone demo"></a></td>
-<td width="24%" align="center" valign="middle"><img src="media/poster-side-declaration.svg" width="100%" alt="Free, open source, no privacy invasion, non-profit"></td>
+<td align="center" valign="top"><img src="media/poster-side-core.svg" height="560" alt="Skills Hub core features"></td>
+<td align="center" valign="top"><a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4"><img src="media/promo-teaser.svg" height="560" alt="Agent Skills Library promo video poster — tap to watch the iPhone demo"></a></td>
+<td align="center" valign="top"><img src="media/poster-side-declaration.svg" height="560" alt="Free, open source, no privacy invasion, non-profit"></td>
 </tr></table>
 
 **▶ [Watch the iPhone demo](https://github.com/sengegoo/Agent-Skills-Library/blob/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4)** · [Direct MP4](https://github.com/sengegoo/Agent-Skills-Library/raw/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4) — animated preview above — tap for the full 50-second tour with sound: 20 categories, star Skills, KPI + IQ, self-learning loop, host AI search. · [iPhone demo notes](docs/devices/iphone-ios.md#demo)
