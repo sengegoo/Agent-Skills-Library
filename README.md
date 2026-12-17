@@ -37,6 +37,10 @@ Entries pass quality gates before they are listed (star/fork thresholds, recent 
 
 <div align="center">
 
+
+https://github.com/user-attachments/assets/ec87d74b-3bda-47b0-8279-c8f3f8fd9937
+
+
 <table width="100%"><tr>
 <td align="center" valign="top"><img src="media/poster-side-core.svg" height="560" alt="Skills Hub core features"></td>
 <td align="center" valign="top"><a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/media/WhatsApp%20Video%202026-12-16%20at%2019.24.21.mp4"><img src="media/promo-teaser.svg" height="560" alt="Agent Skills Library promo video poster — tap to watch the iPhone demo"></a></td>
