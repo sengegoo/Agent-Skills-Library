@@ -2,6 +2,17 @@
   "version": "V0.1",
   "build": "001",
   "channel": "public",
+  "top20": {
+    "total": 248,
+    "categories": 20,
+    "generatedAt": "2026-12-16T21:51:31.735809+00:00"
+  },
+  "publicOnlyAssets": [
+    {
+      "path": "media/WhatsApp Video 2026-12-16 at 19.24.21.mp4",
+      "note": "demo video hosted only in the public repo; not generated from the developer edition"
+    }
+  ],
   "files": [
     {
       "path": ".cursor/rules/agent-skills-library.mdc",
@@ -37,7 +48,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "c910afb63c1778e65b35dbb213ff687b1718da69e0e85093a353ebbaf667c6ce"
+      "sha256": "7bc190e168a4cfb41cdc25b0b9dda09dc8e6f0c49054e3799801c1ad6adddc48"
     },
     {
       "path": "SKILL.md",
@@ -45,11 +56,11 @@
     },
     {
       "path": "app/dashboard.html",
-      "sha256": "7bb12105d7d33dbf6f63d5e47f5d4a8a7cc09d986bcd68c4a1d9cc2d468b5fc2"
+      "sha256": "95e3b2a341f0e0feea5d910d5087d6073b7ace43377d2177210e006c255c929b"
     },
     {
       "path": "assets/preview.svg",
-      "sha256": "2015b463e56a3ec78109ca7b587b228ce8521b95658ade6a4af89518ba9e3703"
+      "sha256": "a7b37df5964bc24a5f3998fade7b6ae26f9567c9128c1d21595c542ad46866e4"
     },
     {
       "path": "data/manifest.json",
@@ -105,19 +116,19 @@
     },
     {
       "path": "media/poster-core.svg",
-      "sha256": "4109323963f3ca709624483ff0cd1f56af218533db7b2e6ac42587d13cee64d0"
+      "sha256": "6f09198be13f5e41592b6c89691060881a8b2c5995a18a1c4ccb9071a25ee3f0"
     },
     {
       "path": "media/poster-declaration.svg",
-      "sha256": "cc7b493f2ace96d8407fbdcbb2f99f43a3de024c8e0175384297c392cbd103b4"
+      "sha256": "c6b38b1a2c37c0f7ad3aa6814656ddbfcfd4e6aec76e3cca1111109b56efaa8d"
     },
     {
       "path": "media/poster-side-core.svg",
-      "sha256": "cfa0d1f278a57d7f6d113f1150d9a94b2fbc641a8a95ec14e1821fc6c84f26b0"
+      "sha256": "0a42dfce05859833a200d2e57e630180c9118b9f1a7ffdf6d7db0ca6399ee5b4"
     },
     {
       "path": "media/poster-side-declaration.svg",
-      "sha256": "6b91e5fc81a49630b2d64a8840468770148a6173aaa9bd0aab49b5d65ab751bc"
+      "sha256": "453556b91e4d8a026a16d11982e68a7488c269a092e1c371c0ef9499f91373cd"
     },
     {
       "path": "media/promo-teaser.svg",
@@ -129,7 +140,7 @@
     },
     {
       "path": "readme/README.zh-CN.md",
-      "sha256": "f84f84a183732ff6d1eda882743a721b9e430a8c0f10aa649ff87c75f018bf1a"
+      "sha256": "266f8a1cde53f4468f3963063180455366e26397ba685755bee2b0b971a66ced"
     },
     {
       "path": "scripts/install.sh",
