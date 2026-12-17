@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/preview.svg" width="390" alt="Agent Skills Library preview"></a>
+<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/poster-core.svg" width="49%" alt="Agent Skills Library core features"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/assets/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
 
 # Agent Skills Library
 
@@ -12,7 +12,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Categories](https://img.shields.io/badge/categories-20-blue)](#star-skills) [![Star skills](https://img.shields.io/badge/star%20skills-248-green)](data/top20.json) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/issues)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Agent--Skills--Library-black?logo=github)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/badge/Issues-welcome-green?logo=github)](https://github.com/sengegoo/Agent-Skills-Library/issues) ![Demo](https://img.shields.io/badge/demo-coming%20soon-lightgrey) ![Discord](https://img.shields.io/badge/Discord-coming%20soon-lightgrey?logo=discord)
+[![GitHub](https://img.shields.io/badge/GitHub-Agent--Skills--Library-black?logo=github)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/badge/Issues-welcome-green?logo=github)](https://github.com/sengegoo/Agent-Skills-Library/issues) [![Demo](https://img.shields.io/badge/demo-iPhone%20video-blue)](#video) ![Discord](https://img.shields.io/badge/Discord-coming%20soon-lightgrey?logo=discord)
 
 **Follow & join:** [GitHub](https://github.com/sengegoo/Agent-Skills-Library) · [Issues](https://github.com/sengegoo/Agent-Skills-Library/issues) · X (coming soon) · Telegram (coming soon) · Discord (coming soon) · Reddit (coming soon) · 小红书 (coming soon)
 
@@ -35,8 +35,13 @@ Entries pass quality gates before they are listed (star/fork thresholds, recent 
 
 ## Video
 
-<!-- Reserved slot: dynamic/animated workstation demo video will be placed here. -->
-_Demo video coming soon — this slot is reserved for an animated workstation walkthrough._
+<div align="center">
+
+<a href="docs/devices/iphone-ios.md#demo"><img src="assets/promo-v3-poster.svg" width="270" alt="Agent Skills Library promo video poster — tap for the iPhone demo"></a>
+
+**▶ [Watch the iPhone demo](docs/devices/iphone-ios.md#demo)** — 50-second tour: 20 categories, star Skills, KPI + IQ, self-learning loop, host AI search.
+
+</div>
 
 <a id="install"></a>
 

@@ -37,7 +37,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "4b49a15d813a51f9788da4a032819e350bc70229972da6d7d16158475ca250a6"
+      "sha256": "3b7f9e130ce6dcc5df51b709945bb25c7f4c0a521b82dc5974aba75170bbb555"
     },
     {
       "path": "SKILL.md",
@@ -48,8 +48,20 @@
       "sha256": "bab01acf9549a267bff17f8adbb9860c698dd143334c4a5c43212382786c6a32"
     },
     {
+      "path": "assets/poster-core.svg",
+      "sha256": "62361b3508cc91986789ce052d24b561871be71681e76e643e0ba9da6de45246"
+    },
+    {
+      "path": "assets/poster-declaration.svg",
+      "sha256": "b0018020db7663c9fd4d716d551c60154d1fe90d35fb1e9d4f644a059a357cc9"
+    },
+    {
       "path": "assets/preview.svg",
       "sha256": "2015b463e56a3ec78109ca7b587b228ce8521b95658ade6a4af89518ba9e3703"
+    },
+    {
+      "path": "assets/promo-v3-poster.svg",
+      "sha256": "47b128ba05ae637343b317df9bb386f6fc8b5744c3488bdf711ce51672d7af72"
     },
     {
       "path": "data/manifest.json",
@@ -85,7 +97,7 @@
     },
     {
       "path": "docs/devices/iphone-ios.md",
-      "sha256": "0809cecbe08d1da1da0823e5ea9dbf714bc918f6e242462d42a387ad0e23f6d5"
+      "sha256": "fccb04e8d28ba0b01a536e439e1cbbaec298ddcba66899ef9f6a7655af506596"
     },
     {
       "path": "docs/devices/tablet.md",
@@ -101,7 +113,7 @@
     },
     {
       "path": "readme/README.zh-CN.md",
-      "sha256": "11b20c2e222044fdc8a2ffa9e89a74b7f41c271436e5289fd38b5a09b9b34a0a"
+      "sha256": "eb000256ab613a156cbeaabd0daa9b4ff57934299d245a9692da62112ccd488c"
     },
     {
       "path": "scripts/install.sh",
