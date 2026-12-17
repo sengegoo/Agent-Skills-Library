@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/media/poster-core.svg" width="49%" alt="Agent Skills Library 核心功能"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/media/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
+<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="../media/poster-core.svg" width="49%" alt="Agent Skills Library 核心功能"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="../media/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
 
 # Agent Skills Library
 
@@ -227,11 +227,13 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 README.md            英文首页
 LICENSE              MIT，持有人 AICodeX-Hub
 SKILL.md             技能入口 + 权威模型
-AGENTS.md, CLAUDE.md Agent 自动识别入口
+AGENTS.md, CLAUDE.md, GEMINI.md Agent 自动识别入口
+.cursor/, .github/    Cursor 规则、Copilot 指令、CONTRIBUTING.md
 app/                 dashboard.html（可选面板）
 assets/              预览图
-data/                top20.json 索引与清单文件
-docs/                CHANGELOG.md、VERSION
+data/                top20.json 索引、manifest.json、release-manifest.json
+docs/                CHANGELOG.md、VERSION、AGENT-MATRIX.md、devices/
+media/               海报、动画预览、宣传视频
 readme/              各语言 README（现为简体中文）
 scripts/             install.sh、subscribe.sh
 skills/              自有技能

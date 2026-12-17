@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Agent Skills Library — Matrix Command Center</title>
+<title>Agent Skills Library — Skills Hub</title>
 <style>
 :root{
   --bg:#07090d;--panel:#10131b;--card:#151922;--card2:#1a1f2c;
@@ -179,7 +179,7 @@ footer{color:var(--faint);font-size:11.5px;text-align:center;padding:24px 16px 8
 <header>
   <div class="hrow">
     <div class="logo" aria-hidden="true">✦</div>
-    <div class="brand"><b>Agent Skills Library</b><div>Matrix Command Center · V0.1 · build 001</div></div>
+    <div class="brand"><b>Agent Skills Library</b><div>Skills Hub · V0.1 · build 001</div></div>
     <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">◐</button>
   </div>
   <nav class="tabs" id="tabs" aria-label="Skill sources">
@@ -196,7 +196,7 @@ footer{color:var(--faint);font-size:11.5px;text-align:center;padding:24px 16px 8
     <span class="sync-cap"><span class="dot"></span>Synced · Agent Skills Library</span>
     <span class="sync-cap">Public: Agent-Skills-Library</span>
   </div>
-  <h1>Skills <span class="grad">Matrix</span></h1>
+  <h1>Skills <span class="grad">Hub</span></h1>
   <p class="sub">Which skills the AI invoked, what they did, and how they rank — visible at a glance, first screen, no banners in the way.</p>
   <section class="kpis" id="kpis" aria-label="Key numbers"></section>
   <div class="alert rise" style="--i:1" role="status">
@@ -211,7 +211,7 @@ footer{color:var(--faint);font-size:11.5px;text-align:center;padding:24px 16px 8
     <div class="act-grid" id="activation"></div>
   </section>
   <section class="panel rise" id="matrixPanel" style="--i:3">
-    <div class="phead"><span class="ic">▦</span><h2>Category Matrix</h2>
+    <div class="phead"><span class="ic">▦</span><h2>Category Hub</h2>
       <span class="hint">primary + ≤3 secondary tags</span></div>
     <div class="matrix" id="matrix" aria-live="polite"></div>
   </section>
@@ -236,7 +236,7 @@ footer{color:var(--faint);font-size:11.5px;text-align:center;padding:24px 16px 8
 <nav class="bottom-nav" id="bottomNav" aria-label="Sections">
   <button class="on" data-target="top" type="button">Overview</button>
   <button data-target="#activationPanel" type="button">Skills Used</button>
-  <button data-target="#matrixPanel" type="button">Matrix</button>
+  <button data-target="#matrixPanel" type="button">Hub</button>
   <button data-target="#pipelinePanel" type="button">n8n</button>
 </nav>
 <script>

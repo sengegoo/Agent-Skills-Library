@@ -17,7 +17,7 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "879ba016c19f39c2ed09738d1b5343c9a5a4bc6bd74d5d9f7776f1715ecb3d52"
+      "sha256": "cde7c10eb603487bbf83250abfdd5017cb85b94acaffce0f6b9472238ded805f"
     },
     {
       "path": "AGENTS.md",
@@ -37,7 +37,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "6b7ff3f65f63035067a22b965c67950177fed75d90495e49ef4fb1af7a6a015c"
+      "sha256": "a93e24d52f2e95afb06be57ca8d49d931d2ec238fae756392768fcff6ae03bdb"
     },
     {
       "path": "SKILL.md",
@@ -45,7 +45,7 @@
     },
     {
       "path": "app/dashboard.html",
-      "sha256": "bab01acf9549a267bff17f8adbb9860c698dd143334c4a5c43212382786c6a32"
+      "sha256": "7bb12105d7d33dbf6f63d5e47f5d4a8a7cc09d986bcd68c4a1d9cc2d468b5fc2"
     },
     {
       "path": "assets/preview.svg",
@@ -53,7 +53,7 @@
     },
     {
       "path": "data/manifest.json",
-      "sha256": "a08bc08d02602abc7f0643070fd686466176d024fc9b5b5ea9283473256629b9"
+      "sha256": "74188f0cafa254dd05b91003f0f760f192db0dfa9288e906a01c89ab2351554a"
     },
     {
       "path": "data/top20.json",
@@ -101,23 +101,27 @@
     },
     {
       "path": "media/README.md",
-      "sha256": "33419676974bbda606c0a2e65334e02243a52240ae090e3ee6a55a75202827c0"
+      "sha256": "529b50898fa4afba40e21c49e1cc61e43d3e40a7499c127c968a6927bd0cd07a"
     },
     {
       "path": "media/poster-core.svg",
-      "sha256": "62361b3508cc91986789ce052d24b561871be71681e76e643e0ba9da6de45246"
+      "sha256": "4109323963f3ca709624483ff0cd1f56af218533db7b2e6ac42587d13cee64d0"
     },
     {
       "path": "media/poster-declaration.svg",
-      "sha256": "b0018020db7663c9fd4d716d551c60154d1fe90d35fb1e9d4f644a059a357cc9"
+      "sha256": "cc7b493f2ace96d8407fbdcbb2f99f43a3de024c8e0175384297c392cbd103b4"
     },
     {
       "path": "media/poster-side-core.svg",
-      "sha256": "596841e6c81b1ee60f0ab27d1b7c148c47bdd2095a472e79e7b6305101a1353f"
+      "sha256": "cfa0d1f278a57d7f6d113f1150d9a94b2fbc641a8a95ec14e1821fc6c84f26b0"
     },
     {
       "path": "media/poster-side-declaration.svg",
-      "sha256": "518fd28f8785cefa68f57c815df58be67ce8ca1210c59278100330eeffced3c4"
+      "sha256": "6b91e5fc81a49630b2d64a8840468770148a6173aaa9bd0aab49b5d65ab751bc"
+    },
+    {
+      "path": "media/promo-teaser.svg",
+      "sha256": "8f110104e41937a2073f5384000fa2a10407b8c2e74d77f9d22897adcc27a9ee"
     },
     {
       "path": "media/promo-v3-poster.svg",
@@ -125,7 +129,7 @@
     },
     {
       "path": "readme/README.zh-CN.md",
-      "sha256": "b2710e99fb1e3148cace76d9976be8a76974e09d551e27566cca4cfaffde733f"
+      "sha256": "6ae53d41bc20c5b7f7a0fb1d33dc9ef88af200ffacd2c528bc7066baa48cda36"
     },
     {
       "path": "scripts/install.sh",

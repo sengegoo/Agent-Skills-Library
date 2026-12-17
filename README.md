@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/media/poster-core.svg" width="49%" alt="Agent Skills Library core features"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/sengegoo/Agent-Skills-Library/main/media/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
+<a href="https://github.com/sengegoo/Agent-Skills-Library"><img src="media/poster-core.svg" width="49%" alt="Agent Skills Library core features"></a> <a href="https://github.com/sengegoo/Agent-Skills-Library/blob/main/LICENSE"><img src="media/poster-declaration.svg" width="49%" alt="Free, open source, no privacy invasion, non-profit. Let's build it together."></a>
 
 # Agent Skills Library
 
@@ -225,15 +225,16 @@ The top 12 across the whole library by stars (deduplicated); see [data/top20.jso
 README.md            English homepage (this file)
 LICENSE              MIT, holder AICodeX-Hub
 SKILL.md             skill entry + authority model
-AGENTS.md, CLAUDE.md agent auto-recognition pointers
+AGENTS.md, CLAUDE.md, GEMINI.md agent auto-recognition pointers
+.cursor/, .github/    Cursor rules, Copilot instructions, CONTRIBUTING.md
 app/                 dashboard.html (optional panel)
 assets/              preview image
-data/                top20.json index, manifests
+data/                top20.json index, manifest.json, release-manifest.json
 docs/                CHANGELOG.md, VERSION, AGENT-MATRIX.md, devices/
+media/               posters, animated preview, promo video
 readme/              language READMEs (zh-CN; more later)
 scripts/             install.sh, subscribe.sh
 skills/              our own skills
-.github/             CONTRIBUTING.md
 ```
 
 ## License

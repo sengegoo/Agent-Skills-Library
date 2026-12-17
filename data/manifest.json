@@ -24,7 +24,10 @@
     "dashboard": "app/dashboard.html",
     "install": "scripts/install.sh",
     "subscribe": "scripts/subscribe.sh",
-    "oneLineInstall": "npx skills add sengegoo/Agent-Skills-Library"
+    "oneLineInstall": "npx skills add sengegoo/Agent-Skills-Library",
+    "media": "media/README.md",
+    "agentMatrix": "docs/AGENT-MATRIX.md",
+    "devices": "docs/devices/iphone-ios.md"
   },
   "data": {
     "index": "data/top20.json",
@@ -211,6 +214,13 @@
         "Horizon OS"
       ],
       "support": "browser dashboard view; no native install"
+    },
+    {
+      "form": "action-camera",
+      "os": [
+        "GoPro"
+      ],
+      "support": "showcase planned; no native install"
     }
   ],
   "update": {
