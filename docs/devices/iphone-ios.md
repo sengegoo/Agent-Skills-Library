@@ -4,8 +4,13 @@
 
 ## Demo
 
-<!-- TODO: promo video link (in production) -->
-📱 Demo video: coming soon — iPhone screen tour of the Skills Hub panel.
+<div align="center">
+
+<img src="../../assets/promo-v3-poster.svg" width="270" alt="Agent Skills Library promo video poster">
+
+</div>
+
+📱 **Promo video (50 s, iPhone tour):** 20 categories · star Skills · KPI + IQ · n8n self-learning loop · host AI search · privacy-first declaration. The poster above is the video cover — see the [README video slot](../../README.md#video).
 
 ## How to use
 
