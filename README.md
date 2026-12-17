@@ -37,10 +37,14 @@ Entries pass quality gates before they are listed (star/fork thresholds, recent 
 
 <div align="center">
 
-<video controls width="360" poster="media/promo-v3-poster.svg" src="https://github.com/sengegoo/Agent-Skills-Library/raw/main/media/promo-v3-web.mp4">
+<table width="100%"><tr>
+<td width="24%" align="center" valign="middle"><img src="media/poster-side-core.svg" width="100%" alt="Skills Hub core features"></td>
+<td width="52%" align="center" valign="middle"><video controls width="540" style="width:100%;max-width:540px;height:auto;" poster="media/promo-v3-poster.svg" src="https://github.com/sengegoo/Agent-Skills-Library/raw/main/media/promo-v3-web.mp4">
   <source src="https://github.com/sengegoo/Agent-Skills-Library/raw/main/media/promo-v3-web.mp4" type="video/mp4">
-  <a href="media/promo-v3-web.mp4"><img src="media/promo-v3-poster.svg" width="270" alt="Agent Skills Library promo video poster — tap to watch the iPhone demo"></a>
-</video>
+  <a href="media/promo-v3-web.mp4"><img src="media/promo-v3-poster.svg" width="540" alt="Agent Skills Library promo video poster — tap to watch the iPhone demo"></a>
+</video></td>
+<td width="24%" align="center" valign="middle"><img src="media/poster-side-declaration.svg" width="100%" alt="Free, open source, no privacy invasion, non-profit"></td>
+</tr></table>
 
 **▶ [Watch the iPhone demo](media/promo-v3-web.mp4)** — 50-second tour: 20 categories, star Skills, KPI + IQ, self-learning loop, host AI search. · [iPhone demo notes](docs/devices/iphone-ios.md#demo)
 

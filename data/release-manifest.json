@@ -37,7 +37,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "e1e41f2ce822d797c4a6a871f2902c52ce8ddc1306ddf24521a0066572b3169b"
+      "sha256": "6b7ff3f65f63035067a22b965c67950177fed75d90495e49ef4fb1af7a6a015c"
     },
     {
       "path": "SKILL.md",
@@ -112,12 +112,20 @@
       "sha256": "b0018020db7663c9fd4d716d551c60154d1fe90d35fb1e9d4f644a059a357cc9"
     },
     {
+      "path": "media/poster-side-core.svg",
+      "sha256": "596841e6c81b1ee60f0ab27d1b7c148c47bdd2095a472e79e7b6305101a1353f"
+    },
+    {
+      "path": "media/poster-side-declaration.svg",
+      "sha256": "518fd28f8785cefa68f57c815df58be67ce8ca1210c59278100330eeffced3c4"
+    },
+    {
       "path": "media/promo-v3-poster.svg",
       "sha256": "47b128ba05ae637343b317df9bb386f6fc8b5744c3488bdf711ce51672d7af72"
     },
     {
       "path": "readme/README.zh-CN.md",
-      "sha256": "78dfbc27f84e012e26ef2258ad42653861d99852a5494ffd1e527859f4760426"
+      "sha256": "b2710e99fb1e3148cace76d9976be8a76974e09d551e27566cca4cfaffde733f"
     },
     {
       "path": "scripts/install.sh",

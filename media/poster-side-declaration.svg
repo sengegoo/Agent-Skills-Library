@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1200" viewBox="0 0 600 1200" font-family="system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07110c"/><stop offset="1" stop-color="#0b0e14"/></linearGradient></defs>
+<rect width="600" height="1200" fill="url(#bg)"/>
+<rect x="24" y="24" width="552" height="1152" rx="36" fill="none" stroke="#3dd68c" stroke-width="3" opacity=".65"/>
+<circle cx="300" cy="190" r="72" fill="none" stroke="#3dd68c" stroke-width="6"/>
+<text x="300" y="212" text-anchor="middle" font-size="64" fill="#3dd68c">★</text>
+<text x="300" y="340" text-anchor="middle" font-size="52" font-weight="800" fill="#ffffff">OUR INTENT</text>
+<text x="300" y="430" text-anchor="middle" font-size="44" font-weight="700" fill="#e6edf3">Free</text><text x="300" y="522" text-anchor="middle" font-size="44" font-weight="700" fill="#e6edf3">Open Source</text><text x="300" y="614" text-anchor="middle" font-size="44" font-weight="700" fill="#e6edf3">No Privacy Invasion</text><text x="300" y="706" text-anchor="middle" font-size="44" font-weight="700" fill="#e6edf3">No Data Theft</text><text x="300" y="798" text-anchor="middle" font-size="44" font-weight="700" fill="#e6edf3">Non-Profit</text><text x="300" y="890" text-anchor="middle" font-size="44" font-weight="700" fill="#e6edf3">Let's Build It Together</text>
+<text x="300" y="1085" text-anchor="middle" font-size="30" fill="#9fb0c3">MIT · AICodeX-Hub</text>
+</svg>
