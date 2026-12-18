@@ -31,7 +31,7 @@
   },
   "data": {
     "index": "data/top20.json",
-    "entries": 248,
+    "entries": 262,
     "categories": 20,
     "topPerCategory": 20,
     "minStars": 1000,

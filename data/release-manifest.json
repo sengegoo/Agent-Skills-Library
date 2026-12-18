@@ -3,9 +3,9 @@
   "build": "001",
   "channel": "public",
   "top20": {
-    "total": 248,
+    "total": 262,
     "categories": 20,
-    "generatedAt": "2026-12-16T21:51:31.735809+00:00"
+    "generatedAt": "2026-12-18T10:46:26.383310+00:00"
   },
   "publicOnlyAssets": [
     {
@@ -48,11 +48,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "7bc190e168a4cfb41cdc25b0b9dda09dc8e6f0c49054e3799801c1ad6adddc48"
+      "sha256": "1969c6faf4d68d3222017d08e9c2f7b85f9878a682eaf2d12a4ced18b87b70b7"
     },
     {
       "path": "SKILL.md",
-      "sha256": "e273fb8ba89945ee2e322f14c78c404960d2d7b14e54b31d057ca499fd58542c"
+      "sha256": "6cdfc254ae5be7976b780388bae0b467cdf997adda170b2236e9cc2346b11b97"
     },
     {
       "path": "app/dashboard.html",
@@ -64,11 +64,11 @@
     },
     {
       "path": "data/manifest.json",
-      "sha256": "74188f0cafa254dd05b91003f0f760f192db0dfa9288e906a01c89ab2351554a"
+      "sha256": "b7d2854fbdd45b2c61d96fe36f282bef4e67d327dd2de1e60afaed3b5c820b0b"
     },
     {
       "path": "data/top20.json",
-      "sha256": "1c9caab4c04fe403bf2a1ad46ce1a5351c6170d22e936786342699be94dc4d17"
+      "sha256": "230fc97a59f74a93009b657da1e424e4d7f8450da127cbf4bdb54334fe56f46e"
     },
     {
       "path": "docs/AGENT-MATRIX.md",
@@ -140,7 +140,7 @@
     },
     {
       "path": "readme/README.zh-CN.md",
-      "sha256": "266f8a1cde53f4468f3963063180455366e26397ba685755bee2b0b971a66ced"
+      "sha256": "ca76527cee4a542861bf29a4d78ec8fed43b4fbeea1183587b50f3b111e73659"
     },
     {
       "path": "scripts/install.sh",

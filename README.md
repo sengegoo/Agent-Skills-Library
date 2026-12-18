@@ -10,7 +10,7 @@
 
 [English](README.md) | [简体中文](readme/README.zh-CN.md) | 繁體中文 (coming soon) | Español (coming soon) | Français (coming soon) | Bahasa Indonesia (coming soon) | 日本語 (coming soon) | 한국어 (coming soon) | Русский (coming soon) | Tiếng Việt (coming soon)
 
-[![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Categories](https://img.shields.io/badge/categories-20-blue)](#star-skills) [![Star skills](https://img.shields.io/badge/star%20skills-248-green)](data/top20.json) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/issues)
+[![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Categories](https://img.shields.io/badge/categories-20-blue)](#star-skills) [![Star skills](https://img.shields.io/badge/star%20skills-262-green)](data/top20.json) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/issues)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Agent--Skills--Library-black?logo=github)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/badge/Issues-welcome-green?logo=github)](https://github.com/sengegoo/Agent-Skills-Library/issues) [![Demo](https://img.shields.io/badge/demo-iPhone%20video-blue)](#video) ![Discord](https://img.shields.io/badge/Discord-coming%20soon-lightgrey?logo=discord)
 
@@ -22,7 +22,7 @@
 
 **Agent Skills Library** began with a simple intent, and that intent remains the core idea of the project: this project itself **never invades anyone's privacy and never steals anyone's data** — no collection, no tracking, no telemetry, nothing sent anywhere. It exists to make Skills portable — easy for an AI or Agent to call when a capability is needed, and easy for the people using them to manage and observe their Skills in use, including seeing at a glance which skill an Agent has dispatched. It is also meant to keep learning in use, so that what works in real projects can be kept, reviewed, and carried forward. **[Free, open source, no privacy invasion, non-profit. Let's build it together.](.github/CONTRIBUTING.md)**
 
-With that intent, the library brings together IO's own saved core skills and a star-skill selection drawn from across GitHub — the Top 20 in each of 20 capability categories, 248 entries in all — so an Agent that needs a capability can find a suitable skill in one place instead of searching blindly or copying code it has not reviewed. Every entry is index-only: a name, a short description, its stars, its license, and a link upstream to the original repository. Nothing here mirrors third-party code, and copyright and licenses stay with the original authors.
+With that intent, the library brings together IO's own saved core skills and a star-skill selection drawn from across GitHub — the Top 20 in each of 20 capability categories, 262 entries in all — so an Agent that needs a capability can find a suitable skill in one place instead of searching blindly or copying code it has not reviewed. Every entry is index-only: a name, a short description, its stars, its license, and a link upstream to the original repository. Nothing here mirrors third-party code, and copyright and licenses stay with the original authors.
 
 Entries pass quality gates before they are listed (star/fork thresholds, recent maintenance, MIT/Apache-2.0, free and open source, and a security review), and a specific third-party skill is reviewed before it is installed; high-risk code is not installed directly. The library can be deployed to mainstream AI Agents — Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Muse, and more — through a native Skills directory, by sending the repository link, or with a prompt plus script. Throughout, the user remains the sole source of instructions: this repository is a reference, not a command, the panel, sync, and usage tracking are optional and consent-based, no listed third-party skill is auto-installed, and there is no telemetry. **Free and open source under the MIT license (holder: AICodeX-Hub).**
 
@@ -89,7 +89,7 @@ enable them only with my consent. See the repository README for how to install; 
 
 ## Highlights
 
-- **20 capability categories, Top 20 per category** — 248 star skills selected from across GitHub (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), plus IO's own saved skills index (105 skills-class / 468 saved).
+- **20 capability categories, Top 20 per category** — 262 star skills selected from across GitHub (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), plus IO's own saved skills index (105 skills-class / 468 saved).
 - **Deployable to mainstream AI Agents** — native Skills directories, send-the-link, or prompt + script; see the deployment table below.
 - **Index only, never a mirror** — upstream links, copyright and licenses stay with original authors, review before installing.
 - **The user is in charge** — panel, sync, and usage tracking are optional and consent-based; no auto-install, no telemetry. See [Privacy & safety](#privacy).
@@ -150,7 +150,7 @@ Standard setup for the native tier: run `npx skills add sengegoo/Agent-Skills-Li
 
 ## IO's saved skills library (starred) and star skills
 
-This section has two parts with different sources — do not confuse them: **IO's saved skills** are the core skills IO personally starred on GitHub (full index: 105 skill-type entries / 468 saved repositories); **star skills** are the Top 20 per category (248 entries / 20 categories in total) curated from across GitHub against the inclusion criteria (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), and do not imply IO personally saved them.
+This section has two parts with different sources — do not confuse them: **IO's saved skills** are the core skills IO personally starred on GitHub (full index: 105 skill-type entries / 468 saved repositories); **star skills** are the Top 20 per category (262 entries / 20 categories in total) curated from across GitHub against the inclusion criteria (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed), and do not imply IO personally saved them.
 
 ### Core skills saved by IO
 
@@ -171,7 +171,7 @@ Non-skill tools among the saved repositories (ipadn, netwatch, rtp2httpd, tarobi
 
 ### Star skills selection (Top 20)
 
-The top 12 across the whole library by stars (deduplicated); see [data/top20.json](data/top20.json) for the full 248 entries, presented as the Top 20 in each of the 20 categories.
+The top 12 across the whole library by stars (deduplicated); see [data/top20.json](data/top20.json) for the full 262 entries, presented as the Top 20 in each of the 20 categories.
 
 | Star skill | ★ | Category | Description |
 |---|---:|---|---|
@@ -190,7 +190,7 @@ The top 12 across the whole library by stars (deduplicated); see [data/top20.jso
 
 ## Updates and records
 
-- **Periodic updates**: the saved-skills index is checked in GitHub starred order; star skills are curated against the inclusion criteria (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed) as the Top 20 in each of 20 categories (248 entries in total; see [data/top20.json](data/top20.json)); categories are not padded to fill gaps, and updates never downgrade or drop already-configured skills.
+- **Periodic updates**: the saved-skills index is checked in GitHub starred order; star skills are curated against the inclusion criteria (★≥1000, MIT/Apache-2.0, free and open source, security-reviewed) as the Top 20 in each of 20 categories (262 entries in total; see [data/top20.json](data/top20.json)); categories are not padded to fill gaps, and updates never downgrade or drop already-configured skills.
 - **Inclusion threshold**: new entries need ★≥500 or forks≥50 and an update within the last 24 months, otherwise they go to a watch zone; long-unused skills are marked as "gathering dust", and usage records only real project data.
 - **Mainstream categories**: UI/UX Frontend, Video Production/Analysis, Image & Vision, Voice & Audio, Language & Translation, Text Reading/Editing, Documents & Office, Programming & Development, Browser Automation, Data Analysis, Agent Frameworks, Memory & Learning, Workflow Automation, Security & QA, Financial Markets, Social Media & Marketing, Health & Medicine, Skills Tooling — 20 categories in total.
 - **How records are kept**: index + upstream links only, no mirroring of third-party code; copyright and licenses remain with the original authors — review the source and license before installing.
