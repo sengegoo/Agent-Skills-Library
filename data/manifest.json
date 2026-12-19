@@ -56,6 +56,20 @@
         "secondaryCategories",
         "securityReview"
       ]
+    },
+    "focusExpansion": {
+      "index": "data/top20.json#focusExpansion",
+      "entries": 258,
+      "perCategoryTarget": 50,
+      "perCategory": {
+        "video-production": 50,
+        "video-analysis": 21,
+        "language-translation": 45,
+        "voice-audio": 50,
+        "text-editing": 24,
+        "image-visual": 47,
+        "art-director": 21
+      }
     }
   },
   "agents": [

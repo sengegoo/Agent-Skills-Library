@@ -5,7 +5,7 @@
   "top20": {
     "total": 262,
     "categories": 20,
-    "generatedAt": "2026-12-18T10:46:26.383310+00:00"
+    "generatedAt": "2026-12-19T02:28:57.971335+00:00"
   },
   "publicOnlyAssets": [
     {
@@ -64,11 +64,11 @@
     },
     {
       "path": "data/manifest.json",
-      "sha256": "b7d2854fbdd45b2c61d96fe36f282bef4e67d327dd2de1e60afaed3b5c820b0b"
+      "sha256": "66c9f7fda4493d1a8788cc87b91a5bffd06c04324616aa6322ced402b82366ec"
     },
     {
       "path": "data/top20.json",
-      "sha256": "230fc97a59f74a93009b657da1e424e4d7f8450da127cbf4bdb54334fe56f46e"
+      "sha256": "92be9b6d5000aadbf42c1687255de12e011259fd0c95c9f48c0518877e7f5d66"
     },
     {
       "path": "docs/AGENT-MATRIX.md",
