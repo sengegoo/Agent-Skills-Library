@@ -7,6 +7,20 @@
     "categories": 20,
     "generatedAt": "2026-12-19T02:28:57.971335+00:00"
   },
+  "focusExpansion": {
+    "total": 258,
+    "categories": 7,
+    "generatedAt": "2026-12-19T02:28:57.971335+00:00",
+    "perCategory": {
+      "video-production": 50,
+      "video-analysis": 21,
+      "language-translation": 45,
+      "voice-audio": 50,
+      "text-editing": 24,
+      "image-visual": 47,
+      "art-director": 21
+    }
+  },
   "publicOnlyAssets": [
     {
       "path": "media/WhatsApp Video 2026-12-16 at 19.24.21.mp4",
