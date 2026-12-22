@@ -741,25 +741,6 @@
         "securityReview": "heuristic-pass; manual review before install"
       },
       {
-        "fullName": "dexhunter/seedance2-skill",
-        "url": "https://github.com/dexhunter/seedance2-skill",
-        "description": "skill to create best prompts for generating videos with seedance2.0",
-        "stars": 4676,
-        "forks": 397,
-        "license": "MIT",
-        "language": null,
-        "topics": [
-          "prompt",
-          "seedance",
-          "seedance-2",
-          "video-prompt"
-        ],
-        "pushedAt": 1789841930000,
-        "primaryCategory": "video-production",
-        "secondaryCategories": [],
-        "securityReview": "heuristic-pass; manual review before install"
-      },
-      {
         "fullName": "lixiaoxiao9888-create/manju-laoli-skill",
         "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill",
         "description": "🎬 漫剧老李 · AIGC 短剧/漫剧全流程 Skill（V8.2.0-SLIM）｜1 总控 + 10 子技能 · 四层纵深：五道锁 + I 画风锁 → 剧本 → 资产 → 文武三轨分镜 → 七段式投喂 → C1~C41 质检。53 份规则库 · 场景五宫格 · 站位方案 C+/C++ · 三大打戏引擎 · Seedance 2.5/2.0 · 素材形态 M0/M1/M2（不持有图）。测试版，二次修改整合开源内容。",
@@ -804,36 +785,6 @@
           "video-editing-tools"
         ],
         "pushedAt": "2026-07-31T03:16:31Z",
-        "primaryCategory": "video-production",
-        "secondaryCategories": [],
-        "securityReview": "heuristic-pass; manual review before install"
-      },
-      {
-        "fullName": "NarratorAI-Studio/narrator-ai-cli-skill",
-        "url": "https://github.com/NarratorAI-Studio/narrator-ai-cli-skill",
-        "description": "AI 解说大师 — Agent skill；封装 narrator-ai-cli 供 Claude/Codex 等工具调用",
-        "stars": 3499,
-        "forks": 465,
-        "license": "MIT",
-        "language": null,
-        "topics": [
-          "agent-skills",
-          "ai-agent",
-          "ai-video",
-          "claude-code",
-          "claude-code-skill",
-          "content-creation",
-          "cursor",
-          "film-commentary",
-          "narrator-ai",
-          "openclaw",
-          "openclaw-skill",
-          "short-drama",
-          "skill-md",
-          "video-narration",
-          "windsurf"
-        ],
-        "pushedAt": 1783260621000,
         "primaryCategory": "video-production",
         "secondaryCategories": [],
         "securityReview": "heuristic-pass; manual review before install"
@@ -1290,28 +1241,6 @@
         "secondaryCategories": [
           "skills-tools"
         ],
-        "securityReview": "heuristic-pass; manual review before install"
-      },
-      {
-        "fullName": "helloianneo/ian-xiaohei-illustrations",
-        "url": "https://github.com/helloianneo/ian-xiaohei-illustrations",
-        "description": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
-        "stars": 13563,
-        "forks": 1558,
-        "license": "MIT",
-        "language": null,
-        "topics": [
-          "ai-agent",
-          "chinese",
-          "codex-skill",
-          "handdrawn",
-          "illustration",
-          "image-generation",
-          "xiaohei"
-        ],
-        "pushedAt": 1797302700000,
-        "primaryCategory": "image-visual",
-        "secondaryCategories": [],
         "securityReview": "heuristic-pass; manual review before install"
       },
       {
@@ -2030,40 +1959,6 @@
         "securityReview": "heuristic-pass; manual review before install"
       },
       {
-        "fullName": "Appllama/appllama-skills",
-        "url": "https://github.com/Appllama/appllama-skills",
-        "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
-        "stars": 6232,
-        "forks": 313,
-        "license": "MIT",
-        "language": null,
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "claude",
-          "claude-code",
-          "claude-code-skill",
-          "claude-skills",
-          "codex",
-          "codex-skill",
-          "cursor",
-          "design-system",
-          "expo",
-          "mcp",
-          "mobile-app-development",
-          "mobile-design",
-          "mobile-ui",
-          "model-context-protocol",
-          "react-native",
-          "skills",
-          "ui-design"
-        ],
-        "pushedAt": "2026-11-21T04:50:38Z",
-        "primaryCategory": "text-reading",
-        "secondaryCategories": [],
-        "securityReview": "heuristic-pass; manual review before install"
-      },
-      {
         "fullName": "Leonxlnx/unlazy",
         "url": "https://github.com/Leonxlnx/unlazy",
         "description": "Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the whole task, so effort multiplies with depth. Grounded in 2025-2026 research on model laziness, underthinking and premature completion.",
@@ -2469,22 +2364,6 @@
         "securityReview": "heuristic-pass; manual review before install"
       },
       {
-        "fullName": "Paramchoudhary/ResumeSkills",
-        "url": "https://github.com/Paramchoudhary/ResumeSkills",
-        "description": "A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search.",
-        "stars": 3677,
-        "forks": 299,
-        "license": "MIT",
-        "language": null,
-        "topics": [],
-        "pushedAt": "2026-06-19T07:20:29Z",
-        "primaryCategory": "text-editing",
-        "secondaryCategories": [
-          "skills-tools"
-        ],
-        "securityReview": "heuristic-pass; manual review before install"
-      },
-      {
         "fullName": "zubair-trabzada/ai-marketing-claude",
         "url": "https://github.com/zubair-trabzada/ai-marketing-claude",
         "description": "AI Marketing Suite for Claude Code. 15 marketing skills with parallel subagents — audit any website, generate copy, email sequences, ad campaigns, content calendars, competitive intelligence, and client-ready PDF reports.",
@@ -2816,41 +2695,6 @@
           "web-scraping"
         ],
         "pushedAt": "2026-12-16T19:51:05Z",
-        "primaryCategory": "documents-office",
-        "secondaryCategories": [],
-        "securityReview": "heuristic-pass; manual review before install"
-      },
-      {
-        "fullName": "genspark-ai/genoffice",
-        "url": "https://github.com/genspark-ai/genoffice",
-        "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-        "stars": 15315,
-        "forks": 2040,
-        "license": "Apache-2.0",
-        "language": "TypeScript",
-        "topics": [
-          "ai",
-          "ai-agent",
-          "claude-code",
-          "cli",
-          "codex",
-          "cursor",
-          "docx",
-          "excel",
-          "libreoffice-alternative",
-          "local-first",
-          "markdown-editor",
-          "microsoft-office-alternative",
-          "office-suite",
-          "pdf-editor",
-          "pdf-to-word",
-          "powerpoint",
-          "pptx",
-          "skills",
-          "spreadsheet",
-          "xlsx"
-        ],
-        "pushedAt": "2026-12-18T06:28:03Z",
         "primaryCategory": "documents-office",
         "secondaryCategories": [],
         "securityReview": "heuristic-pass; manual review before install"
@@ -3596,35 +3440,6 @@
         "primaryCategory": "coding-dev",
         "secondaryCategories": [
           "ui-ux-frontend"
-        ],
-        "securityReview": "heuristic-pass; manual review before install"
-      },
-      {
-        "fullName": "VoltAgent/claude-code-skills",
-        "url": "https://github.com/VoltAgent/claude-code-skills",
-        "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-        "stars": 38203,
-        "forks": 4520,
-        "license": "MIT",
-        "language": null,
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "awesome-list",
-          "claude-code",
-          "claude-code-skills",
-          "claude-skills",
-          "codex",
-          "codex-skills",
-          "cursor",
-          "cursor-skills",
-          "gemini-skills",
-          "skills"
-        ],
-        "pushedAt": "2026-12-15T13:24:16Z",
-        "primaryCategory": "coding-dev",
-        "secondaryCategories": [
-          "skills-tools"
         ],
         "securityReview": "heuristic-pass; manual review before install"
       },
@@ -5450,25 +5265,6 @@
         "securityReview": "heuristic-pass; manual review before install"
       },
       {
-        "fullName": "letta-ai/letta",
-        "url": "https://github.com/letta-ai/letta",
-        "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
-        "stars": 25766,
-        "forks": 2708,
-        "license": "Apache-2.0",
-        "language": null,
-        "topics": [
-          "ai",
-          "ai-agents",
-          "llm",
-          "llm-agent"
-        ],
-        "pushedAt": "2026-10-18T22:28:04Z",
-        "primaryCategory": "memory-learning",
-        "secondaryCategories": [],
-        "securityReview": "heuristic-pass; manual review before install"
-      },
-      {
         "fullName": "memvid/memvid",
         "url": "https://github.com/memvid/memvid",
         "description": "Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.",
@@ -5698,26 +5494,6 @@
           "workflows"
         ],
         "pushedAt": "2026-12-18T10:43:03Z",
-        "primaryCategory": "workflow-automation",
-        "secondaryCategories": [],
-        "securityReview": "heuristic-pass; manual review before install"
-      },
-      {
-        "fullName": "n8n-io/self-hosted-ai-starter-kit",
-        "url": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
-        "description": "The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n, it provides essential tools for creating secure, self-hosted AI workflows.",
-        "stars": 15449,
-        "forks": 3814,
-        "license": "Apache-2.0",
-        "language": null,
-        "topics": [
-          "ai",
-          "ai-agents",
-          "low-code",
-          "self-hosted",
-          "starter-kit"
-        ],
-        "pushedAt": "2026-12-05T22:34:41Z",
         "primaryCategory": "workflow-automation",
         "secondaryCategories": [],
         "securityReview": "heuristic-pass; manual review before install"
@@ -6126,20 +5902,6 @@
           "security-tools"
         ],
         "pushedAt": "2026-10-06T13:13:01Z",
-        "primaryCategory": "security-qa",
-        "secondaryCategories": [],
-        "securityReview": "heuristic-pass; manual review before install"
-      },
-      {
-        "fullName": "raroque/vibe-security-skill",
-        "url": "https://github.com/raroque/vibe-security-skill",
-        "description": "Agent skill that audits vibe-coded apps for common security vulnerabilities introduced by AI coding assistants",
-        "stars": 1300,
-        "forks": 146,
-        "license": "MIT",
-        "language": null,
-        "topics": [],
-        "pushedAt": "2026-03-15T07:40:41Z",
         "primaryCategory": "security-qa",
         "secondaryCategories": [],
         "securityReview": "heuristic-pass; manual review before install"
@@ -6662,35 +6424,6 @@
         "securityReview": "heuristic-pass; manual review before install"
       },
       {
-        "fullName": "VoltAgent/claude-code-skills",
-        "url": "https://github.com/VoltAgent/claude-code-skills",
-        "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-        "stars": 38203,
-        "forks": 4520,
-        "license": "MIT",
-        "language": null,
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "awesome-list",
-          "claude-code",
-          "claude-code-skills",
-          "claude-skills",
-          "codex",
-          "codex-skills",
-          "cursor",
-          "cursor-skills",
-          "gemini-skills",
-          "skills"
-        ],
-        "pushedAt": "2026-12-15T13:24:16Z",
-        "primaryCategory": "skills-tools",
-        "secondaryCategories": [
-          "coding-dev"
-        ],
-        "securityReview": "heuristic-pass; manual review before install"
-      },
-      {
         "fullName": "muratcankoylan/Agent-Skills-for-Context-Engineering",
         "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
         "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.",
@@ -6979,22 +6712,6 @@
         "secondaryCategories": [
           "ui-ux-frontend",
           "text-reading"
-        ],
-        "securityReview": "heuristic-pass; manual review before install"
-      },
-      {
-        "fullName": "Paramchoudhary/ResumeSkills",
-        "url": "https://github.com/Paramchoudhary/ResumeSkills",
-        "description": "A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search.",
-        "stars": 3677,
-        "forks": 299,
-        "license": "MIT",
-        "language": null,
-        "topics": [],
-        "pushedAt": "2026-06-19T07:20:29Z",
-        "primaryCategory": "skills-tools",
-        "secondaryCategories": [
-          "text-editing"
         ],
         "securityReview": "heuristic-pass; manual review before install"
       },
@@ -7374,30 +7091,6 @@
             "webpack"
           ],
           "pushedAt": "2026-07-30T16:54:33Z",
-          "primaryCategory": "video-production",
-          "secondaryCategories": [],
-          "securityReview": "heuristic-pass; manual review before install"
-        },
-        {
-          "fullName": "yihui-dev/awesome-opus5-5-videos",
-          "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
-          "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
-          "stars": 17978,
-          "forks": 1946,
-          "license": "MIT",
-          "language": null,
-          "topics": [
-            "ai-video",
-            "awesome",
-            "awesome-list",
-            "claude",
-            "claude-opus",
-            "creative-coding",
-            "motion-graphics",
-            "prompts",
-            "threejs"
-          ],
-          "pushedAt": "2026-12-18T06:31:51Z",
           "primaryCategory": "video-production",
           "secondaryCategories": [],
           "securityReview": "heuristic-pass; manual review before install"
@@ -8025,26 +7718,6 @@
             "video-generation"
           ],
           "pushedAt": "2026-12-09T06:39:00Z",
-          "primaryCategory": "video-production",
-          "secondaryCategories": [],
-          "securityReview": "heuristic-pass; manual review before install"
-        },
-        {
-          "fullName": "LottieFiles/motion-design-skill",
-          "url": "https://github.com/LottieFiles/motion-design-skill",
-          "description": "Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI",
-          "stars": 4737,
-          "forks": 380,
-          "license": "MIT",
-          "language": null,
-          "topics": [
-            "agent-skills",
-            "animation",
-            "lottie",
-            "motion-design",
-            "ui"
-          ],
-          "pushedAt": "2026-11-23T05:09:46Z",
           "primaryCategory": "video-production",
           "secondaryCategories": [],
           "securityReview": "heuristic-pass; manual review before install"
@@ -9817,24 +9490,6 @@
           "securityReview": "heuristic-pass; manual review before install"
         },
         {
-          "fullName": "dtlnor/stable-diffusion-webui-localization-zh_CN",
-          "url": "https://github.com/dtlnor/stable-diffusion-webui-localization-zh_CN",
-          "description": "Simplified Chinese translation extension for AUTOMATIC1111's stable diffusion webui",
-          "stars": 1612,
-          "forks": 159,
-          "license": "MIT",
-          "language": null,
-          "topics": [
-            "chinese-translation",
-            "localization",
-            "stable-diffusion-webui"
-          ],
-          "pushedAt": "2025-04-28T02:26:57Z",
-          "primaryCategory": "language-translation",
-          "secondaryCategories": [],
-          "securityReview": "heuristic-pass; manual review before install"
-        },
-        {
           "fullName": "ciddwd/overlay-translator",
           "url": "https://github.com/ciddwd/overlay-translator",
           "description": "无需 ROOT 的开源 Android 屏幕实时翻译工具，适合游戏、视觉小说和漫画。支持端侧与云端 OCR、离线 LLM、多种翻译服务和文字朗读（TTS），译文可直接显示在画面上。Open-source no-root Android real-time screen translator for games, visual novels, and manga. Supports on-device and cloud OCR, offline LLMs, multiple translation services, on-screen translations, and text-to-speech (TTS).",
@@ -11386,30 +11041,6 @@
       ],
       "text-editing": [
         {
-          "fullName": "sparanoid/chinese-copywriting-guidelines",
-          "url": "https://github.com/sparanoid/chinese-copywriting-guidelines",
-          "description": "Chinese copywriting guidelines for better written communication／中文文案排版指北",
-          "stars": 15893,
-          "forks": 1828,
-          "license": "MIT",
-          "language": null,
-          "topics": [
-            "chinese",
-            "chinese-simplified",
-            "chinese-traditional",
-            "copywriting",
-            "css",
-            "documentation",
-            "guideline",
-            "leancloud",
-            "markdown"
-          ],
-          "pushedAt": "2026-10-12T09:37:50Z",
-          "primaryCategory": "text-editing",
-          "secondaryCategories": [],
-          "securityReview": "heuristic-pass; manual review before install"
-        },
-        {
           "fullName": "miqdadbadjuber/anti-slop",
           "url": "https://github.com/miqdadbadjuber/anti-slop",
           "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
@@ -11998,24 +11629,6 @@
             "video2video"
           ],
           "pushedAt": "2026-12-18T16:20:57Z",
-          "primaryCategory": "image-visual",
-          "secondaryCategories": [],
-          "securityReview": "heuristic-pass; manual review before install"
-        },
-        {
-          "fullName": "PicoTrex/Awesome-Nano-Banana-images",
-          "url": "https://github.com/PicoTrex/Awesome-Nano-Banana-images",
-          "description": "A curated collection of fun and creative examples generated with Nano Banana & Nano Banana Pro🍌, Gemini-2.5-flash-image based model. We also release Nano-consistent-150K openly to support the community's development of image generation and unified models(click to website to see our blog)",
-          "stars": 24256,
-          "forks": 2427,
-          "license": "Apache-2.0",
-          "language": null,
-          "topics": [
-            "awesome",
-            "gemini-2-5-flash-image",
-            "nano-banana"
-          ],
-          "pushedAt": "2026-09-03T10:48:55Z",
           "primaryCategory": "image-visual",
           "secondaryCategories": [],
           "securityReview": "heuristic-pass; manual review before install"
@@ -12771,31 +12384,6 @@
           "securityReview": "heuristic-pass; manual review before install"
         },
         {
-          "fullName": "Yutong-Zhou-cv/Awesome-Text-to-Image",
-          "url": "https://github.com/Yutong-Zhou-cv/Awesome-Text-to-Image",
-          "description": "(ෆ`꒳´ෆ) A Survey on Text-to-Image Generation/Synthesis.",
-          "stars": 2445,
-          "forks": 207,
-          "license": "MIT",
-          "language": null,
-          "topics": [
-            "awseome-list",
-            "generative-adversarial-network",
-            "image-generation",
-            "image-manipulation",
-            "image-synthesis",
-            "multimodal",
-            "multimodal-deep-learning",
-            "survey",
-            "text-to-face",
-            "text-to-image"
-          ],
-          "pushedAt": "2026-11-03T14:32:13Z",
-          "primaryCategory": "image-visual",
-          "secondaryCategories": [],
-          "securityReview": "heuristic-pass; manual review before install"
-        },
-        {
           "fullName": "Stability-AI/stability-sdk",
           "url": "https://github.com/Stability-AI/stability-sdk",
           "description": "SDK for interacting with stability.ai APIs (e.g. stable diffusion inference)",
@@ -12832,24 +12420,6 @@
             "stable-diffusion"
           ],
           "pushedAt": "2026-05-10T21:24:03Z",
-          "primaryCategory": "image-visual",
-          "secondaryCategories": [],
-          "securityReview": "heuristic-pass; manual review before install"
-        },
-        {
-          "fullName": "stepfun-ai/Step1X-Edit",
-          "url": "https://github.com/stepfun-ai/Step1X-Edit",
-          "description": "A SOTA open-source image editing model, which aims to provide comparable performance against the closed-source models like GPT-4o and Gemini 2 Flash.",
-          "stars": 2273,
-          "forks": 109,
-          "license": "Apache-2.0",
-          "language": "Python",
-          "topics": [
-            "image-editing",
-            "reasoning",
-            "visual-reasoning"
-          ],
-          "pushedAt": "2026-04-29T14:31:44Z",
           "primaryCategory": "image-visual",
           "secondaryCategories": [],
           "securityReview": "heuristic-pass; manual review before install"
@@ -13113,20 +12683,6 @@
           "securityReview": "heuristic-pass; manual review before install"
         },
         {
-          "fullName": "LiamGvchi/gc-minimal-zine-poster",
-          "url": "https://github.com/LiamGvchi/gc-minimal-zine-poster",
-          "description": "Codex skill for generating quiet minimal zine-style editorial poster prompts and images.",
-          "stars": 7617,
-          "forks": 339,
-          "license": "MIT",
-          "language": null,
-          "topics": [],
-          "pushedAt": "2026-08-13T15:12:25Z",
-          "primaryCategory": "art-director",
-          "secondaryCategories": [],
-          "securityReview": "heuristic-pass; manual review before install"
-        },
-        {
           "fullName": "css-doodle/css-doodle",
           "url": "https://github.com/css-doodle/css-doodle",
           "description": "A web component for visual art and creative coding",
@@ -13203,39 +12759,6 @@
             "ux-design"
           ],
           "pushedAt": "2026-12-16T09:01:06Z",
-          "primaryCategory": "art-director",
-          "secondaryCategories": [],
-          "securityReview": "heuristic-pass; manual review before install"
-        },
-        {
-          "fullName": "bergside/awesome-design-skills",
-          "url": "https://github.com/bergside/awesome-design-skills",
-          "description": "List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools",
-          "stars": 4106,
-          "forks": 388,
-          "license": "MIT",
-          "language": null,
-          "topics": [
-            "agent-skills",
-            "agentic-ai",
-            "agentic-workflow",
-            "agents",
-            "ai",
-            "ai-agents",
-            "ai-tools",
-            "awesome",
-            "awesome-list",
-            "awesome-readme",
-            "claude-design",
-            "codex",
-            "cursor",
-            "design",
-            "design-md",
-            "design-system",
-            "google-stitch",
-            "skills"
-          ],
-          "pushedAt": "2026-06-28T10:05:22Z",
           "primaryCategory": "art-director",
           "secondaryCategories": [],
           "securityReview": "heuristic-pass; manual review before install"
@@ -13609,14 +13132,14 @@
       ]
     },
     "perCategory": {
-      "video-production": 50,
+      "video-production": 48,
       "video-analysis": 21,
-      "language-translation": 45,
+      "language-translation": 44,
       "voice-audio": 50,
-      "text-editing": 24,
-      "image-visual": 47,
-      "art-director": 21
+      "text-editing": 23,
+      "image-visual": 44,
+      "art-director": 19
     },
-    "total": 258
+    "total": 249
   }
 }

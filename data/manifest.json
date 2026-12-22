@@ -31,7 +31,7 @@
   },
   "data": {
     "index": "data/top20.json",
-    "entries": 262,
+    "entries": 250,
     "categories": 20,
     "topPerCategory": 20,
     "minStars": 1000,
@@ -59,16 +59,16 @@
     },
     "focusExpansion": {
       "index": "data/top20.json#focusExpansion",
-      "entries": 258,
+      "entries": 249,
       "perCategoryTarget": 50,
       "perCategory": {
-        "video-production": 50,
+        "video-production": 48,
         "video-analysis": 21,
-        "language-translation": 45,
+        "language-translation": 44,
         "voice-audio": 50,
-        "text-editing": 24,
-        "image-visual": 47,
-        "art-director": 21
+        "text-editing": 23,
+        "image-visual": 44,
+        "art-director": 19
       }
     }
   },
