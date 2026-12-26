@@ -3,22 +3,22 @@
   "build": "001",
   "channel": "public",
   "top20": {
-    "total": 261,
+    "total": 263,
     "categories": 20,
-    "generatedAt": "2026-12-22T22:53:08.409092+00:00"
+    "generatedAt": "2026-12-24T10:50:05.128874+00:00"
   },
   "focusExpansion": {
-    "total": 290,
+    "total": 294,
     "categories": 7,
-    "generatedAt": "2026-12-22T23:02:53.294473+00:00",
+    "generatedAt": "2026-12-25T22:53:47.368280+00:00",
     "perCategory": {
-      "video-production": 47,
+      "video-production": 50,
       "video-analysis": 22,
       "language-translation": 49,
       "voice-audio": 50,
       "text-editing": 38,
       "image-visual": 50,
-      "art-director": 34
+      "art-director": 35
     }
   },
   "publicOnlyAssets": [
@@ -62,7 +62,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "e5943e4b8dae6a8c05d9ece03dfb8b7000149707ea91a8d30e7a95c4f24ee2be"
+      "sha256": "7aa6806f933dd6866bfb368deb00b42128156c9ec310cb868feed6af14b89ace"
     },
     {
       "path": "SKILL.md",
@@ -78,11 +78,11 @@
     },
     {
       "path": "data/manifest.json",
-      "sha256": "f6deb7b87785f3ab94a2d743ca7439416e074b9c746b70a2bec5da9e7df9783d"
+      "sha256": "9838a573d5fcf46762525024bf1a04780c326b515b836e044d690648d0f52142"
     },
     {
       "path": "data/top20.json",
-      "sha256": "89c2e40d2c10619b1682634fe5a2790b361bac7f3162e2f147640e50eef0d937"
+      "sha256": "92d1a461ec63d697d885d9e488796c06bcae5636eeb19dd7e0ec5725bff9689b"
     },
     {
       "path": "docs/AGENT-MATRIX.md",
@@ -154,7 +154,7 @@
     },
     {
       "path": "readme/README.zh-CN.md",
-      "sha256": "9f066ed8f9159cdf2f84e9476d5a8b9eb210711e22c229b0c2aabda907633394"
+      "sha256": "950d5aea4cc4cc2dd36a9cada332fdb7241edee80d53a9fbfebdcc3764d9a6a6"
     },
     {
       "path": "scripts/install.sh",

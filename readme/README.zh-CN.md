@@ -10,7 +10,7 @@
 
 [English](../README.md) | [简体中文](README.zh-CN.md) | 繁體中文（即将推出）| Español (coming soon) | Français (coming soon) | Bahasa Indonesia (coming soon) | 日本語 (coming soon) | 한국어 (coming soon) | Русский (coming soon) | Tiếng Việt (coming soon)
 
-[![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE) [![Categories](https://img.shields.io/badge/categories-20-blue)](#star-skills) [![Star skills](https://img.shields.io/badge/star%20skills-261-green)](../data/top20.json) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/issues)
+[![GitHub stars](https://img.shields.io/github/stars/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library) [![GitHub forks](https://img.shields.io/github/forks/sengegoo/Agent-Skills-Library?style=flat)](https://github.com/sengegoo/Agent-Skills-Library/forks) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE) [![Categories](https://img.shields.io/badge/categories-20-blue)](#star-skills) [![Star skills](https://img.shields.io/badge/star%20skills-263-green)](../data/top20.json) [![Last commit](https://img.shields.io/github/last-commit/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/commits) [![Top language](https://img.shields.io/github/languages/top/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/github/issues/sengegoo/Agent-Skills-Library)](https://github.com/sengegoo/Agent-Skills-Library/issues)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Agent--Skills--Library-black?logo=github)](https://github.com/sengegoo/Agent-Skills-Library) [![Issues](https://img.shields.io/badge/Issues-welcome-green?logo=github)](https://github.com/sengegoo/Agent-Skills-Library/issues) [![Demo](https://img.shields.io/badge/demo-iPhone%20video-blue)](#视频演示) ![Discord](https://img.shields.io/badge/Discord-coming%20soon-lightgrey?logo=discord)
 
@@ -22,7 +22,7 @@
 
 IO × Muse 的技能库：收录 IO 收藏的 Skills 与全 GitHub 明星技能精选，按 20 大能力分类索引，定期更新，可部署到主流 AI Agent。
 
-**Agent Skills Library** 是一个为 AI Agent 精选的 Skills 索引库。它把 IO 自己收藏的核心技能，与从全 GitHub 精选的明星技能汇集在一起——20 大能力分类、每类 Top20，共 261 条——让需要某项能力的 Agent 能在一个地方找到合适的技能，而不是盲目搜索、或照搬未经审查的代码。
+**Agent Skills Library** 是一个为 AI Agent 精选的 Skills 索引库。它把 IO 自己收藏的核心技能，与从全 GitHub 精选的明星技能汇集在一起——20 大能力分类、每类 Top20，共 263 条——让需要某项能力的 Agent 能在一个地方找到合适的技能，而不是盲目搜索、或照搬未经审查的代码。
 
 每条收录都只是索引：名称、简短说明、星标数、许可证，以及指向上游原仓库的链接。本库不镜像任何第三方代码，版权与许可证始终归原作者。收录前要过质量门槛（星标/forks 阈值、近期仍在维护、MIT/Apache-2.0、免费开源、安全审查），索引定期更新，且更新不降级、不丢用户已配置的技能。
 
@@ -91,7 +91,7 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 
 ## 亮点
 
-- **20 大能力分类、每类 Top20** — 从全 GitHub 精选 261 条明星技能（★≥1000、MIT/Apache-2.0、免费开源、安全审查），加上 IO 收藏索引（105 个技能类 / 468 个收藏）。
+- **20 大能力分类、每类 Top20** — 从全 GitHub 精选 263 条明星技能（★≥1000、MIT/Apache-2.0、免费开源、安全审查），加上 IO 收藏索引（105 个技能类 / 468 个收藏）。
 - **可部署到主流 AI Agent** — 原生 Skills 目录、发仓库链接、提示词+脚本三档，见下方部署表。
 - **只索引、不镜像** — 上游链接，版权与许可证归原作者，安装前先审查。
 - **用户说了算** — 面板、同步、使用量跟踪均为可选、经同意才启用；不自动安装、无遥测。见[隐私与安全](#privacy)。
@@ -152,7 +152,7 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 
 ## IO 收藏的技能库（starred）与明星技能
 
-本节分两部分，两者来源不同，不要混淆：**IO 收藏**是 IO 本人 GitHub 加星标的核心技能（全量索引 105 个技能类 / 468 个收藏）；**明星技能**是按收录标准（★≥1000、MIT/Apache-2.0、免费开源、安全审查）从全 GitHub 精选的每分类 Top20（共 261 条 / 20 分类），不代表 IO 本人已收藏。
+本节分两部分，两者来源不同，不要混淆：**IO 收藏**是 IO 本人 GitHub 加星标的核心技能（全量索引 105 个技能类 / 468 个收藏）；**明星技能**是按收录标准（★≥1000、MIT/Apache-2.0、免费开源、安全审查）从全 GitHub 精选的每分类 Top20（共 263 条 / 20 分类），不代表 IO 本人已收藏。
 
 ### IO 收藏核心技能
 
@@ -173,7 +173,7 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 
 ### 明星技能精选（Top20）
 
-按星标数取全库前 12（去重），完整 261 条见 [data/top20.json](../data/top20.json)，按 20 个分类展示每类 Top20。
+按星标数取全库前 12（去重），完整 263 条见 [data/top20.json](../data/top20.json)，按 20 个分类展示每类 Top20。
 
 | 明星技能 | ★ | 分类 | 说明 |
 |---|---:|---|---|
@@ -192,7 +192,7 @@ git clone https://github.com/sengegoo/Agent-Skills-Library && cd Agent-Skills-Li
 
 ## 更新与记录说明
 
-- **定期更新**：收藏索引按 GitHub 加星顺序核对；明星技能按收录标准（★≥1000、MIT/Apache-2.0、免费开源、安全审查）精选，20 分类每类 Top20（共 261 条，见 [data/top20.json](../data/top20.json)），不足不凑数，更新不降级、不丢已配置技能。
+- **定期更新**：收藏索引按 GitHub 加星顺序核对；明星技能按收录标准（★≥1000、MIT/Apache-2.0、免费开源、安全审查）精选，20 分类每类 Top20（共 263 条，见 [data/top20.json](../data/top20.json)），不足不凑数，更新不降级、不丢已配置技能。
 - **收录门槛**：新收录 ★≥500 或 forks≥50、24 个月内有更新，否则进观察区；长期未用标「吃灰」，使用量只记录真实项目数据。
 - **主流分类**：UI/UX 前端、视频制作/分析、图像视觉、语音音频、语言翻译、文本阅读/编辑、文档办公、编程开发、浏览器自动化、数据分析、Agent 框架、记忆学习、工作流自动化、安全 QA、金融市场、社媒营销、健康医疗、Skills 工具，共 20 类。
 - **记录方式**：只做索引 + 上游链接，不镜像第三方代码；版权与许可证归原作者，安装前先审查来源与许可证。
